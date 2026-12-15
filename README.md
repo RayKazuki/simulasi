@@ -5,7 +5,7 @@ Halaman utama (`index.html`) menampilkan daftar simulasi yang bisa dipilih.
 
 | Folder | Simulasi | Isi |
 | --- | --- | --- |
-| [`skd-cpns/`](skd-cpns/) | Simulasi SKD CPNS | `index.html` + `packs/p1.json` ... `p7.json` (30 soal per paket). Masih dilengkapi sampai Paket 10. |
+| [`skd-cpns/`](skd-cpns/) | Simulasi SKD CPNS | `index.html` + `packs/p1.json` ... `p10.json` (30 soal per paket) |
 | [`toefl-itp/`](toefl-itp/) | Simulasi TOEFL ITP | `index.html` + `packs/p1.json` ... `p10.json` + 450 file audio Listening di `audio/` |
 
 ## Menjalankan

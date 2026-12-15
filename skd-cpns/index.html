@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulasi SKD CPNS</title>
-<meta name="claude:search" content="Simulasi ujian SKD CPNS berbahasa Indonesia dengan sistem mirip CAT BKN: 30 soal TWK, TIU, dan TKP, timer, navigasi nomor soal, dan tanda ragu. Setelah selesai peserta mendapat skor per subtes, perbandingan dengan nilai ambang batas, serta kunci dan pembahasan setiap soal. Tampilannya seperti lembar jawaban bubble berwarna merah. Disebut juga try out CPNS atau latihan tes CAT.">
+<meta name="claude:search" content="Simulasi ujian SKD CPNS berbahasa Indonesia dengan sistem mirip CAT BKN: sepuluh paket berisi masing-masing 30 soal TWK, TIU, dan TKP, timer, navigasi nomor soal, dan tanda ragu. Setelah selesai peserta mendapat skor per subtes, perbandingan dengan nilai ambang batas, serta kunci dan pembahasan setiap soal. Tampilannya seperti lembar jawaban bubble berwarna merah. Disebut juga try out CPNS atau latihan tes CAT.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -220,7 +220,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 
 <script>
 {
-const NP=7,PK={};let Q=[],ui={pack:0};
+const NP=10,PK={};let Q=[],ui={pack:0};
 async function getPack(i){if(!PK[i]){const r=await fetch(`packs/p${i+1}.json`);if(!r.ok)throw new Error(r.status);PK[i]=await r.json()}return PK[i]}
 const L='ABCDE',KEY='skd-cpns-sim-v1',HK='skd-cpns-hist2',UK='skd-cpns-ui';
 const SUB={twk:{n:'TWK',long:'Tes Wawasan Kebangsaan',max:150,pg:65,dir:'TWK: pilih satu jawaban yang paling tepat. Benar 5 poin, salah atau kosong 0.'},
