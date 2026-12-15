@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi Ujian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151313);--ink:light-dark(#191717,#f2eeed);--mut:light-dark(#5f5552,#bcb0ae);--line:light-dark(#e6dedc,#3d2f2d);--soft:light-dark(#f7f4f3,#1f1a19)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1,h2{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+.wrap{max-width:1040px;margin-inline:auto;padding:0 max(5vw,16px)}
+header{padding-block:clamp(32px,7vw,72px) 24px}
+header h1{font-size:clamp(36px,7vw,60px)}
+header p{color:var(--mut);max-width:56ch;margin:14px 0 0;font-size:18px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));padding-bottom:56px}
+.card{display:flex;flex-direction:column;border:2px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;background:var(--soft);transition:transform .15s,border-color .15s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);border-color:var(--c)}
+.card:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.card .head{background:var(--c);color:#fff;padding:22px 20px}
+.card .tag{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.9}
+.card h2{font-size:28px;margin-top:6px}
+.card .body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card .body p{margin:0}
+.card .meta{color:var(--mut);font-size:15px}
+.card .go{margin-top:auto;font-weight:700}
+footer{color:var(--mut);font-size:14px;padding-bottom:32px}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Pilih Simulasi</h1>
+<p>Latihan ujian dengan timer, skor, dan pembahasan. Pilih salah satu simulasi di bawah untuk mulai.</p>
+</header>
+<main class="grid" id="list"></main>
+<footer>Semua simulasi dibuat oleh Ray.</footer>
+</div>
+<script>
+// Untuk menambah simulasi baru: taruh file-nya di folder sendiri
+// (berisi index.html), lalu tambahkan satu entri di daftar ini.
+const SIMULASI = [
+  {
+    folder: 'skd-cpns',
+    tag: 'CPNS',
+    judul: 'Simulasi SKD CPNS',
+    deskripsi: 'Tes TWK, TIU, dan TKP dengan sistem mirip CAT BKN, lengkap dengan nilai ambang batas dan pembahasan.',
+    info: 'Beberapa paket soal',
+    warna: '#c8382c'
+  },
+  {
+    folder: 'toefl-itp',
+    tag: 'Bahasa Inggris',
+    judul: 'Simulasi TOEFL ITP',
+    deskripsi: 'Listening dengan audio, Structure and Written Expression, dan Reading, dengan perkiraan skor.',
+    info: '10 paket soal',
+    warna: '#1557c0'
+  }
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('list').innerHTML = SIMULASI.map(s => `
+  <a class="card" href="${esc(s.folder)}/" style="--c:${esc(s.warna)}">
+    <div class="head"><div class="tag">${esc(s.tag)}</div><h2>${esc(s.judul)}</h2></div>
+    <div class="body">
+      <p>${esc(s.deskripsi)}</p>
+      <p class="meta">${esc(s.info)}</p>
+      <span class="go">Mulai simulasi &rarr;</span>
+    </div>
+  </a>`).join('');
+</script>
+</body>
+</html>

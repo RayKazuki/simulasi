@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi TOEFL ITP</title>
+<meta name="claude:search" content="Simulasi ujian TOEFL ITP berbahasa Indonesia dengan sepuluh paket soal latihan: Listening dengan suara AI, Structure, Written Expression, dan Reading. Peserta mendengarkan audio, menjawab soal pilihan ganda dengan timer per section seperti ujian asli, lalu mendapat perkiraan skor, transkrip, dan pembahasan setiap soal. Tampilannya seperti lembar jawaban bubble berwarna merah koral. Disebut juga try out TOEFL, TOEFL prediction, atau latihan tes bahasa Inggris.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151313);--ink:light-dark(#191717,#f2eeed);--band:light-dark(#df4336,#a8342a);--soft:light-dark(#fdeeec,#261d1c);--line:light-dark(#ecd4d0,#3d2f2d);--mut:light-dark(#5f5552,#bcb0ae);--fill:light-dark(#1d1b1b,#f2eeed);--ok:light-dark(#1557c0,#8bb8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.b{min-height:44px;border-radius:10px;border:2px solid var(--ink);background:transparent;padding:8px 18px;font-weight:700}
+.b:disabled{opacity:.35;cursor:default}
+.pri{background:var(--band);border-color:var(--band);color:#fff}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top band">
+<style>
+.top{background:var(--band);color:#fff;padding-block:12px;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top h1{font-size:19px;flex:1;white-space:nowrap}
+.chip{background:rgba(0,0,0,.2);border-radius:99px;padding:3px 12px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip.low{background:#fff;color:#b3261e}
+@media(max-width:480px){.top h1{font-size:16px}.chip{padding:3px 10px;font-size:15px}}
+</style>
+<div class="wrap"><h1>Simulasi TOEFL ITP</h1><span class="chip" id="secChip" hidden></span><span class="chip" id="timer" hidden></span></div>
+</header>
+
+<main id="vStart">
+<section class="hero band">
+<style>
+.hero{background:var(--band);color:#fff;padding-block:clamp(22px,5vw,60px)}
+.hero .wrap{display:grid;gap:28px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h2{font-size:clamp(34px,6vw,52px)}
+.hero p{max-width:58ch;font-size:18px;margin:16px 0 20px}
+.pk{margin-bottom:18px}
+.pkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;max-width:540px;margin-top:8px}
+.pkgrid button{height:44px;border:2px solid #fff;border-radius:10px;background:transparent;color:#fff;font-weight:700;position:relative}
+.pkgrid button.on{background:#fff;color:#b3261e}
+.pkgrid button.done::after{content:"";position:absolute;top:4px;right:4px;width:7px;height:7px;border-radius:50%;background:currentColor}
+.hero .pknote{margin:8px 0 0;font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta .b{border-color:#fff;color:#fff}
+.cta .w{background:#fff;color:#b3261e}
+.prac{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:16px;max-width:52ch;cursor:pointer}
+.prac input{width:22px;height:22px;margin:2px 0 0;accent-color:#1d1b1b;flex:none}
+.sheet{background:#fff;color:#1d1b1b;border-radius:16px;padding:18px 20px;box-shadow:10px 12px 0 rgba(0,0,0,.18);transform:rotate(1.2deg)}
+.sheet h3{font-size:17px;display:flex;justify-content:space-between;border-bottom:2px solid #1d1b1b;padding-bottom:8px;margin-bottom:10px}
+.sheet h3 span{color:#df4336}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;row-gap:7px}
+.row{display:flex;align-items:center;gap:7px;font-weight:700;font-size:14px}
+.row b{width:1.7em;text-align:right;color:#8a7d7a}
+.row i{width:22px;height:22px;border-radius:50%;border:1.6px solid #df4336;display:grid;place-items:center;font-style:normal;font-size:11px;color:#df4336}
+.row i.x{background:#1d1b1b;border-color:#1d1b1b;color:#fff}
+</style>
+<div class="wrap">
+<div>
+<div class="pk"><b>Pilih paket soal</b><div class="pkgrid" id="pkgrid" role="group" aria-label="Pilih paket soal"></div><p class="pknote" id="pkNote"></p></div>
+<h2 id="heroTitle">140 soal, 115 menit, langsung dinilai</h2>
+<p id="heroText">Tiga section TOEFL ITP lengkap, termasuk Listening dengan suara AI, dengan jumlah soal dan batas waktu seperti ujian aslinya. Setelah selesai kamu langsung dapat perkiraan skor, transkrip, dan pembahasan untuk setiap soal.</p>
+<div class="cta">
+<button class="b w" data-mode="full" id="goFull">Mulai tes lengkap</button>
+<button class="b" data-mode="s1" id="goS1">Section 1 saja</button>
+<button class="b" data-mode="s2" id="goS2">Section 2 saja</button>
+<button class="b" data-mode="s3" id="goS3">Section 3 saja</button>
+</div>
+<label class="prac" id="pracRow"><input type="checkbox" id="practice"><span>Mode latihan: audio Listening boleh diputar ulang dan teks pertanyaannya ditampilkan. Biarkan kosong untuk kondisi seperti ujian asli.</span></label>
+</div>
+<div class="sheet" aria-hidden="true"><h3>Lembar jawaban <span>Section 1</span></h3><div class="rows" id="art"></div></div>
+</div>
+</section>
+
+<section class="band info">
+<style>
+.info{padding-block:clamp(26px,4vw,52px)}
+.info .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+@media(max-width:900px){.info .wrap{grid-template-columns:minmax(0,1fr)}}
+.sec h3{font-size:22px;margin-bottom:12px}
+.nums{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:8px}
+.nums div{font-family:Archivo,sans-serif;font-weight:800;font-size:44px;line-height:1;color:var(--band)}
+.nums small{display:block;font-family:"Atkinson Hyperlegible",sans-serif;font-weight:700;font-size:15px;color:var(--mut);margin-top:6px}
+.sec p{margin:6px 0 0;color:var(--mut)}
+.notes{grid-column:1/-1;border-top:2px solid var(--line);padding-top:18px;margin:0;padding-left:20px;color:var(--mut);font-size:15px}
+.notes li{margin-bottom:4px}
+</style>
+<div class="wrap">
+<div class="sec" id="infoS1"><h3>Section 1 · Listening</h3>
+<div class="nums"><div>50<small>soal</small></div><div>35<small>menit</small></div></div>
+<p>Part A: 30 percakapan pendek. Part B: 2 percakapan panjang. Part C: 3 kuliah singkat. Ada di semua paket kecuali Paket 1.</p></div>
+<div class="sec"><h3>Section 2 · Structure &amp; Written Expression</h3>
+<div class="nums"><div>40<small>soal</small></div><div>25<small>menit</small></div></div>
+<p>15 soal Structure (melengkapi kalimat) dan 25 soal Written Expression (mencari bagian yang salah).</p></div>
+<div class="sec"><h3>Section 3 · Reading Comprehension</h3>
+<div class="nums"><div>50<small>soal</small></div><div>55<small>menit</small></div></div>
+<p>5 bacaan akademik, masing-masing 10 soal: ide pokok, detail, kosakata, rujukan, dan kesimpulan.</p></div>
+<ul class="notes">
+<li>Suara Listening dibuat dengan AI (text-to-speech), jadi intonasinya bisa sedikit kaku dibanding rekaman asli. Pakai earphone.</li>
+<li>Semua soal ditulis khusus untuk latihan ini, bukan soal resmi ETS.</li>
+<li>Timer berjalan terus begitu section dimulai, seperti di ujian asli. Jawaban tersimpan otomatis di browser ini.</li>
+</ul>
+</div>
+</section>
+</main>
+
+<main id="vExam" class="band" hidden>
+<style>
+.exam{display:grid;gap:20px;padding-block:20px 48px}
+#vExam.rd .exam{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}
+@media(max-width:899px){#vExam.rd .exam{grid-template-columns:minmax(0,1fr)}}
+.passage{background:var(--soft);border-radius:14px;padding:16px 18px;max-height:calc(100vh - 100px);overflow:auto;position:sticky;top:72px;font-size:16.5px}
+@media(max-width:899px){.passage{position:static;max-height:46vh}}
+.passage h3{font-size:20px;margin-bottom:10px}
+.passage p{margin:0 0 12px;display:grid;grid-template-columns:1.5em minmax(0,1fr)}
+.passage p b{color:var(--band)}
+.qcol{max-width:760px;width:100%}
+.dir{color:var(--mut);font-size:15px;margin:0 0 8px}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.qhead span{font-family:Archivo,sans-serif;font-weight:800;font-size:24px}
+.qtext{font-size:19px;margin:14px 0 18px;line-height:1.8}
+.qtext:empty{display:none}
+.blank{display:inline-block;width:4.5em;border-bottom:2.5px solid var(--ink);vertical-align:-3px}
+.u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.u i{font-style:normal;font-size:13px;font-weight:700;color:var(--band);vertical-align:sub;margin-left:2px;display:inline-block}
+.player{display:flex;align-items:center;gap:14px;background:var(--soft);border-radius:14px;padding:14px 16px;margin:14px 0 18px}
+.play{flex:none;width:60px;height:60px;border-radius:50%;border:0;background:var(--band);color:#fff;display:grid;place-items:center}
+.play:disabled{background:var(--line);color:var(--mut);cursor:default}
+.play svg{width:26px;height:26px}
+.pinfo{flex:1}
+.pinfo b{display:block}
+.pinfo small{display:block;color:var(--mut);font-size:15px}
+.prog{height:8px;border-radius:99px;background:var(--line);margin-top:8px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--band)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:9px 14px;min-height:54px}
+.opt:hover{border-color:var(--band)}
+.bub{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--band);color:var(--band);display:grid;place-items:center;font-weight:700;font-size:15px}
+.opt.on{border-color:var(--fill)}
+.opt.on .bub{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.navrow{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.navrow .b{flex:1 1 120px}
+#flagBtn{min-height:40px;padding:4px 14px;font-size:15px}
+#flagBtn.on{background:var(--band);color:#fff;border-color:var(--band)}
+.gridhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px;border-top:2px solid var(--line);padding-top:16px}
+.gridhead span{color:var(--mut);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:12px}
+.grid button{height:44px;border:2px solid var(--line);border-radius:8px;background:transparent;font-weight:700;position:relative;font-size:15px}
+.grid button:disabled{opacity:.4;cursor:default}
+.grid .f{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.grid .cur{outline:3px solid var(--band);outline-offset:1px}
+.grid .fl::after{content:"";position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%;background:var(--band)}
+</style>
+<div class="wrap exam">
+<div class="passage" id="passage" hidden></div>
+<div class="qcol">
+<p class="dir" id="dir"></p>
+<div class="qhead"><span id="qnum"></span><button class="b" id="flagBtn" aria-pressed="false">Tandai ragu</button></div>
+<div class="player" id="player" hidden>
+<button class="play" id="playBtn" aria-label="Putar audio"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
+<div class="pinfo"><b id="pLabel">Putar audio</b><small id="pSub"></small><div class="prog"><i id="pBar"></i></div></div>
+</div>
+<div class="qtext" id="qtext"></div>
+<div class="opts" id="opts" role="radiogroup" aria-label="Pilihan jawaban"></div>
+<div class="navrow"><button class="b" id="prev">Sebelumnya</button><button class="b pri" id="next">Berikutnya</button></div>
+<div class="gridhead"><span id="answered"></span><button class="b" id="finish">Selesaikan section</button></div>
+<div class="grid" id="grid"></div>
+</div>
+</div>
+<audio id="au" preload="none"></audio>
+</main>
+
+<main id="vResult" hidden>
+<section class="band rhero">
+<style>
+.rhero{background:var(--band);color:#fff;padding-block:clamp(24px,5vw,56px)}
+.rhero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.rhero .wrap{grid-template-columns:minmax(0,1fr)}}
+.big{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(72px,14vw,128px);line-height:.95}
+.rhero h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.rhero p{margin:10px 0 0;opacity:.95;max-width:52ch}
+.scards{display:grid;gap:12px}
+.scard{background:#fff;color:#1d1b1b;border-radius:14px;padding:14px 18px}
+.scard h3{font-size:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.scard h3 span{color:#df4336}
+.bars{display:grid;gap:8px;margin-top:10px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:15px}
+.bar>div{height:12px;background:#f4dcd8;border-radius:99px;overflow:hidden}
+.bar>div i{display:block;height:100%;background:#1d1b1b;border-radius:99px}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.ract{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.ract .b{border-color:#fff;color:#fff}
+.ract .w{background:#fff;color:#b3261e}
+</style>
+<div class="wrap">
+<div><h2 id="rTitle"></h2><div class="big" id="rBig"></div><p id="rNote"></p>
+<div class="ract"><button class="b w" id="again">Ulangi dari awal</button></div></div>
+<div class="scards" id="scards"></div>
+</div>
+</section>
+<section class="band review">
+<style>
+.review{padding-block:clamp(24px,4vw,48px)}
+.review h2{font-size:clamp(26px,4vw,36px)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}
+.filters .b{font-size:15px}
+.filters .on{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.rv{border-top:2px solid var(--line);padding:16px 0;max-width:820px}
+.rv header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700}
+.tag{border-radius:99px;padding:1px 12px;font-size:14px;border:2px solid currentColor}
+.tag.ok{color:var(--ok)}.tag.no{color:var(--band)}.tag.na{color:var(--mut)}
+.rv .src{color:var(--mut);font-size:15px;margin:6px 0 0}
+.rv .qt{font-size:17.5px;margin:6px 0;line-height:1.75}
+.rv .ans{margin:6px 0;font-size:16px}
+.rv .ans b{color:var(--ok)}
+.rv .ans s{color:var(--band)}
+.rv .ex{background:var(--soft);border-radius:10px;padding:10px 14px;margin:8px 0 0;font-size:16px}
+.rv details{margin:8px 0;font-size:16px}
+.rv summary{cursor:pointer;font-weight:700;min-height:32px}
+.rv details p{margin:4px 0}
+.rplay{min-height:40px;padding:4px 14px;font-size:15px;margin:6px 0}
+</style>
+<div class="wrap">
+<h2>Pembahasan</h2>
+<div class="filters" id="filters">
+<button class="b on" data-f="all">Semua</button><button class="b" data-f="wrong">Salah &amp; kosong</button><button class="b" data-f="flag">Ditandai ragu</button>
+</div>
+<div id="rlist"></div>
+</div>
+</section>
+</main>
+
+<div id="modal" hidden>
+<style>
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:16px;z-index:20}
+#modal .box{background:var(--bg);color:var(--ink);border-radius:16px;padding:22px;max-width:440px;width:100%}
+#modal p{margin:0 0 18px;font-size:18px}
+#mBtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+</style>
+<div class="box" role="dialog" aria-modal="true" aria-labelledby="mText"><p id="mText"></p><div id="mBtns"></div></div>
+</div>
+
+<script>
+{
+const META=[{"l": false, "a": ""}, {"l": true, "a": "audio/"}, {"l": true, "a": "audio/p3/"}, {"l": true, "a": "audio/p4/"}, {"l": true, "a": "audio/p5/"}, {"l": true, "a": "audio/p6/"}, {"l": true, "a": "audio/p7/"}, {"l": true, "a": "audio/p8/"}, {"l": true, "a": "audio/p9/"}, {"l": true, "a": "audio/p10/"}];
+const L='ABCD',KEY='toefl-itp-sim-v1';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CONV={1:[24,25,26,27,28,29,30,31,32,32,33,35,37,38,39,41,41,42,43,44,45,45,46,47,47,48,48,49,49,50,51,51,52,52,53,54,54,55,56,57,57,58,59,60,61,62,63,65,66,67,68],
+2:[20,20,21,22,23,25,26,27,29,31,33,35,36,37,38,40,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,60,61,63,65,67,68],
+3:[21,22,23,23,24,25,26,27,28,28,29,30,31,32,34,35,36,37,38,39,40,41,42,43,43,44,45,46,46,47,48,48,49,50,51,52,52,53,54,54,55,56,57,58,59,60,61,63,65,66,67]};
+const NAME={1:'Section 1',2:'Section 2',3:'Section 3'},LONG={1:'Section 1: Listening, 50 soal dalam 35 menit',2:'Section 2: Structure & Written Expression, 40 soal dalam 25 menit',3:'Section 3: Reading, 50 soal dalam 55 menit'};
+const TIME={1:2100,2:1500,3:3300};
+const DIR={st:'Structure: pilih jawaban yang paling tepat untuk melengkapi kalimat.',we:'Written Expression: pilih bagian bergaris bawah yang SALAH dan harus diperbaiki.',rd:'Reading: baca teksnya, lalu pilih jawaban yang paling tepat.',
+la:'Listening Part A: dengarkan percakapan pendek dan pertanyaannya, lalu pilih jawaban yang paling tepat.',lb:'Listening Part B: percakapan panjang diputar di soal pertama setiap kelompok, lalu setiap soal berisi pertanyaannya saja.',lc:'Listening Part C: kuliah singkat diputar di soal pertama setiap kelompok, lalu setiap soal berisi pertanyaannya saja.'};
+const SPK={M:'Pria',W:'Wanita'};
+
+function build(p){
+ const P=PK[p],s={};
+ s[2]=[...P.structure.map(x=>({t:'st',...x})),...P.written.map(x=>({t:'we',...x,o:[...x.s.matchAll(/\[([^\]]+)\]/g)].map(m=>m[1])}))];
+ s[3]=P.reading.flatMap((r,pi)=>r.qs.map(x=>({t:'rd',pi,...x})));
+ if(P.listening){
+  const Lx=P.listening;let n=0;s[1]=[];
+  Lx.A.forEach(x=>{n++;s[1].push({t:'la',n,...x,au:`${P.audio}l${String(n).padStart(2,'0')}.mp3`})});
+  ['B','C'].forEach(part=>Lx[part].forEach((g,gi)=>g.qs.forEach((x,j)=>{n++;s[1].push({t:part==='B'?'lb':'lc',n,g,first:j===0,firstN:n-j,...x,au:`${P.audio}l${String(n).padStart(2,'0')}.mp3`})})));
+ }
+ return s;
+}
+const PK={},ITEMS={},HK='toefl-itp-hist',UK='toefl-itp-ui';
+async function getPack(i){if(!PK[i]){const r=await fetch(`packs/p${i+1}.json`);if(!r.ok)throw new Error('HTTP '+r.status);const P=await r.json();P.audio=META[i].a;PK[i]=P;ITEMS[i]=build(i)}return PK[i]}
+const lget=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let st={view:'start'},mAct=[],ui={pack:Math.min(lget(UK,{}).pack??META.length-1,META.length-1),practice:false},playing=false;
+const I=()=>ITEMS[st.pack||0];
+const seq=s=>s.mode==='full'?(META[s.pack||0].l?[1,2,3]:[2,3]):[+s.mode.slice(1)];
+
+const fresh=mode=>{const s={view:'exam',mode,pack:ui.pack,practice:ui.practice,idx:0,ans:{1:Array(50).fill(-1),2:Array(40).fill(-1),3:Array(50).fill(-1)},flag:{1:[],2:[],3:[]},left:{...TIME},done:{1:false,2:false,3:false},played:[],filter:'all',paused:false};s.sec=seq(s)[0];return s};
+function norm(s){if(!s||!s.ans)return null;s.pack=s.pack||0;s.ans[1]=s.ans[1]||Array(50).fill(-1);s.flag[1]=s.flag[1]||[];s.left[1]=s.left[1]??TIME[1];s.done[1]=!!s.done[1];s.played=s.played||[];s.paused=false;return s}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function load(){try{return norm(JSON.parse(localStorage.getItem(KEY)))}catch(e){return null}}
+function clear(){try{localStorage.removeItem(KEY)}catch(e){}}
+const fmt=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+
+function qHTML(q){
+ if(q.t==='we'){let i=0;return esc(q.s).replace(/\[([^\]]+)\]/g,(m,p)=>`<span class="u">${p}<i>${L[i++]}</i></span>`)}
+ if(q.t==='st')return esc(q.q).replace('____','<span class="blank" aria-label="kosong"></span>');
+ return esc(q.q);
+}
+function script(q){
+ if(q.t==='la')return q.d.map(([s,t])=>`<p><b>${SPK[s]}:</b> ${esc(t)}</p>`).join('')+`<p><b>Narator:</b> ${esc(q.q)}</p>`;
+ if(q.t==='lb')return `<p><i>${esc(q.g.intro)}</i></p>`+q.g.d.map(([s,t])=>`<p><b>${SPK[s]}:</b> ${esc(t)}</p>`).join('');
+ return `<p><i>${esc(q.g.intro)}</i></p>`+q.g.t.map(t=>`<p>${esc(t)}</p>`).join('');
+}
+
+function renderArt(){
+ const fills=[2,0,3,1,1,2,0,3,2,1,0,2];
+ $('art').innerHTML=fills.map((f,r)=>`<div class="row"><b>${r+1}</b>${[0,1,2,3].map(i=>`<i class="${r<9&&i===f?'x':''}">${L[i]}</i>`).join('')}</div>`).join('');
+}
+function renderStart(){
+ const hasL=META[ui.pack].l,hist=lget(HK,{}),h=hist[ui.pack];
+ $('pkgrid').innerHTML=META.map((m,i)=>`<button data-pack="${i}" class="${i===ui.pack?'on':''}${hist[i]?' done':''}" aria-pressed="${i===ui.pack}" aria-label="Paket ${i+1}">${i+1}</button>`).join('');
+ $('pkNote').textContent=`Paket ${ui.pack+1}: `+(hasL?'3 section dengan Listening':'Section 2 dan 3, tanpa Listening')+(h?`. Skor terakhir ${h.s} (${h.d})`:'')+'.';
+ $('goS1').hidden=!hasL;$('pracRow').hidden=!hasL;$('infoS1').style.opacity=hasL?1:.45;
+ $('heroTitle').textContent=hasL?'140 soal, 115 menit, langsung dinilai':'90 soal, 80 menit, langsung dinilai';
+ $('heroText').textContent=hasL?'Tiga section TOEFL ITP lengkap, termasuk Listening dengan suara AI, dengan jumlah soal dan batas waktu seperti ujian aslinya. Setelah selesai kamu langsung dapat perkiraan skor, transkrip, dan pembahasan untuk setiap soal.':'Paket pertama: Section 2 dan 3 tanpa Listening, dengan jumlah soal dan batas waktu seperti ujian aslinya. Setelah selesai kamu langsung dapat perkiraan skor dan pembahasan untuk setiap soal.';
+ $('practice').checked=ui.practice;
+}
+
+function stopAudio(){const a=$('au');a.pause();playing=false}
+function setPlayer(q){
+ const pl=$('player');
+ if(q.t[0]!=='l'){pl.hidden=true;return}
+ pl.hidden=false;
+ const done=st.played.includes(st.idx),once=!st.practice;
+ $('playBtn').disabled=(once&&done)||playing;
+ $('pLabel').textContent=playing?'Sedang diputar…':done?(once?'Sudah diputar':'Putar ulang'):'Putar audio';
+ $('pSub').textContent=q.t==='la'?'Percakapan dan pertanyaan':q.first?(q.t==='lb'?'Percakapan lengkap, lalu pertanyaan':'Kuliah lengkap, lalu pertanyaan'):`Pertanyaan saja. ${q.t==='lb'?'Percakapan':'Kuliahnya'} ada di soal ${q.firstN}.`;
+ if(!playing)$('pBar').style.width=done?'100%':'0';
+}
+function renderExam(){
+ const s=st.sec,it=I()[s],q=it[st.idx],a=st.ans[s][st.idx];
+ $('secChip').textContent=NAME[s];
+ $('qnum').textContent=`Soal ${st.idx+1} / ${it.length}`;
+ $('dir').textContent=DIR[q.t];
+ const pas=$('passage'),key=st.pack+'-'+q.pi;
+ if(q.t==='rd'){
+  pas.hidden=false;
+  if(pas.dataset.k!==key){const r=PK[st.pack].reading[q.pi];pas.innerHTML=`<h3>Bacaan ${q.pi+1}: ${esc(r.title)}</h3>`+r.p.map((t,i)=>`<p><b>${i+1}</b><span>${esc(t)}</span></p>`).join('');pas.dataset.k=key;pas.scrollTop=0}
+ }else{pas.hidden=true;pas.dataset.k=''}
+ $('vExam').classList.toggle('rd',q.t==='rd');
+ setPlayer(q);
+ $('qtext').innerHTML=q.t[0]==='l'?(st.practice?esc(q.q):''):qHTML(q);
+ $('opts').innerHTML=q.o.map((o,i)=>`<button class="opt${a===i?' on':''}" role="radio" aria-checked="${a===i}" data-i="${i}"><span class="bub">${L[i]}</span><span>${esc(o)}</span></button>`).join('');
+ const fl=st.flag[s].includes(st.idx);
+ $('flagBtn').classList.toggle('on',fl);$('flagBtn').setAttribute('aria-pressed',fl);$('flagBtn').textContent=fl?'Ditandai ragu':'Tandai ragu';
+ const lock=playing&&!st.practice;
+ $('prev').disabled=st.idx===0||lock;$('next').disabled=lock;$('finish').disabled=lock;
+ $('next').textContent=st.idx===it.length-1?'Selesaikan section':'Berikutnya';
+ renderGrid(lock);renderTimer();
+}
+function renderGrid(lock){
+ const s=st.sec,n=I()[s].length;
+ $('grid').innerHTML=I()[s].map((q,i)=>`<button data-g="${i}" ${lock?'disabled':''} class="${st.ans[s][i]>=0?'f':''}${st.flag[s].includes(i)?' fl':''}${i===st.idx?' cur':''}" aria-label="Soal ${i+1}">${i+1}</button>`).join('');
+ $('answered').textContent=`${st.ans[s].filter(x=>x>=0).length} dari ${n} terjawab`;
+}
+function renderTimer(){const t=st.left[st.sec];$('timer').textContent=fmt(t);$('timer').classList.toggle('low',t<=300)}
+
+function go(i){stopAudio();st.idx=i;save();renderExam();window.scrollTo(0,0)}
+
+function modal(text,btns){st.paused=true;mAct=btns;$('mText').textContent=text;$('mBtns').innerHTML=btns.map((b,i)=>`<button class="b${i===btns.length-1?' pri':''}" data-m="${i}">${esc(b[0])}</button>`).join('');$('modal').hidden=false;$('mBtns').lastElementChild.focus()}
+
+function askFinish(){
+ const s=st.sec,left=st.ans[s].filter(x=>x<0).length;
+ modal(`Selesaikan ${NAME[s]}?`+(left?` Masih ada ${left} soal yang belum dijawab.`:' Semua soal sudah dijawab.')+' Setelah diselesaikan, jawaban tidak bisa diubah.',[['Kembali',null],['Ya, selesaikan',()=>endSection(false)]]);
+}
+function endSection(auto){
+ stopAudio();
+ const s=st.sec,q=seq(st),nx=q[q.indexOf(s)+1];st.done[s]=true;
+ if(nx){
+  st.sec=nx;st.idx=0;save();show();
+  modal((auto?`Waktu ${NAME[s]} habis. `:`${NAME[s]} selesai. `)+`Berikutnya ${LONG[nx]}. Timer mulai saat kamu menekan tombol.`,[[`Mulai ${NAME[nx]}`,null]]);
+  return;
+ }
+ st.view='result';save();
+ {const sc=seq(st).map(x=>CONV[x][score(x)]),n=sc.length,tot=n===3?Math.round((sc[0]+sc[1]+sc[2])*10/3):n===2?Math.round((sc[0]+sc[1])*5):sc[0],hist=lget(HK,{}),d=new Date();hist[st.pack]={s:n>1?Math.min(677,Math.max(310,tot)):`${NAME[seq(st)[0]]}: ${tot}`,d:d.toLocaleDateString('id-ID',{day:'numeric',month:'short'})};lset(HK,hist)}
+ show();
+ if(auto)modal(`Waktu ${NAME[s]} habis. Jawabanmu sudah dinilai.`,[['Lihat hasil',null]]);
+}
+
+function score(s){return I()[s].reduce((c,q,i)=>c+(st.ans[s][i]===q.a?1:0),0)}
+function part(s,f){let c=0,n=0;I()[s].forEach((q,i)=>{if(f(q)){n++;if(st.ans[s][i]===q.a)c++}});return[c,n]}
+const bar=(label,[c,n])=>`<div class="bar"><span>${esc(label)}</span><div><i style="width:${Math.round(c/n*100)}%"></i></div><b>${c}/${n}</b></div>`;
+
+function renderResult(){
+ const secs=seq(st),c={},v={};
+ secs.forEach(s=>{c[s]=score(s);v[s]=CONV[s][c[s]]});
+ const P=PK[st.pack];let cards='';
+ if(c[1]!==undefined)cards+=`<div class="scard"><h3>Section 1 · Listening <span>${c[1]}/50 benar · skor ${v[1]}</span></h3><div class="bars">${bar('Part A',part(1,q=>q.t==='la'))}${bar('Part B',part(1,q=>q.t==='lb'))}${bar('Part C',part(1,q=>q.t==='lc'))}</div></div>`;
+ if(c[2]!==undefined)cards+=`<div class="scard"><h3>Section 2 · Structure &amp; Written Expression <span>${c[2]}/40 benar · skor ${v[2]}</span></h3><div class="bars">${bar('Structure',part(2,q=>q.t==='st'))}${bar('Written Expr.',part(2,q=>q.t==='we'))}</div></div>`;
+ if(c[3]!==undefined)cards+=`<div class="scard"><h3>Section 3 · Reading <span>${c[3]}/50 benar · skor ${v[3]}</span></h3><div class="bars">${P.reading.map((r,pi)=>bar(`Bacaan ${pi+1}`,part(3,q=>q.pi===pi))).join('')}</div></div>`;
+ $('scards').innerHTML=cards;
+ const tag=`Paket ${st.pack+1}. `,cav=' Ini perkiraan dari tabel konversi latihan, bukan skor resmi.';
+ if(secs.length===3){
+  const tot=Math.min(677,Math.max(310,Math.round((v[1]+v[2]+v[3])*10/3)));
+  $('rTitle').textContent='Perkiraan skor TOEFL ITP';$('rBig').textContent=tot;
+  $('rNote').textContent=tag+`Listening ${v[1]}, Structure ${v[2]}, Reading ${v[3]}.`+cav;
+ }else if(secs.length===2){
+  const tot=Math.min(677,Math.max(310,Math.round((v[2]+v[3])*5)));
+  $('rTitle').textContent='Perkiraan skor TOEFL ITP';$('rBig').textContent=tot;
+  $('rNote').textContent=tag+`Structure ${v[2]}, Reading ${v[3]}. Skor total menganggap nilai Listening setara rata-rata dua section ini.`+cav;
+ }else{
+  const s=secs[0];
+  $('rTitle').textContent=`Perkiraan skor ${NAME[s]}`;$('rBig').textContent=v[s];
+  $('rNote').textContent=tag+`${c[s]} dari ${I()[s].length} soal benar. Skor per section kira-kira 31 sampai 68.`+cav;
+ }
+ [...$('filters').children].forEach(b=>b.classList.toggle('on',b.dataset.f===st.filter));
+ renderReview();
+}
+function renderReview(){
+ let out='';
+ seq(st).forEach(s=>I()[s].forEach((q,i)=>{
+  const a=st.ans[s][i],ok=a===q.a,fl=st.flag[s].includes(i);
+  if(st.filter==='wrong'&&ok)return;
+  if(st.filter==='flag'&&!fl)return;
+  const tag=a<0?'<span class="tag na">Kosong</span>':ok?'<span class="tag ok">Benar</span>':'<span class="tag no">Salah</span>';
+  let src='';
+  if(q.t==='rd')src=`<p class="src">Bacaan ${q.pi+1}: ${esc(PK[st.pack].reading[q.pi].title)}</p>`;
+  if(q.t[0]==='l')src=`<button class="b rplay" data-au="${q.au}">Putar audio soal ${q.n}</button>${q.t!=='la'&&!q.first?` <button class="b rplay" data-au="${I()[1][q.firstN-1].au}">Putar percakapan (soal ${q.firstN})</button>`:''}<details><summary>Transkrip</summary>${script(q)}</details>`;
+  const mine=a<0?'tidak dijawab':`${L[a]}. ${esc(q.o[a])}`;
+  out+=`<article class="rv"><header><span>${NAME[s]} · Soal ${i+1}${fl?' · ditandai':''}</span>${tag}</header>${src}<p class="qt">${qHTML(q)}</p><p class="ans">Jawabanmu: ${ok?`<b>${mine}</b>`:`<s>${mine}</s>`}${ok?'':`<br>Kunci: <b>${L[q.a]}. ${esc(q.o[q.a])}</b>`}</p><p class="ex">${esc(q.e)}</p></article>`;
+ }));
+ $('rlist').innerHTML=out||'<p>Tidak ada soal untuk filter ini.</p>';
+}
+
+function show(){
+ stopAudio();
+ $('vStart').hidden=st.view!=='start';$('vExam').hidden=st.view!=='exam';$('vResult').hidden=st.view!=='result';
+ const ex=st.view==='exam';$('secChip').hidden=!ex;$('timer').hidden=!ex;
+ if(ex)renderExam();if(st.view==='result')renderResult();if(st.view==='start')renderStart();
+ window.scrollTo(0,0);
+}
+async function begin(mode){
+ try{await getPack(ui.pack)}catch(e){modal('Soal paket ini gagal dimuat. Periksa koneksi internet lalu coba lagi.',[['Tutup',null]]);return}
+ lset(UK,{pack:ui.pack});st=fresh(mode);save();show();
+ modal(`${LONG[st.sec]}.`+(st.sec===1?' Tekan tombol putar di setiap soal untuk mendengar audionya.':'')+' Timer mulai saat kamu menekan tombol.',[['Mulai',null]]);
+}
+
+const au=$('au');
+au.addEventListener('playing',()=>{if(st.view==='exam'&&playing&&!st.played.includes(st.idx)){st.played.push(st.idx);save()}});
+au.addEventListener('timeupdate',()=>{if(au.duration&&st.view==='exam')$('pBar').style.width=(au.currentTime/au.duration*100)+'%'});
+au.addEventListener('ended',()=>{playing=false;if(st.view==='exam')renderExam()});
+au.addEventListener('error',()=>{if(!playing)return;playing=false;if(st.view==='exam'){renderExam();$('pLabel').textContent='Audio gagal dimuat. Coba lagi.'}});
+function playItem(){
+ const q=I()[1][st.idx];if(!q||playing)return;
+ if(!st.practice&&st.played.includes(st.idx))return;
+ au.src=q.au;playing=true;renderExam();
+ au.play().catch(()=>{playing=false;renderExam();$('pLabel').textContent='Audio belum bisa diputar. Ketuk lagi.'});
+}
+
+document.addEventListener('change',e=>{if(e.target.id==='practice')ui.practice=e.target.checked});
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.pack){ui.pack=+t.dataset.pack;lset(UK,{pack:ui.pack});renderStart();getPack(ui.pack).catch(()=>{});return}
+ if(t.dataset.mode){const s=load();if(s&&s.view==='exam')modal('Tes yang sedang berjalan akan dihapus. Mulai tes baru?',[['Batal',null],['Mulai baru',()=>begin(t.dataset.mode)]]);else begin(t.dataset.mode);return}
+ if(t.dataset.au){au.src=t.dataset.au;au.play().catch(()=>{});return}
+ if(t.id==='playBtn'){playItem();return}
+ if(t.dataset.i!==undefined&&t.closest('#opts')){const i=+t.dataset.i,s=st.sec;st.ans[s][st.idx]=st.ans[s][st.idx]===i?-1:i;save();renderExam();return}
+ if(t.dataset.g!==undefined){go(+t.dataset.g);return}
+ if(t.dataset.m!==undefined){$('modal').hidden=true;st.paused=false;const f=mAct[+t.dataset.m][1];save();if(f)f();return}
+ if(t.dataset.f){st.filter=t.dataset.f;save();renderResult();return}
+ switch(t.id){
+  case 'prev':if(st.idx>0)go(st.idx-1);break;
+  case 'next':if(st.idx<I()[st.sec].length-1)go(st.idx+1);else askFinish();break;
+  case 'finish':askFinish();break;
+  case 'flagBtn':{const f=st.flag[st.sec],k=f.indexOf(st.idx);k<0?f.push(st.idx):f.splice(k,1);save();renderExam();break}
+  case 'again':modal('Hapus semua jawaban dan kembali ke awal?',[['Batal',null],['Ya, ulangi',()=>{clear();st={view:'start'};show()}]]);break;
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(st.view!=='exam'||!$('modal').hidden||e.target.closest('input,textarea'))return;
+ const k=e.key.toUpperCase(),lock=playing&&!st.practice;
+ if(k.length===1&&'ABCD'.includes(k)){st.ans[st.sec][st.idx]='ABCD'.indexOf(k);save();renderExam()}
+ else if(e.key==='ArrowRight'&&!lock&&st.idx<I()[st.sec].length-1)go(st.idx+1);
+ else if(e.key==='ArrowLeft'&&!lock&&st.idx>0)go(st.idx-1);
+});
+
+setInterval(()=>{
+ if(st.view!=='exam'||st.paused)return;
+ st.left[st.sec]--;
+ if(st.left[st.sec]<=0){st.left[st.sec]=0;renderTimer();endSection(true);return}
+ renderTimer();if(st.left[st.sec]%5===0)save();
+},1000);
+
+async function start(data){
+ renderArt();
+ let s=data&&data.ans?norm(data):load();
+ if(s&&s.pack>=META.length)s=null;
+ if(s)try{await getPack(s.pack)}catch(e){s=null}
+ if(s&&s.view==='result'){st=s;show();return}
+ if(s&&s.view==='exam'){st=s;show();modal('Ada tes yang belum selesai. Timer berjalan lagi saat kamu melanjutkan.',[['Mulai dari awal',()=>{clear();st={view:'start'};show()}],['Lanjutkan',null]]);return}
+ st={view:'start'};show();
+}
+window.claude?.hot?.snapshot?.(()=>st);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

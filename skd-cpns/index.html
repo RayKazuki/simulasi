@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi SKD CPNS</title>
+<meta name="claude:search" content="Simulasi ujian SKD CPNS berbahasa Indonesia dengan sistem mirip CAT BKN: 30 soal TWK, TIU, dan TKP, timer, navigasi nomor soal, dan tanda ragu. Setelah selesai peserta mendapat skor per subtes, perbandingan dengan nilai ambang batas, serta kunci dan pembahasan setiap soal. Tampilannya seperti lembar jawaban bubble berwarna merah. Disebut juga try out CPNS atau latihan tes CAT.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151313);--ink:light-dark(#191717,#f2eeed);--band:light-dark(#df4336,#a8342a);--soft:light-dark(#fdeeec,#261d1c);--line:light-dark(#ecd4d0,#3d2f2d);--mut:light-dark(#5f5552,#bcb0ae);--fill:light-dark(#1d1b1b,#f2eeed);--ok:light-dark(#1557c0,#8bb8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.b{min-height:44px;border-radius:10px;border:2px solid var(--ink);background:transparent;padding:8px 18px;font-weight:700}
+.b:disabled{opacity:.35;cursor:default}
+.pri{background:var(--band);border-color:var(--band);color:#fff}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{background:var(--band);color:#fff;padding-block:12px;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top h1{font-size:19px;flex:1;white-space:nowrap}
+.chip{background:rgba(0,0,0,.2);border-radius:99px;padding:3px 12px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip.low{background:#fff;color:#b3261e}
+@media(max-width:480px){.top h1{font-size:16px}.chip{padding:3px 10px;font-size:15px}}
+
+.hero{background:var(--band);color:#fff;padding-block:clamp(22px,5vw,60px)}
+.hero .wrap{display:grid;gap:28px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h2{font-size:clamp(34px,6vw,52px)}
+.hero p{max-width:58ch;font-size:18px;margin:16px 0 20px}
+.pk{margin-bottom:18px}
+.pkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;max-width:540px;margin-top:8px}
+.pkgrid button{height:44px;border:2px solid #fff;border-radius:10px;background:transparent;color:#fff;font-weight:700;position:relative}
+.pkgrid button.on{background:#fff;color:#b3261e}
+.pkgrid button.done::after{content:"";position:absolute;top:4px;right:4px;width:7px;height:7px;border-radius:50%;background:currentColor}
+.pknote{margin:8px 0 0!important;font-size:15px!important}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta .b{border-color:#fff;color:#fff}
+.cta .w{background:#fff;color:#b3261e}
+.last{margin:14px 0 0;font-size:15px}
+.sheet{background:#fff;color:#1d1b1b;border-radius:16px;padding:18px 20px;box-shadow:10px 12px 0 rgba(0,0,0,.18);transform:rotate(1.2deg)}
+.sheet h3{font-size:17px;display:flex;justify-content:space-between;border-bottom:2px solid #1d1b1b;padding-bottom:8px;margin-bottom:10px}
+.sheet h3 span{color:#df4336}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;row-gap:7px}
+.row{display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px}
+.row b{width:1.7em;text-align:right;color:#8a7d7a}
+.row i{width:21px;height:21px;border-radius:50%;border:1.6px solid #df4336;display:grid;place-items:center;font-style:normal;font-size:11px;color:#df4336}
+.row i.x{background:#1d1b1b;border-color:#1d1b1b;color:#fff}
+
+.info{padding-block:clamp(26px,4vw,52px)}
+.info .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+@media(max-width:900px){.info .wrap{grid-template-columns:minmax(0,1fr)}}
+.sec h3{font-size:22px;margin-bottom:12px}
+.nums{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:8px}
+.nums div{font-family:Archivo,sans-serif;font-weight:800;font-size:44px;line-height:1;color:var(--band)}
+.nums small{display:block;font-family:"Atkinson Hyperlegible",sans-serif;font-weight:700;font-size:15px;color:var(--mut);margin-top:6px}
+.sec p{margin:6px 0 0;color:var(--mut)}
+.notes{grid-column:1/-1;border-top:2px solid var(--line);padding-top:18px;margin:0;padding-left:20px;color:var(--mut);font-size:15px}
+.notes li{margin-bottom:4px}
+
+.exam{padding-block:20px 48px}
+.qcol{max-width:760px;width:100%;margin-inline:auto}
+.dir{color:var(--mut);font-size:15px;margin:0 0 8px}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.qhead span{font-family:Archivo,sans-serif;font-weight:800;font-size:24px}
+.qtext{font-size:19px;margin:14px 0 18px;line-height:1.7}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:9px 14px;min-height:54px}
+.opt:hover{border-color:var(--band)}
+.bub{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--band);color:var(--band);display:grid;place-items:center;font-weight:700;font-size:15px}
+.opt.on{border-color:var(--fill)}
+.opt.on .bub{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.navrow{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.navrow .b{flex:1 1 120px}
+#flagBtn{min-height:40px;padding:4px 14px;font-size:15px}
+#flagBtn.on{background:var(--band);color:#fff;border-color:var(--band)}
+.gridhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px;border-top:2px solid var(--line);padding-top:16px}
+.gridhead span{color:var(--mut);font-size:15px}
+.glabel{font-weight:700;font-size:14px;color:var(--mut);margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:6px}
+.grid button{height:44px;border:2px solid var(--line);border-radius:8px;background:transparent;font-weight:700;position:relative;font-size:15px}
+.grid .f{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.grid .cur{outline:3px solid var(--band);outline-offset:1px}
+.grid .fl::after{content:"";position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%;background:var(--band)}
+
+.rhero{background:var(--band);color:#fff;padding-block:clamp(24px,5vw,56px)}
+.rhero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.rhero .wrap{grid-template-columns:minmax(0,1fr)}}
+.big{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(64px,13vw,120px);line-height:.95}
+.rhero h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.rhero p{margin:10px 0 0;opacity:.95;max-width:52ch}
+.scards{display:grid;gap:12px}
+.scard{background:#fff;color:#1d1b1b;border-radius:14px;padding:14px 18px}
+.scard h3{font-size:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.scard h3 span{font-family:"Atkinson Hyperlegible",sans-serif;font-size:15px;border-radius:99px;padding:1px 12px;border:2px solid currentColor}
+.scard .pass{color:#1557c0}.scard .fail{color:#df4336}
+.meter{position:relative;height:14px;background:#f4dcd8;border-radius:99px;margin:12px 0 6px}
+.meter i{position:absolute;inset:0 auto 0 0;background:#1d1b1b;border-radius:99px}
+.meter u{position:absolute;top:-5px;bottom:-5px;width:3px;background:#df4336;text-decoration:none}
+.scard p{margin:0;font-size:15px;color:#5f5552}
+.ract{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.ract .b{border-color:#fff;color:#fff}
+.ract .w{background:#fff;color:#b3261e}
+
+.review{padding-block:clamp(24px,4vw,48px)}
+.review h2{font-size:clamp(26px,4vw,36px)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}
+.filters .b{font-size:15px}
+.filters .on{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.rv{border-top:2px solid var(--line);padding:16px 0;max-width:820px}
+.rv header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700}
+.tag{border-radius:99px;padding:1px 12px;font-size:14px;border:2px solid currentColor}
+.tag.ok{color:var(--ok)}.tag.no{color:var(--band)}.tag.na{color:var(--mut)}
+.rv .qt{font-size:17.5px;margin:6px 0;line-height:1.7}
+.rv .ans{margin:6px 0;font-size:16px}
+.rv .ans b{color:var(--ok)}
+.rv .ans s{color:var(--band)}
+.rv .pts{list-style:none;padding:0;margin:6px 0;font-size:16px;display:grid;gap:3px}
+.rv .pts li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:6px}
+.rv .pts b{font-variant-numeric:tabular-nums;color:var(--mut)}
+.rv .pts .me{font-weight:700}
+.rv .pts .me b{color:var(--ink)}
+.rv .ex{background:var(--soft);border-radius:10px;padding:10px 14px;margin:8px 0 0;font-size:16px}
+
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:16px;z-index:20}
+#modal .box{background:var(--bg);color:var(--ink);border-radius:16px;padding:22px;max-width:440px;width:100%}
+#modal p{margin:0 0 18px;font-size:18px}
+#mBtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+</style>
+</head>
+<body>
+
+<header class="top band">
+<div class="wrap"><h1>Simulasi SKD CPNS</h1><span class="chip" id="secChip" hidden></span><span class="chip" id="timer" hidden></span></div>
+</header>
+
+<main id="vStart">
+<section class="hero band">
+<div class="wrap">
+<div>
+<div class="pk"><b>Pilih paket soal</b><div class="pkgrid" id="pkgrid" role="group" aria-label="Pilih paket soal"></div><p class="pknote" id="pkNote"></p></div>
+<h2>30 soal, 27 menit, langsung dinilai</h2>
+<p>Setiap paket latihan SKD berisi 10 soal TWK, 10 TIU, dan 10 TKP. Seperti CAT BKN, satu timer berjalan untuk semua soal dan kamu bebas lompat antarnomor. Setelah selesai kamu langsung melihat skor per subtes, perbandingannya dengan nilai ambang batas, dan pembahasan setiap soal.</p>
+<div class="cta">
+<button class="b w" data-mode="all">Mulai tes lengkap</button>
+<button class="b" data-mode="twk">TWK saja</button>
+<button class="b" data-mode="tiu">TIU saja</button>
+<button class="b" data-mode="tkp">TKP saja</button>
+</div>
+</div>
+<div class="sheet" aria-hidden="true"><h3>Lembar jawaban <span>SKD</span></h3><div class="rows" id="art"></div></div>
+</div>
+</section>
+
+<section class="band info">
+<div class="wrap">
+<div class="sec"><h3>TWK · Wawasan Kebangsaan</h3>
+<div class="nums"><div>10<small>soal</small></div><div>65<small>ambang dari 150</small></div></div>
+<p>Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika, nasionalisme, integritas, bela negara, dan bahasa Indonesia. Benar 5 poin, salah 0.</p></div>
+<div class="sec"><h3>TIU · Intelegensia Umum</h3>
+<div class="nums"><div>10<small>soal</small></div><div>80<small>ambang dari 175</small></div></div>
+<p>Sinonim, antonim, analogi, silogisme, penalaran analitis, deret angka dan huruf, hitungan, dan soal cerita. Benar 5 poin, salah 0.</p></div>
+<div class="sec"><h3>TKP · Karakteristik Pribadi</h3>
+<div class="nums"><div>10<small>soal</small></div><div>166<small>ambang dari 225</small></div></div>
+<p>Pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi, profesionalisme, dan antiradikalisme. Setiap opsi bernilai 1 sampai 5.</p></div>
+<ul class="notes">
+<li>Ujian asli berisi 110 soal (30 TWK, 35 TIU, 45 TKP) dalam 100 menit. Paket ini memakai tempo yang sama, sekitar 55 detik per soal.</li>
+<li>Skor paket ini dikonversi ke skala ujian asli, lalu dibandingkan dengan ambang batas formasi umum CPNS 2026 (KepmenPANRB Nomor 674 Tahun 2026). Untuk lulus, ketiga subtes harus mencapai ambang batasnya.</li>
+<li>Semua soal ditulis khusus untuk latihan ini, bukan soal resmi BKN. Jawaban tersimpan otomatis di browser ini.</li>
+</ul>
+</div>
+</section>
+</main>
+
+<main id="vExam" class="band" hidden>
+<div class="wrap exam">
+<div class="qcol">
+<p class="dir" id="dir"></p>
+<div class="qhead"><span id="qnum"></span><button class="b" id="flagBtn" aria-pressed="false">Tandai ragu</button></div>
+<div class="qtext" id="qtext"></div>
+<div class="opts" id="opts" role="radiogroup" aria-label="Pilihan jawaban"></div>
+<div class="navrow"><button class="b" id="prev">Sebelumnya</button><button class="b pri" id="next">Berikutnya</button></div>
+<div class="gridhead"><span id="answered"></span><button class="b" id="finish">Selesai ujian</button></div>
+<div id="grid"></div>
+</div>
+</div>
+</main>
+
+<main id="vResult" hidden>
+<section class="band rhero">
+<div class="wrap">
+<div><h2 id="rTitle"></h2><div class="big" id="rBig"></div><p id="rNote"></p>
+<div class="ract"><button class="b w" id="again">Ulangi dari awal</button></div></div>
+<div class="scards" id="scards"></div>
+</div>
+</section>
+<section class="band review">
+<div class="wrap">
+<h2>Pembahasan</h2>
+<div class="filters" id="filters">
+<button class="b on" data-f="all">Semua</button><button class="b" data-f="wrong">Salah &amp; kosong</button><button class="b" data-f="flag">Ditandai ragu</button>
+</div>
+<div id="rlist"></div>
+</div>
+</section>
+</main>
+
+<div id="modal" hidden>
+<div class="box" role="dialog" aria-modal="true" aria-labelledby="mText"><p id="mText"></p><div id="mBtns"></div></div>
+</div>
+
+<script>
+{
+const NP=7,PK={};let Q=[],ui={pack:0};
+async function getPack(i){if(!PK[i]){const r=await fetch(`packs/p${i+1}.json`);if(!r.ok)throw new Error(r.status);PK[i]=await r.json()}return PK[i]}
+const L='ABCDE',KEY='skd-cpns-sim-v1',HK='skd-cpns-hist2',UK='skd-cpns-ui';
+const SUB={twk:{n:'TWK',long:'Tes Wawasan Kebangsaan',max:150,pg:65,dir:'TWK: pilih satu jawaban yang paling tepat. Benar 5 poin, salah atau kosong 0.'},
+ tiu:{n:'TIU',long:'Tes Intelegensia Umum',max:175,pg:80,dir:'TIU: pilih satu jawaban yang paling tepat. Benar 5 poin, salah atau kosong 0.'},
+ tkp:{n:'TKP',long:'Tes Karakteristik Pribadi',max:225,pg:166,dir:'TKP: pilih tindakan yang paling menggambarkan sikap Anda. Setiap opsi bernilai 1 sampai 5.'}};
+const SEC_PER_Q=55;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lget=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const fmt=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+let st={view:'start'},mAct=[];
+const items=()=>Q.map((q,i)=>({...q,gi:i})).filter(q=>st.mode==='all'||q.s===st.mode);
+const subs=()=>st.mode==='all'?['twk','tiu','tkp']:[st.mode];
+
+function fresh(mode){const n=mode==='all'?30:10;return{view:'exam',mode,pack:ui.pack,idx:0,ans:Array(n).fill(-1),flag:[],left:Math.round(n*SEC_PER_Q/60)*60,filter:'all',paused:false}}
+const save=()=>lset(KEY,st),clear=()=>{try{localStorage.removeItem(KEY)}catch(e){}};
+
+function renderArt(){
+ const f=[2,3,1,0,3,1,2,3,1,2,2,1];
+ $('art').innerHTML=f.map((x,r)=>`<div class="row"><b>${r+1}</b>${[0,1,2,3,4].map(i=>`<i class="${r<9&&i===x?'x':''}">${L[i]}</i>`).join('')}</div>`).join('');
+}
+function renderStart(){
+ const hist=lget(HK,{}),h=hist[ui.pack];
+ $('pkgrid').innerHTML=Array.from({length:NP},(_,i)=>`<button data-pack="${i}" class="${i===ui.pack?'on':''}${hist[i]?' done':''}" aria-pressed="${i===ui.pack}" aria-label="Paket ${i+1}">${i+1}</button>`).join('');
+ $('pkNote').textContent=`Paket ${ui.pack+1}`+(h?`. Hasil terakhir (${h.d}): ${h.t}.`:': belum dikerjakan.');
+}
+
+function renderExam(){
+ const it=items(),q=it[st.idx],a=st.ans[st.idx];
+ $('secChip').textContent=SUB[q.s].n;
+ $('qnum').textContent=`Soal ${st.idx+1} / ${it.length}`;
+ $('dir').textContent=SUB[q.s].dir;
+ $('qtext').textContent=q.q;
+ $('opts').innerHTML=q.o.map((o,i)=>`<button class="opt${a===i?' on':''}" role="radio" aria-checked="${a===i}" data-i="${i}"><span class="bub">${L[i]}</span><span>${esc(o)}</span></button>`).join('');
+ const fl=st.flag.includes(st.idx);
+ $('flagBtn').classList.toggle('on',fl);$('flagBtn').setAttribute('aria-pressed',fl);$('flagBtn').textContent=fl?'Ditandai ragu':'Tandai ragu';
+ $('prev').disabled=st.idx===0;
+ $('next').textContent=st.idx===it.length-1?'Selesai ujian':'Berikutnya';
+ let g='';
+ subs().forEach(s=>{
+  g+=`<p class="glabel">${SUB[s].n}</p><div class="grid">`;
+  it.forEach((x,i)=>{if(x.s===s)g+=`<button data-g="${i}" class="${st.ans[i]>=0?'f':''}${st.flag.includes(i)?' fl':''}${i===st.idx?' cur':''}" aria-label="Soal ${i+1}">${i+1}</button>`});
+  g+='</div>';
+ });
+ $('grid').innerHTML=g;
+ $('answered').textContent=`${st.ans.filter(x=>x>=0).length} dari ${it.length} terjawab`;
+ renderTimer();
+}
+function renderTimer(){$('timer').textContent=fmt(st.left);$('timer').classList.toggle('low',st.left<=180)}
+function go(i){st.idx=i;save();renderExam();window.scrollTo(0,0)}
+
+function modal(text,btns){st.paused=true;mAct=btns;$('mText').textContent=text;$('mBtns').innerHTML=btns.map((b,i)=>`<button class="b${i===btns.length-1?' pri':''}" data-m="${i}">${esc(b[0])}</button>`).join('');$('modal').hidden=false;$('mBtns').lastElementChild.focus()}
+function askFinish(){
+ const left=st.ans.filter(x=>x<0).length;
+ modal('Selesaikan ujian?'+(left?` Masih ada ${left} soal yang belum dijawab.`:' Semua soal sudah dijawab.')+' Setelah diselesaikan, jawaban tidak bisa diubah.',[['Kembali',null],['Ya, selesaikan',()=>finish(false)]]);
+}
+
+function calc(){
+ const it=items(),r={};
+ subs().forEach(s=>r[s]={raw:0,max:0,n:0,c:0});
+ it.forEach((q,i)=>{const a=st.ans[i],R=r[q.s];R.max+=5;R.n++;
+  if(q.s==='tkp'){if(a>=0)R.raw+=q.p[a];if(a>=0&&q.p[a]===5)R.c++}
+  else if(a===q.a){R.raw+=5;R.c++}});
+ Object.keys(r).forEach(s=>{const R=r[s];R.sc=Math.round(R.raw/R.max*SUB[s].max);R.pass=R.sc>=SUB[s].pg});
+ return r;
+}
+function finish(auto){
+ st.view='result';save();
+ const r=calc(),d=new Date(),dd=d.toLocaleDateString('id-ID',{day:'numeric',month:'short'});
+ const t=subs().map(s=>`${SUB[s].n} ${r[s].sc}`).join(', ');
+ const hist=lget(HK,{});hist[st.pack]={d:dd,t};lset(HK,hist);
+ show();
+ if(auto)modal('Waktu habis. Jawabanmu sudah dinilai.',[['Lihat hasil',null]]);
+}
+
+function renderResult(){
+ const r=calc(),ss=subs();
+ $('scards').innerHTML=ss.map(s=>{const R=r[s],S=SUB[s];
+  return `<div class="scard"><h3>${S.n} · ${S.long} <span class="${R.pass?'pass':'fail'}">${R.pass?'Lolos ambang':'Di bawah ambang'}</span></h3>
+  <div class="meter" role="img" aria-label="Skor ${R.sc} dari ${S.max}, ambang ${S.pg}"><i style="width:${R.sc/S.max*100}%"></i><u style="left:${S.pg/S.max*100}%"></u></div>
+  <p>Skor setara <b>${R.sc}</b> dari ${S.max}, ambang batas ${S.pg} (garis merah). ${s==='tkp'?`Poin mentah ${R.raw}/${R.max}, ${R.c} jawaban bernilai 5.`:`${R.c} dari ${R.n} benar.`}</p></div>`}).join('');
+ const tot=ss.reduce((a,s)=>a+r[s].sc,0),all=ss.every(s=>r[s].pass);
+ if(ss.length===3){
+  $('rTitle').textContent=all?'Lolos semua ambang batas':'Belum lolos ambang batas';
+  $('rBig').textContent=tot;
+  const lack=ss.filter(s=>!r[s].pass).map(s=>`${SUB[s].n} kurang ${SUB[s].pg-r[s].sc} poin`);
+  $('rNote').textContent=`Paket ${st.pack+1}. Total skor setara ${tot} dari 550. `+(all?'TWK, TIU, dan TKP semuanya mencapai nilai ambang batas formasi umum.':`Yang masih perlu dikejar: ${lack.join(', ')}.`)+' Skor ini perkiraan dari 30 soal yang dikonversi ke skala ujian asli.';
+ }else{
+  const s=ss[0],R=r[s];
+  $('rTitle').textContent=`Skor ${SUB[s].n}`;$('rBig').textContent=R.sc;
+  $('rNote').textContent=`Paket ${st.pack+1}. Setara ${R.sc} dari ${SUB[s].max} di ujian asli, ambang batasnya ${SUB[s].pg}. `+(R.pass?'Sudah mencapai ambang batas.':`Masih kurang ${SUB[s].pg-R.sc} poin.`);
+ }
+ [...$('filters').children].forEach(b=>b.classList.toggle('on',b.dataset.f===st.filter));
+ renderReview();
+}
+function renderReview(){
+ let out='';
+ items().forEach((q,i)=>{
+  const a=st.ans[i],fl=st.flag.includes(i),tkp=q.s==='tkp';
+  const ok=tkp?(a>=0&&q.p[a]===5):a===q.a;
+  if(st.filter==='wrong'&&ok)return;
+  if(st.filter==='flag'&&!fl)return;
+  const tag=a<0?'<span class="tag na">Kosong</span>':tkp?`<span class="tag ${ok?'ok':'no'}">${q.p[a]} poin</span>`:ok?'<span class="tag ok">Benar</span>':'<span class="tag no">Salah</span>';
+  let body;
+  if(tkp){
+   body=`<ul class="pts">${q.o.map((o,j)=>`<li class="${a===j?'me':''}"><b>${q.p[j]}</b><span>${L[j]}. ${esc(o)}${a===j?' (jawabanmu)':''}</span></li>`).join('')}</ul><p class="ex"><b>${esc(q.k)}.</b> ${esc(q.e)}</p>`;
+  }else{
+   const mine=a<0?'tidak dijawab':`${L[a]}. ${esc(q.o[a])}`;
+   body=`<p class="ans">Jawabanmu: ${ok?`<b>${mine}</b>`:`<s>${mine}</s>`}${ok?'':`<br>Kunci: <b>${L[q.a]}. ${esc(q.o[q.a])}</b>`}</p><p class="ex">${esc(q.e)}</p>`;
+  }
+  out+=`<article class="rv"><header><span>${SUB[q.s].n} · Soal ${i+1}${fl?' · ditandai':''}</span>${tag}</header><p class="qt">${esc(q.q)}</p>${body}</article>`;
+ });
+ $('rlist').innerHTML=out||'<p>Tidak ada soal untuk filter ini.</p>';
+}
+
+function show(){
+ $('vStart').hidden=st.view!=='start';$('vExam').hidden=st.view!=='exam';$('vResult').hidden=st.view!=='result';
+ const ex=st.view==='exam';$('secChip').hidden=!ex;$('timer').hidden=!ex;
+ if(ex)renderExam();if(st.view==='result')renderResult();if(st.view==='start')renderStart();
+ window.scrollTo(0,0);
+}
+async function begin(mode){
+ try{Q=await getPack(ui.pack)}catch(e){modal('Soal paket ini gagal dimuat. Periksa koneksi internet lalu coba lagi.',[['Tutup',null]]);return}
+ lset(UK,{pack:ui.pack});st=fresh(mode);save();show();
+ const n=st.ans.length;
+ modal(`Paket ${st.pack+1}. `+(mode==='all'?`Tes lengkap: 30 soal (TWK, TIU, TKP) dalam ${st.left/60} menit. Kamu bebas pindah antarnomor. Timer mulai saat kamu menekan tombol.`:`${SUB[mode].long}: ${n} soal dalam ${st.left/60} menit. Timer mulai saat kamu menekan tombol.`),[['Mulai',null]]);
+}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.pack){ui.pack=+t.dataset.pack;lset(UK,{pack:ui.pack});renderStart();getPack(ui.pack).catch(()=>{});return}
+ if(t.dataset.mode){const s=lget(KEY,null);if(s&&s.view==='exam')modal('Tes yang sedang berjalan akan dihapus. Mulai tes baru?',[['Batal',null],['Mulai baru',()=>begin(t.dataset.mode)]]);else begin(t.dataset.mode);return}
+ if(t.dataset.i!==undefined&&t.closest('#opts')){const i=+t.dataset.i;st.ans[st.idx]=st.ans[st.idx]===i?-1:i;save();renderExam();return}
+ if(t.dataset.g!==undefined){go(+t.dataset.g);return}
+ if(t.dataset.m!==undefined){$('modal').hidden=true;st.paused=false;const f=mAct[+t.dataset.m][1];save();if(f)f();return}
+ if(t.dataset.f){st.filter=t.dataset.f;save();renderResult();return}
+ switch(t.id){
+  case 'prev':if(st.idx>0)go(st.idx-1);break;
+  case 'next':if(st.idx<items().length-1)go(st.idx+1);else askFinish();break;
+  case 'finish':askFinish();break;
+  case 'flagBtn':{const k=st.flag.indexOf(st.idx);k<0?st.flag.push(st.idx):st.flag.splice(k,1);save();renderExam();break}
+  case 'again':modal('Hapus semua jawaban dan kembali ke awal?',[['Batal',null],['Ya, ulangi',()=>{clear();st={view:'start'};show()}]]);break;
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(st.view!=='exam'||!$('modal').hidden)return;
+ const k=e.key.toUpperCase();
+ if(k.length===1&&L.includes(k)){st.ans[st.idx]=L.indexOf(k);save();renderExam()}
+ else if(e.key==='ArrowRight'&&st.idx<items().length-1)go(st.idx+1);
+ else if(e.key==='ArrowLeft'&&st.idx>0)go(st.idx-1);
+});
+setInterval(()=>{
+ if(st.view!=='exam'||st.paused)return;
+ st.left--;
+ if(st.left<=0){st.left=0;renderTimer();finish(true);return}
+ renderTimer();if(st.left%5===0)save();
+},1000);
+
+async function start(){
+renderArt();
+ui.pack=Math.min(lget(UK,{}).pack||0,NP-1);
+let s=lget(KEY,null);
+if(s&&s.ans){s.pack=s.pack||0;if(s.pack>=NP)s=null;else try{Q=await getPack(s.pack)}catch(e){s=null}}
+if(s&&s.ans&&s.view==='result'){st=s;st.paused=false;show()}
+else if(s&&s.ans&&s.view==='exam'){st=s;show();modal('Ada tes yang belum selesai. Timer berjalan lagi saat kamu melanjutkan.',[['Mulai dari awal',()=>{clear();st={view:'start'};show()}],['Lanjutkan',null]])}
+else show();
+}
+start();
+}
+</script>
+</body>
+</html>
