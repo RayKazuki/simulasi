@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulasi Ujian</title>
-<meta name="description" content="Latihan ujian dengan timer, skor, dan pembahasan: Simulasi SKD CPNS (TWK, TIU, TKP) dan Simulasi TOEFL ITP.">
+<meta name="description" content="Latihan ujian dengan timer, skor, dan pembahasan: Simulasi SKD CPNS (TWK, TIU, TKP) Simulasi TOEFL ITP, dan Simulasi Bahasa Jepang (JLPT, J.TEST, JFT-Basic).">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Simulasi Ujian">
 <meta property="og:url" content="https://simulasi-swart.vercel.app/">
-<meta property="og:title" content="Simulasi Ujian: SKD CPNS & TOEFL ITP">
-<meta property="og:description" content="Latihan ujian dengan timer, skor, dan pembahasan. Pilih Simulasi SKD CPNS atau TOEFL ITP.">
-<meta property="og:image" content="https://simulasi-swart.vercel.app/og-image.png">
+<meta property="og:title" content="Simulasi Ujian: SKD CPNS, TOEFL ITP & Bahasa Jepang">
+<meta property="og:description" content="Latihan ujian dengan timer, skor, dan pembahasan. Pilih SKD CPNS, TOEFL ITP, atau Bahasa Jepang (JLPT, J.TEST, JFT-Basic).">
+<meta property="og:image" content="https://simulasi-swart.vercel.app/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Simulasi Ujian: SKD CPNS dan TOEFL ITP">
+<meta property="og:image:alt" content="Simulasi Ujian: SKD CPNS, TOEFL ITP, dan Bahasa Jepang">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Simulasi Ujian: SKD CPNS & TOEFL ITP">
-<meta name="twitter:description" content="Latihan ujian dengan timer, skor, dan pembahasan. Pilih Simulasi SKD CPNS atau TOEFL ITP.">
-<meta name="twitter:image" content="https://simulasi-swart.vercel.app/og-image.png">
+<meta name="twitter:title" content="Simulasi Ujian: SKD CPNS, TOEFL ITP & Bahasa Jepang">
+<meta name="twitter:description" content="Latihan ujian dengan timer, skor, dan pembahasan. Pilih SKD CPNS, TOEFL ITP, atau Bahasa Jepang (JLPT, J.TEST, JFT-Basic).">
+<meta name="twitter:image" content="https://simulasi-swart.vercel.app/og-image.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -75,6 +75,14 @@ const SIMULASI = [
     deskripsi: 'Listening dengan audio, Structure and Written Expression, dan Reading, dengan perkiraan skor.',
     info: '10 paket soal',
     warna: '#1557c0'
+  },
+  {
+    folder: 'bahasa-jepang',
+    tag: 'Bahasa Jepang',
+    judul: 'Simulasi Bahasa Jepang',
+    deskripsi: 'JLPT N4, J.TEST E-F, dan JFT-Basic dengan choukai (audio), timer, perkiraan skor, dan pembahasan.',
+    info: '3 ujian · 1 paket soal per ujian',
+    warna: '#a8295f'
   }
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
