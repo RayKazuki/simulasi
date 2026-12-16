@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Materi Belajar: SKD CPNS, TOEFL ITP & Bahasa Jepang</title>
+<meta name="description" content="Ringkasan materi untuk semua simulasi: SKD CPNS (TWK, TIU, TKP), TOEFL ITP (Listening, Structure, Reading), dan Bahasa Jepang (kana, partikel, tata bahasa N4, kosakata, format JLPT, J.TEST, JFT-Basic).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simulasi Ujian">
+<meta property="og:url" content="https://simulasi-swart.vercel.app/materi/">
+<meta property="og:title" content="Materi Belajar: SKD CPNS, TOEFL ITP & Bahasa Jepang">
+<meta property="og:description" content="Ringkasan materi untuk semua simulasi dalam satu tempat.">
+<meta property="og:image" content="https://simulasi-swart.vercel.app/og-image.png?v=2">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151313);--ink:light-dark(#191717,#f2eeed);--mut:light-dark(#5f5552,#bcb0ae);--line:light-dark(#e6dedc,#3d2f2d);--soft:light-dark(#f7f4f3,#1f1a19);--c:#c8382c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.1;margin:0}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:960px;margin-inline:auto;padding:0 max(5vw,16px)}
+header{padding-block:clamp(24px,5vw,56px) 18px}
+.back{display:inline-block;color:var(--mut);text-decoration:none;font-weight:700;margin-bottom:14px}
+.back:hover{color:var(--ink)}
+header h1{font-size:clamp(34px,6.5vw,56px)}
+header p{color:var(--mut);max-width:60ch;margin:12px 0 0;font-size:18px}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding-block:10px}
+.bar .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{font:inherit;font-weight:700;min-height:44px;padding:6px 16px;border-radius:99px;border:2px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+.tab[aria-selected=true]{background:var(--tc);border-color:var(--tc);color:#fff}
+.tab:focus-visible,.search:focus-visible,summary:focus-visible,.go:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.search{font:inherit;flex:1 1 200px;min-height:44px;padding:6px 14px;border-radius:10px;border:2px solid var(--line);background:var(--soft);color:inherit}
+
+.panel{padding-block:22px 48px}
+.intro{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
+.intro h2{font-size:clamp(26px,4vw,34px);color:var(--c)}
+.intro p{margin:4px 0 0;color:var(--mut)}
+.go{display:inline-block;background:var(--c);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:10px;white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.toc button{font:inherit;font-size:15px;background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:4px 12px;color:inherit;cursor:pointer}
+.toc button:hover{border-color:var(--c)}
+.grp{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:22px 0 8px}
+
+details.topic{border:2px solid var(--line);border-radius:14px;background:var(--soft);margin-bottom:10px;scroll-margin-top:80px}
+details.topic[open]{border-color:var(--c)}
+summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font:800 24px/1 Archivo,system-ui;color:var(--c)}
+details[open]>summary::after{content:"\2212"}
+summary h3{font-size:20px}
+summary small{display:block;color:var(--mut);font:15px/1.4 "Atkinson Hyperlegible",system-ui}
+.body{padding:0 18px 18px;border-top:1px solid var(--line)}
+.body h4{font-size:17px;margin:18px 0 6px}
+.body p,.body ul,.body ol{margin:8px 0}
+.body ul,.body ol{padding-left:22px}
+.body li{margin:3px 0}
+.tip{border-left:4px solid var(--c);background:var(--bg);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.tip b:first-child{color:var(--c)}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.kana td{text-align:center;padding:4px 6px}
+.kana .k{display:block;font-size:24px;line-height:1.2}
+.kana .r{display:block;font-size:13px;color:var(--mut)}
+.jp{font-size:1.08em}
+mark{background:light-dark(#fff1a8,#5b4c00);color:inherit;border-radius:3px}
+.empty{color:var(--mut);padding:20px 0}
+footer{color:var(--mut);font-size:14px;padding-bottom:32px}
+@media(max-width:600px){details.topic{scroll-margin-top:180px}}
+@media print{.bar,.back,.go,.toc{display:none}details.topic{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="back" href="../">&larr; Semua simulasi</a>
+<h1>Materi Belajar</h1>
+<p>Ringkasan materi untuk semua simulasi di satu tempat. Pilih ujian, buka topik yang ingin dipelajari, lalu langsung latihan soal.</p>
+</header>
+</div>
+
+<div class="bar">
+<div class="wrap">
+<div class="tabs" role="tablist" aria-label="Pilih ujian">
+<button class="tab" role="tab" id="t-cpns" aria-controls="cpns" style="--tc:#c8382c">SKD CPNS</button>
+<button class="tab" role="tab" id="t-toefl" aria-controls="toefl" style="--tc:#1557c0">TOEFL ITP</button>
+<button class="tab" role="tab" id="t-jepang" aria-controls="jepang" style="--tc:#a8295f">Bahasa Jepang</button>
+</div>
+<input class="search" id="q" type="search" placeholder="Cari materi, misalnya: deret, inversion, て形" aria-label="Cari materi di semua ujian">
+</div>
+</div>
+
+<main class="wrap">
+
+<!-- ===================== SKD CPNS ===================== -->
+<section class="panel" id="cpns" role="tabpanel" aria-labelledby="t-cpns" style="--c:#c8382c">
+<div class="intro">
+<div><h2>SKD CPNS</h2><p>Tes Wawasan Kebangsaan, Tes Intelegensia Umum, dan Tes Karakteristik Pribadi.</p></div>
+<a class="go" href="../skd-cpns/">Latihan soal SKD &rarr;</a>
+</div>
+<ul class="toc"></ul>
+
+<div class="grp">Gambaran umum</div>
+<details class="topic"><summary><div><h3>Format dan sistem nilai SKD</h3><small>Jumlah soal, waktu, ambang batas</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Subtes</th><th>Soal</th><th>Nilai maks.</th><th>Ambang batas</th><th>Penilaian</th></tr>
+<tr><td>TWK</td><td>30</td><td>150</td><td>65</td><td>Benar 5, salah/kosong 0</td></tr>
+<tr><td>TIU</td><td>35</td><td>175</td><td>80</td><td>Benar 5, salah/kosong 0</td></tr>
+<tr><td>TKP</td><td>45</td><td>225</td><td>166</td><td>Setiap opsi bernilai 1 sampai 5</td></tr>
+<tr><td><b>Total</b></td><td>110</td><td>550</td><td colspan="2">Waktu 100 menit, sistem CAT</td></tr>
+</table></div>
+<p>Kamu harus melewati ambang batas <b>di ketiga subtes</b>. Nilai total yang tinggi tidak menolong kalau salah satu subtes di bawah ambang.</p>
+<div class="tip"><b>Strategi waktu.</b> Rata-rata kurang dari 1 menit per soal. Kerjakan TKP dan TWK yang cepat lebih dulu, lalu sisakan waktu untuk TIU hitungan. Tidak ada nilai minus, jadi jangan biarkan soal kosong.</div>
+<p class="tip"><b>Catatan.</b> Ambang batas bisa berubah setiap tahun lewat Peraturan Menteri PANRB. Selalu cek pengumuman resmi formasi yang kamu lamar.</p>
+</div></details>
+
+<div class="grp">TWK · Tes Wawasan Kebangsaan</div>
+<details class="topic"><summary><div><h3>Pancasila</h3><small>Sejarah perumusan dan nilai tiap sila</small></div></summary><div class="body">
+<h4>Kronologi perumusan</h4>
+<ul>
+<li><b>29 Mei – 1 Juni 1945</b>: Sidang I BPUPKI membahas dasar negara. Usulan datang dari Mohammad Yamin (29 Mei), Soepomo (31 Mei), dan Soekarno (1 Juni, istilah "Pancasila").</li>
+<li><b>1 Juni</b> diperingati sebagai Hari Lahir Pancasila.</li>
+<li><b>22 Juni 1945</b>: Panitia Sembilan menghasilkan <b>Piagam Jakarta</b>. Sila pertama masih berbunyi "Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya".</li>
+<li><b>18 Agustus 1945</b>: PPKI mengesahkan UUD 1945. Tujuh kata di sila pertama diganti menjadi "Ketuhanan Yang Maha Esa". Rumusan resmi ada di <b>Pembukaan UUD 1945 alinea keempat</b>.</li>
+</ul>
+<h4>Butir nilai tiap sila (contoh perilaku)</h4>
+<ol>
+<li><b>Ketuhanan Yang Maha Esa</b>: menghormati kebebasan beragama, toleransi antarumat beragama.</li>
+<li><b>Kemanusiaan yang adil dan beradab</b>: mengakui persamaan derajat, tenggang rasa, membela kebenaran dan keadilan.</li>
+<li><b>Persatuan Indonesia</b>: mendahulukan kepentingan bangsa, cinta tanah air, bangga menjadi bangsa Indonesia.</li>
+<li><b>Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan</b>: musyawarah untuk mufakat, tidak memaksakan kehendak.</li>
+<li><b>Keadilan sosial bagi seluruh rakyat Indonesia</b>: gotong royong, adil, tidak boros, menghargai hasil karya orang lain.</li>
+</ol>
+<div class="tip"><b>Pola soal.</b> Soal sering berupa kasus sehari-hari, lalu ditanya sila mana yang dicerminkan. Cari kata kunci: agama dan ibadah (sila 1), HAM dan martabat (sila 2), persatuan dan cinta tanah air (sila 3), musyawarah dan pemilu (sila 4), kesejahteraan dan pemerataan (sila 5).</div>
+</div></details>
+
+<details class="topic"><summary><div><h3>UUD 1945 dan lembaga negara</h3><small>Amandemen, kewenangan MPR, DPR, DPD, MK, MA, KY, BPK</small></div></summary><div class="body">
+<p>UUD 1945 diamandemen <b>empat kali</b> (1999, 2000, 2001, 2002) oleh MPR. Pembukaan UUD 1945 tidak boleh diubah karena memuat dasar negara dan tujuan negara.</p>
+<h4>Tujuan negara (Pembukaan alinea keempat)</h4>
+<ul><li>Melindungi segenap bangsa dan seluruh tumpah darah Indonesia</li><li>Memajukan kesejahteraan umum</li><li>Mencerdaskan kehidupan bangsa</li><li>Ikut melaksanakan ketertiban dunia</li></ul>
+<h4>Lembaga negara dan pasal penting</h4>
+<div class="tw"><table>
+<tr><th>Lembaga</th><th>Pasal</th><th>Kewenangan utama</th></tr>
+<tr><td>MPR</td><td>3</td><td>Mengubah dan menetapkan UUD, melantik presiden dan wakil presiden, memberhentikan presiden menurut UUD.</td></tr>
+<tr><td>DPR</td><td>20, 20A</td><td>Fungsi legislasi, anggaran, dan pengawasan. Hak interpelasi, angket, dan menyatakan pendapat.</td></tr>
+<tr><td>DPD</td><td>22C, 22D</td><td>Mengajukan dan ikut membahas RUU yang berkaitan dengan otonomi daerah.</td></tr>
+<tr><td>Presiden</td><td>4 – 17</td><td>Kekuasaan pemerintahan, masa jabatan 5 tahun dan bisa dipilih lagi satu kali (Pasal 7).</td></tr>
+<tr><td>BPK</td><td>23E – 23G</td><td>Memeriksa pengelolaan dan tanggung jawab keuangan negara.</td></tr>
+<tr><td>MA</td><td>24A</td><td>Mengadili di tingkat kasasi, menguji peraturan di bawah UU terhadap UU.</td></tr>
+<tr><td>KY</td><td>24B</td><td>Mengusulkan pengangkatan hakim agung, menjaga kehormatan hakim.</td></tr>
+<tr><td>MK</td><td>24C</td><td>Menguji UU terhadap UUD, sengketa kewenangan lembaga negara, pembubaran partai politik, perselisihan hasil pemilu, dan pendapat DPR soal pelanggaran presiden.</td></tr>
+</table></div>
+<h4>Pasal yang sering keluar</h4>
+<ul>
+<li><b>Pasal 1 ayat (1)–(3)</b>: negara kesatuan berbentuk republik, kedaulatan di tangan rakyat, Indonesia negara hukum.</li>
+<li><b>Pasal 27 ayat (3)</b> dan <b>Pasal 30 ayat (1)</b>: hak dan kewajiban ikut serta dalam bela negara dan pertahanan keamanan.</li>
+<li><b>Pasal 28A – 28J</b>: hak asasi manusia. Pasal 28J mengatur pembatasan HAM oleh undang-undang.</li>
+<li><b>Pasal 29</b>: negara berdasar Ketuhanan Yang Maha Esa dan menjamin kemerdekaan beragama.</li>
+<li><b>Pasal 31</b>: hak pendidikan, anggaran pendidikan minimal 20% dari APBN dan APBD.</li>
+<li><b>Pasal 33</b>: perekonomian berdasar asas kekeluargaan, bumi, air, dan kekayaan alam dikuasai negara.</li>
+<li><b>Pasal 36A – 36C</b>: lambang Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, lagu kebangsaan Indonesia Raya.</li>
+</ul>
+<div class="tip"><b>Jebakan umum.</b> Menguji UU terhadap UUD adalah wewenang MK. Menguji peraturan di bawah UU terhadap UU adalah wewenang MA.</div>
+</div></details>
+
+<details class="topic"><summary><div><h3>NKRI, Bhinneka Tunggal Ika, dan sejarah kebangsaan</h3><small>Tonggak sejarah, integrasi bangsa, bela negara</small></div></summary><div class="body">
+<h4>Tonggak sejarah</h4>
+<ul>
+<li><b>20 Mei 1908</b>: berdirinya Budi Utomo, diperingati sebagai Hari Kebangkitan Nasional.</li>
+<li><b>28 Oktober 1928</b>: Sumpah Pemuda (bertumpah darah satu, berbangsa satu, menjunjung bahasa persatuan, bahasa Indonesia).</li>
+<li><b>17 Agustus 1945</b>: Proklamasi Kemerdekaan.</li>
+<li><b>13 Desember 1957</b>: Deklarasi Djuanda tentang wilayah laut Nusantara (wawasan nusantara).</li>
+<li><b>5 Juli 1959</b>: Dekrit Presiden, kembali ke UUD 1945.</li>
+</ul>
+<h4>Bhinneka Tunggal Ika</h4>
+<p>Berasal dari <b>Kakawin Sutasoma</b> karya <b>Mpu Tantular</b> pada masa Majapahit. Artinya "berbeda-beda tetapi tetap satu".</p>
+<h4>Empat Konsensus Dasar</h4>
+<p>Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika.</p>
+<h4>Ancaman terhadap negara</h4>
+<ul><li><b>Militer</b>: agresi, pemberontakan bersenjata, pelanggaran wilayah.</li><li><b>Nonmiliter</b>: ideologi, politik, ekonomi, sosial budaya, teknologi (misalnya serangan siber, narkoba, hoaks).</li></ul>
+<div class="tip"><b>Soal sikap.</b> Untuk soal kasus nasionalisme dan integritas, pilih jawaban yang taat hukum, mengutamakan kepentingan umum, tidak diskriminatif, dan menyelesaikan masalah lewat jalur resmi.</div>
+</div></details>
+
+<details class="topic"><summary><div><h3>Integritas, nasionalisme, dan bahasa Indonesia</h3><small>Nilai dasar ASN BerAKHLAK, ejaan baku</small></div></summary><div class="body">
+<h4>Nilai dasar ASN BerAKHLAK</h4>
+<p><b>Ber</b>orientasi pelayanan, <b>A</b>kuntabel, <b>K</b>ompeten, <b>H</b>armonis, <b>L</b>oyal, <b>A</b>daptif, <b>K</b>olaboratif.</p>
+<h4>Integritas</h4>
+<ul><li>Menolak gratifikasi dan suap, sekecil apa pun.</li><li>Melaporkan pelanggaran melalui jalur resmi.</li><li>Konsisten antara ucapan dan perbuatan, termasuk saat tidak diawasi.</li></ul>
+<h4>Bahasa Indonesia</h4>
+<ul>
+<li>Pedoman ejaan yang berlaku adalah <b>EYD Edisi V</b> (2022), pengganti PUEBI.</li>
+<li>Kata baku yang sering keluar: <i>apotek, praktik, kualitas, risiko, sistem, analisis, jadwal, izin, nasihat, kuitansi</i>.</li>
+<li>Kata depan <i>di/ke</i> ditulis terpisah dari tempat (<i>di rumah</i>), awalan <i>di-</i> ditulis serangkai dengan kata kerja (<i>ditulis</i>).</li>
+</ul>
+</div></details>
+
+<div class="grp">TIU · Tes Intelegensia Umum</div>
+<details class="topic"><summary><div><h3>Kemampuan verbal</h3><small>Sinonim, antonim, analogi, pengelompokan kata</small></div></summary><div class="body">
+<h4>Analogi</h4>
+<p>Buat kalimat hubungan dari pasangan pertama, lalu uji ke setiap pilihan. Contoh: <i>dokter : stetoskop</i> = "dokter memakai stetoskop untuk bekerja", maka padanannya <i>petani : cangkul</i>.</p>
+<p>Jenis hubungan yang sering keluar: pelaku–alat, alat–fungsi, bagian–keseluruhan, sebab–akibat, bahan–hasil, tingkat (hangat : panas), dan lawan kata.</p>
+<h4>Sinonim dan antonim</h4>
+<p>Pelajari kata serapan yang jarang dipakai. Beberapa contoh:</p>
+<div class="tw"><table>
+<tr><th>Kata</th><th>Sinonim</th><th>Antonim</th></tr>
+<tr><td>Absurd</td><td>mustahil, tidak masuk akal</td><td>logis</td></tr>
+<tr><td>Ambigu</td><td>bermakna ganda</td><td>jelas</td></tr>
+<tr><td>Prolog</td><td>pembukaan</td><td>epilog</td></tr>
+<tr><td>Konkret</td><td>nyata</td><td>abstrak</td></tr>
+<tr><td>Fiktif</td><td>rekaan</td><td>faktual</td></tr>
+<tr><td>Temporer</td><td>sementara</td><td>permanen</td></tr>
+<tr><td>Eksplisit</td><td>tersurat</td><td>implisit</td></tr>
+<tr><td>Kredibel</td><td>dapat dipercaya</td><td>meragukan</td></tr>
+</table></div>
+<div class="tip"><b>Trik.</b> Jika ragu, lihat imbuhan dan akar kata. Kata dengan awalan <i>a-</i> atau <i>in-</i> dari bahasa asing biasanya bermakna "tidak".</div>
+</div></details>
+
+<details class="topic"><summary><div><h3>Kemampuan numerik</h3><small>Deret, aritmetika, persen, perbandingan, kecepatan</small></div></summary><div class="body">
+<h4>Deret angka</h4>
+<ol>
+<li>Cek selisih antarsuku. Kalau selisihnya tidak tetap, cek selisih tingkat dua.</li>
+<li>Cek perkalian atau pembagian (×2, ×3, ÷2).</li>
+<li>Cek pola bilangan kuadrat (1, 4, 9, 16) atau kubik (1, 8, 27, 64).</li>
+<li>Cek pola lompat: suku ganjil dan suku genap punya pola sendiri.</li>
+<li>Cek Fibonacci: suku berikut = jumlah dua suku sebelumnya.</li>
+</ol>
+<h4>Rumus cepat</h4>
+<ul>
+<li><b>Persen</b>: a% dari b = a × b ÷ 100. Naik 20% lalu turun 20% ≠ kembali semula (hasilnya 96%).</li>
+<li><b>Untung/rugi</b>: % untung = (jual − beli) ÷ beli × 100%.</li>
+<li><b>Kecepatan</b>: jarak = kecepatan × waktu. Berpapasan: waktu = jarak ÷ (v₁ + v₂). Menyusul: waktu = selisih jarak ÷ (v₁ − v₂).</li>
+<li><b>Pekerjaan bersama</b>: 1/T = 1/A + 1/B. Contoh: A selesai 6 hari, B selesai 3 hari, bersama-sama selesai 2 hari.</li>
+<li><b>Perbandingan berbalik nilai</b>: pekerja × hari = tetap.</li>
+<li><b>Rata-rata gabungan</b>: (n₁·x̄₁ + n₂·x̄₂) ÷ (n₁ + n₂).</li>
+</ul>
+<h4>Pecahan dan desimal yang perlu dihafal</h4>
+<p>1/8 = 0,125 · 1/6 ≈ 0,167 · 1/3 ≈ 0,333 · 3/8 = 0,375 · 5/8 = 0,625 · 7/8 = 0,875</p>
+<div class="tip"><b>Trik.</b> Untuk soal hitungan rumit, coba substitusi dari pilihan jawaban atau perkirakan angkanya dulu. Sering kali hanya satu pilihan yang masuk akal.</div>
+</div></details>
+
+<details class="topic"><summary><div><h3>Penalaran logis dan analitis</h3><small>Silogisme, implikasi, posisi duduk, urutan</small></div></summary><div class="body">
+<h4>Silogisme</h4>
+<ul>
+<li>Semua A adalah B. Semua B adalah C. Maka semua A adalah C.</li>
+<li>Semua A adalah B. Sebagian C adalah A. Maka sebagian C adalah B.</li>
+<li>Semua A adalah B. Tidak ada B yang C. Maka tidak ada A yang C.</li>
+<li>Dua premis "sebagian" tidak bisa ditarik kesimpulan pasti.</li>
+</ul>
+<h4>Implikasi</h4>
+<div class="tw"><table>
+<tr><th>Nama</th><th>Premis</th><th>Kesimpulan</th></tr>
+<tr><td>Modus ponens</td><td>p → q, p</td><td>q</td></tr>
+<tr><td>Modus tollens</td><td>p → q, bukan q</td><td>bukan p</td></tr>
+<tr><td>Silogisme</td><td>p → q, q → r</td><td>p → r</td></tr>
+</table></div>
+<p>p → q setara dengan "bukan q → bukan p" (kontraposisi) dan "bukan p atau q". Ingkaran dari p → q adalah "p dan bukan q".</p>
+<p>Ingkaran "semua A adalah B" adalah "ada A yang bukan B". Ingkaran "p dan q" adalah "bukan p atau bukan q".</p>
+<h4>Analitis (posisi, urutan, jadwal)</h4>
+<ul><li>Gambar diagram atau tabel sebelum membaca pilihan.</li><li>Mulai dari syarat yang paling pasti (misalnya "A duduk di ujung").</li><li>Gunakan pilihan jawaban untuk mencoret kemungkinan.</li></ul>
+<h4>Figural</h4>
+<p>Perhatikan rotasi (searah atau berlawanan jarum jam, 45° atau 90°), pencerminan, penambahan atau pengurangan unsur, dan pergeseran posisi. Bandingkan satu unsur dalam satu waktu.</p>
+</div></details>
+
+<div class="grp">TKP · Tes Karakteristik Pribadi</div>
+<details class="topic"><summary><div><h3>Aspek TKP dan cara memilih jawaban</h3><small>Pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, antiradikalisme</small></div></summary><div class="body">
+<p>Setiap pilihan TKP bernilai 1 sampai 5. Tidak ada jawaban bernilai nol, tetapi selisih antara nilai 3 dan 5 sangat menentukan ambang 166.</p>
+<div class="tw"><table>
+<tr><th>Aspek</th><th>Jawaban bernilai tinggi biasanya</th></tr>
+<tr><td>Pelayanan publik</td><td>Ramah, cepat, sesuai prosedur, mengutamakan kepuasan masyarakat, tetap adil kepada semua orang.</td></tr>
+<tr><td>Jejaring kerja</td><td>Membangun relasi dan kerja sama, terbuka berbagi informasi, mau belajar dari pihak lain.</td></tr>
+<tr><td>Sosial budaya</td><td>Mudah beradaptasi, menghargai perbedaan, tidak membeda-bedakan suku, agama, atau golongan.</td></tr>
+<tr><td>Teknologi informasi</td><td>Mau belajar teknologi baru, memakai TIK untuk efisiensi, menjaga keamanan data.</td></tr>
+<tr><td>Profesionalisme</td><td>Bertanggung jawab, tuntas, memisahkan urusan pribadi dan pekerjaan, terus mengembangkan diri.</td></tr>
+<tr><td>Antiradikalisme</td><td>Menolak kekerasan dan intoleransi, menyaring informasi, melapor ke pihak berwenang, setia pada Pancasila.</td></tr>
+</table></div>
+<div class="tip"><b>Cara cepat.</b> Pilih jawaban yang (1) proaktif menyelesaikan masalah sendiri dulu, (2) tetap sesuai aturan, (3) memikirkan kepentingan organisasi dan masyarakat. Hindari jawaban yang pasif, menyerahkan ke orang lain tanpa usaha, emosional, atau melanggar aturan demi kecepatan.</div>
+</div></details>
+</section>
+
+<!-- ===================== TOEFL ITP ===================== -->
+<section class="panel" id="toefl" role="tabpanel" aria-labelledby="t-toefl" style="--c:#1557c0" hidden>
+<div class="intro">
+<div><h2>TOEFL ITP</h2><p>Listening Comprehension, Structure and Written Expression, Reading Comprehension.</p></div>
+<a class="go" href="../toefl-itp/">Latihan soal TOEFL &rarr;</a>
+</div>
+<ul class="toc"></ul>
+
+<div class="grp">Gambaran umum</div>
+<details class="topic"><summary><div><h3>Format dan skor TOEFL ITP Level 1</h3><small>Tiga section, waktu, rentang skor</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Section</th><th>Soal</th><th>Waktu</th><th>Skala</th></tr>
+<tr><td>1. Listening Comprehension</td><td>50 (Part A 30, B 8, C 12)</td><td>± 35 menit</td><td>31 – 68</td></tr>
+<tr><td>2. Structure &amp; Written Expression</td><td>40 (Structure 15, Written Expression 25)</td><td>25 menit</td><td>31 – 68</td></tr>
+<tr><td>3. Reading Comprehension</td><td>50 (5 bacaan)</td><td>55 menit</td><td>31 – 67</td></tr>
+</table></div>
+<p>Skor total = (jumlah skor tiga section) × 10 ÷ 3, dengan rentang <b>310 – 677</b>. Banyak syarat beasiswa dan kerja meminta 450, 500, atau 550.</p>
+<div class="tip"><b>Tidak ada pengurangan nilai.</b> Jawab semua soal. Kalau waktu hampir habis, isi sisa soal dengan satu huruf yang sama.</div>
+</div></details>
+
+<div class="grp">Section 1 · Listening</div>
+<details class="topic"><summary><div><h3>Strategi Listening Part A, B, dan C</h3><small>Percakapan pendek, percakapan panjang, kuliah</small></div></summary><div class="body">
+<h4>Part A (percakapan pendek)</h4>
+<ul>
+<li>Fokus pada kalimat <b>pembicara kedua</b>. Jawabannya hampir selalu ada di sana.</li>
+<li>Hati-hati pilihan yang memakai kata yang <b>bunyinya mirip</b> dengan audio. Biasanya itu jebakan.</li>
+<li>Jawaban benar sering memakai <b>sinonim</b> atau parafrase dari kata di audio.</li>
+</ul>
+<h4>Ungkapan yang sering keluar</h4>
+<div class="tw"><table>
+<tr><th>Ungkapan</th><th>Makna</th></tr>
+<tr><td>I couldn't agree more.</td><td>Sangat setuju.</td></tr>
+<tr><td>You can say that again.</td><td>Setuju sekali.</td></tr>
+<tr><td>Why don't you / How about / Let's</td><td>Saran.</td></tr>
+<tr><td>I'd rather not.</td><td>Menolak dengan halus.</td></tr>
+<tr><td>It's not that bad. / Not bad at all.</td><td>Cukup baik.</td></tr>
+<tr><td>He hardly ever / scarcely</td><td>Hampir tidak pernah (makna negatif).</td></tr>
+<tr><td>I wish I had …</td><td>Kenyataannya tidak punya (pengandaian).</td></tr>
+<tr><td>If I had known …</td><td>Kenyataannya tidak tahu.</td></tr>
+<tr><td>call it a day</td><td>berhenti bekerja untuk hari itu</td></tr>
+<tr><td>a piece of cake</td><td>sangat mudah</td></tr>
+<tr><td>under the weather</td><td>sedang kurang sehat</td></tr>
+<tr><td>hit the books</td><td>belajar dengan serius</td></tr>
+</table></div>
+<h4>Part B dan C (percakapan panjang dan kuliah)</h4>
+<ul>
+<li>Baca cepat pilihan jawaban sebelum audio diputar untuk menebak topik.</li>
+<li>Pertanyaan biasanya muncul <b>berurutan</b> sesuai jalannya audio.</li>
+<li>Kalimat pembuka hampir selalu menjawab soal "What is the main topic?".</li>
+<li>Catat angka, tanggal, nama, dan kata yang diulang atau ditekankan pembicara.</li>
+</ul>
+</div></details>
+
+<div class="grp">Section 2 · Structure &amp; Written Expression</div>
+<details class="topic"><summary><div><h3>Structure: pola kalimat yang wajib dikuasai</h3><small>Subjek dan verb, klausa, reduced clause, inversion</small></div></summary><div class="body">
+<h4>1. Setiap klausa butuh subjek dan verb</h4>
+<p>Langkah pertama: cari subjek dan verb utama. Kalau salah satu hilang, itulah yang dicari pilihan jawaban.</p>
+<p><i>The museum ___ many ancient artifacts.</i> → butuh verb: <b>contains</b>.</p>
+<h4>2. Kata penghubung</h4>
+<ul>
+<li>Satu kalimat dengan dua klausa butuh satu penghubung: <i>and, but, so, because, although, when, if, while</i>.</li>
+<li>Noun clause: <i>what, that, whether, how</i>. Contoh: <i><b>What</b> he said was true.</i></li>
+<li>Adjective clause: <i>who</i> (orang), <i>which</i> (benda), <i>that</i>, <i>whose</i> (kepemilikan), <i>where, when</i>.</li>
+</ul>
+<h4>3. Reduced clause</h4>
+<ul>
+<li>Aktif → V-ing: <i>The man <b>standing</b> there is my teacher.</i></li>
+<li>Pasif → V3: <i>The book <b>written</b> by Pramoedya is famous.</i></li>
+<li>Appositive (keterangan noun tanpa verb): <i>Jakarta, <b>the capital of Indonesia</b>, is crowded.</i></li>
+</ul>
+<h4>4. Inversion (verb mendahului subjek)</h4>
+<ul>
+<li>Setelah kata negatif di awal kalimat: <i><b>Never have I</b> seen such a view. <b>Not only did she</b> win, …</i></li>
+<li>Setelah <i>only</i> + keterangan: <i><b>Only after</b> the rain stopped <b>did we</b> leave.</i></li>
+<li>Kalimat pengandaian tanpa <i>if</i>: <i><b>Had I</b> known, I would have come.</i></li>
+<li>Setelah keterangan tempat: <i>In the box <b>were</b> three kittens.</i></li>
+</ul>
+<h4>5. Perbandingan</h4>
+<p><i>as … as</i>, <i>-er than / more … than</i>, <i>the -est / the most</i>, <i>the more …, the more …</i>.</p>
+</div></details>
+
+<details class="topic"><summary><div><h3>Written Expression: kesalahan yang paling sering</h3><small>Agreement, word form, parallel, pronoun, artikel</small></div></summary><div class="body">
+<p>Di bagian ini kamu memilih bagian kalimat yang <b>salah</b>. Periksa daftar berikut secara berurutan.</p>
+<ol>
+<li><b>Subject–verb agreement</b>: <i>The list of items <u>are</u> long</i> → <i>is</i> (subjeknya <i>list</i>). Perhatikan <i>each, every, one of</i> = tunggal.</li>
+<li><b>Word form</b>: noun, verb, adjective, adverb di posisi yang salah. <i>She sings <u>beautiful</u></i> → <i>beautifully</i>.</li>
+<li><b>Parallel structure</b>: <i>reading, writing, and <u>to swim</u></i> → <i>swimming</i>.</li>
+<li><b>Singular/plural</b>: <i>many <u>student</u></i> → <i>students</i>. <i>much</i> untuk uncountable, <i>many</i> untuk countable.</li>
+<li><b>Pronoun</b>: rujukan harus cocok jumlah dan jenisnya. <i>The company and <u>its</u> workers</i>, bukan <i>their</i> untuk satu perusahaan.</li>
+<li><b>Bentuk verb</b>: setelah <i>have/has</i> → V3. Setelah modal (<i>can, must, should</i>) → V1. <i>enjoy, avoid, finish, consider</i> + V-ing.</li>
+<li><b>Artikel</b>: <i>a</i> sebelum bunyi konsonan, <i>an</i> sebelum bunyi vokal (<i>an hour, a university</i>).</li>
+<li><b>Kata yang mirip</b>: <i>like/alike, other/another, rise/raise, lie/lay, affect/effect</i>.</li>
+<li><b>Redundansi</b>: <i>return <u>back</u>, <u>repeat again</u></i>.</li>
+</ol>
+</div></details>
+
+<div class="grp">Section 3 · Reading</div>
+<details class="topic"><summary><div><h3>Jenis soal Reading dan cara menjawabnya</h3><small>Main idea, detail, vocabulary, inference, reference</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Jenis soal</th><th>Contoh pertanyaan</th><th>Cara menjawab</th></tr>
+<tr><td>Main idea</td><td>What is the passage mainly about?</td><td>Baca kalimat pertama tiap paragraf dan kalimat terakhir bacaan. Pilih jawaban yang mencakup seluruh bacaan, bukan satu paragraf.</td></tr>
+<tr><td>Detail</td><td>According to the passage, …</td><td>Cari kata kunci dari soal di bacaan, lalu baca 1–2 kalimat di sekitarnya.</td></tr>
+<tr><td>Negative detail</td><td>All of the following are true EXCEPT …</td><td>Cocokkan tiap pilihan dengan bacaan. Yang tidak ada atau bertentangan adalah jawabannya.</td></tr>
+<tr><td>Vocabulary</td><td>The word "X" in line 5 is closest in meaning to …</td><td>Ganti kata tersebut dengan tiap pilihan dan baca ulang kalimatnya.</td></tr>
+<tr><td>Reference</td><td>The word "it" in line 8 refers to …</td><td>Lihat noun sebelum kata ganti yang cocok jumlah dan maknanya.</td></tr>
+<tr><td>Inference</td><td>It can be inferred that …</td><td>Jawaban tidak tertulis langsung tetapi pasti benar berdasarkan bacaan. Hindari pilihan yang terlalu jauh.</td></tr>
+<tr><td>Tujuan penulis / paragraf berikut</td><td>Why does the author mention …? / The paragraph following the passage most likely discusses …</td><td>Lihat fungsi kalimat dalam paragraf, atau kalimat terakhir bacaan.</td></tr>
+</table></div>
+<div class="tip"><b>Waktu.</b> 55 menit untuk 5 bacaan, jadi sekitar 11 menit per bacaan. Kerjakan soal detail dan vocabulary lebih dulu karena paling cepat, lalu kembali ke main idea.</div>
+</div></details>
+</section>
+
+<!-- ===================== BAHASA JEPANG ===================== -->
+<section class="panel" id="jepang" role="tabpanel" aria-labelledby="t-jepang" style="--c:#a8295f" hidden>
+<div class="intro">
+<div><h2>Bahasa Jepang</h2><p>Materi dasar sampai N4 untuk JLPT N4, J.TEST E-F, dan JFT-Basic.</p></div>
+<a class="go" href="../bahasa-jepang/">Latihan soal Jepang &rarr;</a>
+</div>
+<ul class="toc"></ul>
+
+<div class="grp">Gambaran umum</div>
+<details class="topic"><summary><div><h3>Format JLPT N4, J.TEST E-F, dan JFT-Basic</h3><small>Bagian ujian, waktu, syarat lulus</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Ujian</th><th>Bagian</th><th>Waktu</th><th>Nilai dan kelulusan</th></tr>
+<tr><td>JLPT N4</td><td>言語知識 (文字・語彙)<br>言語知識 (文法)・読解<br>聴解</td><td>25 menit<br>55 menit<br>35 menit</td><td>Total 0–180, lulus minimal 90. Bagian bahasa dan membaca minimal 38 dari 120, mendengar minimal 19 dari 60.</td></tr>
+<tr><td>J.TEST E-F</td><td>聴解 (mendengar, 40 soal)<br>読解 (membaca: kosakata, tata bahasa, kanji, bacaan, 60 soal)</td><td>Lihat jadwal resmi tiap sesi ujian</td><td>Total 0–500. Tingkat E mulai 350, tingkat F mulai 250.</td></tr>
+<tr><td>JFT-Basic</td><td>文字と語彙 · 会話と表現 · 聴解 · 読解</td><td>60 menit (CBT)</td><td>Skor 10–250. Nilai 200 ke atas = level A2, syarat visa Tokutei Ginou (SSW).</td></tr>
+</table></div>
+<div class="tip"><b>Urutan belajar.</b> Kuasai hiragana dan katakana lebih dulu, lalu partikel dan bentuk kata kerja. Hampir semua soal tata bahasa N4 bertumpu pada perubahan bentuk kata kerja.</div>
+</div></details>
+
+<div class="grp">Huruf</div>
+<details class="topic"><summary><div><h3>Hiragana</h3><small>Tabel gojuuon, dakuten, dan youon</small></div></summary><div class="body">
+<div class="tw"><table class="kana" data-kana="hira"></table></div>
+<h4>Dakuten dan handakuten</h4>
+<div class="tw"><table class="kana" data-kana="hira-d"></table></div>
+<h4>Youon (bunyi gabungan)</h4>
+<p class="jp">きゃ kya · きゅ kyu · きょ kyo · しゃ sha · しゅ shu · しょ sho · ちゃ cha · ちゅ chu · ちょ cho · にゃ nya · ひゃ hya · みゃ mya · りゃ rya · ぎゃ gya · じゃ ja · びゃ bya · ぴゃ pya</p>
+<h4>Aturan penting</h4>
+<ul>
+<li><b>っ kecil</b> menggandakan konsonan berikutnya: きって <i>kitte</i> (perangko), がっこう <i>gakkou</i>.</li>
+<li><b>Vokal panjang</b>: おかあさん <i>okaasan</i>, せんせい <i>sensei</i>, がっこう <i>gakkou</i>. Panjang pendek mengubah arti: おばさん (bibi) vs おばあさん (nenek).</li>
+<li>Partikel は dibaca <i>wa</i>, へ dibaca <i>e</i>, を dibaca <i>o</i>.</li>
+</ul>
+</div></details>
+
+<details class="topic"><summary><div><h3>Katakana</h3><small>Untuk kata serapan, nama asing, dan istilah</small></div></summary><div class="body">
+<div class="tw"><table class="kana" data-kana="kata"></table></div>
+<h4>Aturan penting</h4>
+<ul>
+<li>Vokal panjang ditulis dengan garis <b>ー</b>: コーヒー <i>koohii</i>, ノート <i>nooto</i>.</li>
+<li>Kombinasi khusus bunyi asing: ファ <i>fa</i>, ティ <i>ti</i>, ディ <i>di</i>, ウェ <i>we</i>, ヴァ <i>va</i>, シェ <i>she</i>, ジェ <i>je</i>, チェ <i>che</i>.</li>
+<li>Pasangan yang mirip: シ <i>shi</i> / ツ <i>tsu</i>, ソ <i>so</i> / ン <i>n</i>, ク <i>ku</i> / ワ <i>wa</i>, ヌ <i>nu</i> / ス <i>su</i>.</li>
+<li>Contoh kata: パン <i>roti</i>, テレビ <i>televisi</i>, コンビニ <i>minimarket</i>, スマホ <i>ponsel pintar</i>, アルバイト <i>kerja paruh waktu</i>.</li>
+</ul>
+</div></details>
+
+<details class="topic"><summary><div><h3>Kanji dasar N5–N4</h3><small>Kanji yang paling sering muncul di soal</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Tema</th><th>Kanji (bacaan, arti)</th></tr>
+<tr><td>Angka</td><td class="jp">一 いち · 二 に · 三 さん · 四 よん/し · 五 ご · 六 ろく · 七 なな/しち · 八 はち · 九 きゅう/く · 十 じゅう · 百 ひゃく · 千 せん · 万 まん · 円 えん</td></tr>
+<tr><td>Waktu</td><td class="jp">日 hari · 月 bulan · 年 tahun · 時 jam · 分 menit · 週 minggu · 今 sekarang · 毎 setiap · 午前 pagi (AM) · 午後 sore (PM) · 朝 pagi · 夜 malam</td></tr>
+<tr><td>Hari</td><td class="jp">月曜日 Senin · 火曜日 Selasa · 水曜日 Rabu · 木曜日 Kamis · 金曜日 Jumat · 土曜日 Sabtu · 日曜日 Minggu</td></tr>
+<tr><td>Orang</td><td class="jp">人 orang · 男 laki-laki · 女 perempuan · 子 anak · 父 ayah · 母 ibu · 友 teman · 先生 guru · 学生 siswa · 家族 keluarga</td></tr>
+<tr><td>Tempat</td><td class="jp">駅 stasiun · 店 toko · 会社 perusahaan · 病院 rumah sakit · 学校 sekolah · 銀行 bank · 図書館 perpustakaan · 部屋 kamar · 道 jalan</td></tr>
+<tr><td>Arah</td><td class="jp">上 atas · 下 bawah · 中 dalam · 外 luar · 右 kanan · 左 kiri · 前 depan · 後ろ belakang · 東 timur · 西 barat · 南 selatan · 北 utara</td></tr>
+<tr><td>Kata kerja</td><td class="jp">行く pergi · 来る datang · 帰る pulang · 見る melihat · 聞く mendengar · 話す berbicara · 読む membaca · 書く menulis · 食べる makan · 飲む minum · 買う membeli · 休む istirahat · 働く bekerja · 送る mengirim · 待つ menunggu</td></tr>
+<tr><td>Kata sifat</td><td class="jp">大きい besar · 小さい kecil · 高い mahal/tinggi · 安い murah · 新しい baru · 古い lama · 早い cepat (waktu) · 近い dekat · 遠い jauh · 便利 praktis · 特別 khusus</td></tr>
+</table></div>
+<div class="tip"><b>Tanda bahaya.</b> Bacaan yang sering salah: 去年 きょねん, 辞書 じしょ, 一日 ついたち (tanggal 1) dan いちにち (satu hari), 二十日 はつか, 大人 おとな, 今日 きょう, 明日 あした.</div>
+</div></details>
+
+<div class="grp">Tata bahasa</div>
+<details class="topic"><summary><div><h3>Partikel</h3><small>は, が, を, に, で, へ, と, も, の, から, まで, より</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Partikel</th><th>Fungsi</th><th>Contoh</th></tr>
+<tr><td class="jp">は</td><td>Penanda topik</td><td class="jp">わたしは学生です。<br><small>Saya (adalah) siswa.</small></td></tr>
+<tr><td class="jp">が</td><td>Penanda subjek, informasi baru, setelah ある/いる/好き/分かる</td><td class="jp">ねこがいます。日本語が分かります。</td></tr>
+<tr><td class="jp">を</td><td>Objek langsung; tempat yang dilewati</td><td class="jp">パンを食べます。公園を散歩します。</td></tr>
+<tr><td class="jp">に</td><td>Waktu tertentu, tujuan, tempat keberadaan, penerima</td><td class="jp">7時に起きます。学校に行きます。友だちにあげます。</td></tr>
+<tr><td class="jp">で</td><td>Tempat kegiatan, alat/sarana, penyebab</td><td class="jp">図書館で勉強します。バスで行きます。</td></tr>
+<tr><td class="jp">へ</td><td>Arah tujuan (dibaca <i>e</i>)</td><td class="jp">日本へ行きます。</td></tr>
+<tr><td class="jp">と</td><td>Dan (benda), bersama</td><td class="jp">りんごとみかん。友だちと行きます。</td></tr>
+<tr><td class="jp">も</td><td>Juga</td><td class="jp">わたしも行きます。</td></tr>
+<tr><td class="jp">の</td><td>Kepemilikan, penjelas noun</td><td class="jp">わたしの本。日本語の先生。</td></tr>
+<tr><td class="jp">から / まで</td><td>Dari / sampai</td><td class="jp">9時から5時まで働きます。</td></tr>
+<tr><td class="jp">より</td><td>Dibanding</td><td class="jp">電車はバスより速いです。</td></tr>
+<tr><td class="jp">か</td><td>Tanya; atau</td><td class="jp">コーヒーか紅茶</td></tr>
+</table></div>
+<div class="tip"><b>に atau で?</b> Tempat <b>keberadaan</b> (ある, いる, 住む) memakai に. Tempat <b>kegiatan</b> (食べる, 勉強する, 働く) memakai で.</div>
+</div></details>
+
+<details class="topic"><summary><div><h3>Kelompok kata kerja dan bentuk ます・ない・て・た</h3><small>Cara mengubah bentuk kata kerja</small></div></summary><div class="body">
+<h4>Tiga kelompok kata kerja</h4>
+<ul>
+<li><b>Grup 1 (godan)</b>: berakhiran う, く, ぐ, す, つ, ぬ, ぶ, む, る (kecuali grup 2). Contoh: 書く, 飲む, 帰る.</li>
+<li><b>Grup 2 (ichidan)</b>: berakhiran <i>-iru</i> atau <i>-eru</i>. Contoh: 食べる, 見る, 起きる. Pengecualian yang masuk grup 1: 帰る, 入る, 走る, 知る, 切る.</li>
+<li><b>Grup 3 (tidak beraturan)</b>: する dan 来る (くる).</li>
+</ul>
+<h4>Perubahan bentuk</h4>
+<div class="tw"><table>
+<tr><th>Kamus</th><th>ます</th><th>ない</th><th>て</th><th>た</th></tr>
+<tr><td class="jp">書く</td><td class="jp">書きます</td><td class="jp">書かない</td><td class="jp">書いて</td><td class="jp">書いた</td></tr>
+<tr><td class="jp">飲む</td><td class="jp">飲みます</td><td class="jp">飲まない</td><td class="jp">飲んで</td><td class="jp">飲んだ</td></tr>
+<tr><td class="jp">買う</td><td class="jp">買います</td><td class="jp">買わない</td><td class="jp">買って</td><td class="jp">買った</td></tr>
+<tr><td class="jp">話す</td><td class="jp">話します</td><td class="jp">話さない</td><td class="jp">話して</td><td class="jp">話した</td></tr>
+<tr><td class="jp">食べる</td><td class="jp">食べます</td><td class="jp">食べない</td><td class="jp">食べて</td><td class="jp">食べた</td></tr>
+<tr><td class="jp">する</td><td class="jp">します</td><td class="jp">しない</td><td class="jp">して</td><td class="jp">した</td></tr>
+<tr><td class="jp">来る</td><td class="jp">来(き)ます</td><td class="jp">来(こ)ない</td><td class="jp">来(き)て</td><td class="jp">来(き)た</td></tr>
+</table></div>
+<h4>Aturan bentuk て grup 1</h4>
+<ul class="jp">
+<li>う・つ・る → って (買って, 待って, 帰って)</li>
+<li>む・ぶ・ぬ → んで (読んで, 遊んで, 死んで)</li>
+<li>く → いて (書いて), ぐ → いで (泳いで)</li>
+<li>す → して (話して)</li>
+<li>Pengecualian: 行く → <b>行って</b></li>
+</ul>
+<p>Bentuk ない untuk akhiran う menjadi <b>わ</b>ない: 買う → 買わない, 会う → 会わない. Bentuk ない dari ある adalah ない.</p>
+</div></details>
+
+<details class="topic"><summary><div><h3>Bentuk kata kerja lanjutan N4</h3><small>Potensial, kehendak, perintah, pasif, kausatif, pengandaian</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Bentuk</th><th>Grup 1 (書く)</th><th>Grup 2 (食べる)</th><th>する / 来る</th><th>Arti</th></tr>
+<tr><td>Potensial</td><td class="jp">書ける</td><td class="jp">食べられる</td><td class="jp">できる / 来られる</td><td>bisa melakukan</td></tr>
+<tr><td>Kehendak</td><td class="jp">書こう</td><td class="jp">食べよう</td><td class="jp">しよう / 来よう</td><td>ayo, mari</td></tr>
+<tr><td>Perintah</td><td class="jp">書け</td><td class="jp">食べろ</td><td class="jp">しろ / 来い</td><td>lakukan! (kasar)</td></tr>
+<tr><td>Larangan</td><td class="jp">書くな</td><td class="jp">食べるな</td><td class="jp">するな / 来るな</td><td>jangan! (kasar)</td></tr>
+<tr><td>Pasif</td><td class="jp">書かれる</td><td class="jp">食べられる</td><td class="jp">される / 来られる</td><td>di-…</td></tr>
+<tr><td>Kausatif</td><td class="jp">書かせる</td><td class="jp">食べさせる</td><td class="jp">させる / 来させる</td><td>menyuruh, membiarkan</td></tr>
+<tr><td>Syarat ば</td><td class="jp">書けば</td><td class="jp">食べれば</td><td class="jp">すれば / 来れば</td><td>jika</td></tr>
+<tr><td>Syarat たら</td><td class="jp">書いたら</td><td class="jp">食べたら</td><td class="jp">したら / 来たら</td><td>kalau, setelah</td></tr>
+</table></div>
+<h4>Empat cara mengatakan "jika"</h4>
+<ul>
+<li><b>と</b>: akibat yang selalu terjadi. <span class="jp">春になると、花が咲きます。</span></li>
+<li><b>ば</b>: syarat umum. <span class="jp">安ければ、買います。</span></li>
+<li><b>たら</b>: paling luas, juga "setelah". <span class="jp">駅に着いたら、電話してください。</span></li>
+<li><b>なら</b>: menanggapi topik dari lawan bicara. <span class="jp">日本へ行くなら、京都がいいですよ。</span></li>
+</ul>
+</div></details>
+
+<details class="topic"><summary><div><h3>Pola kalimat N5–N4 yang sering keluar</h3><small>～たい, ～ている, ～てもいい, ～なければならない, ～そうだ, dan lainnya</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Pola</th><th>Arti</th><th>Contoh</th></tr>
+<tr><td class="jp">V-ます + たい</td><td>ingin</td><td class="jp">日本へ行きたいです。</td></tr>
+<tr><td class="jp">V-て + いる</td><td>sedang; keadaan</td><td class="jp">雨が降っています。結婚しています。</td></tr>
+<tr><td class="jp">V-て + ください</td><td>tolong</td><td class="jp">ここに名前を書いてください。</td></tr>
+<tr><td class="jp">V-て + もいい</td><td>boleh</td><td class="jp">写真を撮ってもいいですか。</td></tr>
+<tr><td class="jp">V-て + はいけない</td><td>tidak boleh</td><td class="jp">ここでたばこを吸ってはいけません。</td></tr>
+<tr><td class="jp">V-ない + なければならない</td><td>harus</td><td class="jp">薬を飲まなければなりません。</td></tr>
+<tr><td class="jp">V-ない + なくてもいい</td><td>tidak perlu</td><td class="jp">明日は来なくてもいいです。</td></tr>
+<tr><td class="jp">V-た + ことがある</td><td>pernah</td><td class="jp">富士山に登ったことがあります。</td></tr>
+<tr><td class="jp">V-た + ほうがいい</td><td>sebaiknya</td><td class="jp">早く寝たほうがいいです。</td></tr>
+<tr><td class="jp">V-たり V-たり する</td><td>melakukan … dan … (contoh)</td><td class="jp">週末は掃除したり、買い物したりします。</td></tr>
+<tr><td class="jp">V-ます + ながら</td><td>sambil</td><td class="jp">音楽を聞きながら勉強します。</td></tr>
+<tr><td class="jp">V-kamus + つもりだ</td><td>berencana</td><td class="jp">来年、日本で働くつもりです。</td></tr>
+<tr><td class="jp">V-kehendak + と思う</td><td>berniat</td><td class="jp">日本語を勉強しようと思います。</td></tr>
+<tr><td class="jp">V-kamus + ために</td><td>untuk (tujuan, subjek sama)</td><td class="jp">家を買うために、貯金しています。</td></tr>
+<tr><td class="jp">V-kamus/ない + ように</td><td>supaya</td><td class="jp">忘れないように、メモします。</td></tr>
+<tr><td class="jp">V-ます/Adj + そうだ</td><td>kelihatannya (dari penampilan)</td><td class="jp">雨が降りそうです。おいしそうです。</td></tr>
+<tr><td class="jp">bentuk biasa + そうだ</td><td>katanya (kabar)</td><td class="jp">明日は雨だそうです。</td></tr>
+<tr><td class="jp">bentuk biasa + ようだ / みたいだ</td><td>sepertinya (dugaan)</td><td class="jp">だれもいないようです。</td></tr>
+<tr><td class="jp">bentuk biasa + かもしれない</td><td>mungkin</td><td class="jp">遅れるかもしれません。</td></tr>
+<tr><td class="jp">bentuk biasa + し</td><td>dan juga (alasan)</td><td class="jp">安いし、おいしいし、よく行きます。</td></tr>
+<tr><td class="jp">V-て + しまう</td><td>terlanjur, selesai</td><td class="jp">財布をなくしてしまいました。</td></tr>
+<tr><td class="jp">V-て + おく</td><td>melakukan sebagai persiapan</td><td class="jp">旅行の前にホテルを予約しておきます。</td></tr>
+<tr><td class="jp">V-て + みる</td><td>mencoba</td><td class="jp">この服を着てみます。</td></tr>
+</table></div>
+<h4>Memberi dan menerima</h4>
+<ul>
+<li><span class="jp">あげる</span>: saya/orang lain memberi kepada orang lain. <span class="jp">友だちに本をあげました。</span></li>
+<li><span class="jp">くれる</span>: orang lain memberi kepada saya (atau keluarga saya). <span class="jp">母がかばんをくれました。</span></li>
+<li><span class="jp">もらう</span>: menerima dari. <span class="jp">先生に辞書をもらいました。</span></li>
+<li>Dengan bentuk て: <span class="jp">～てあげる・～てくれる・～てもらう</span> = melakukan sesuatu untuk orang lain.</li>
+</ul>
+</div></details>
+
+<details class="topic"><summary><div><h3>Kata sifat い dan な</h3><small>Bentuk sekarang, lampau, negatif, dan penyambung</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th></th><th>Kata sifat い (高い)</th><th>Kata sifat な (静か)</th></tr>
+<tr><td>Positif</td><td class="jp">高いです</td><td class="jp">静かです</td></tr>
+<tr><td>Negatif</td><td class="jp">高くないです</td><td class="jp">静かではありません / 静かじゃないです</td></tr>
+<tr><td>Lampau</td><td class="jp">高かったです</td><td class="jp">静かでした</td></tr>
+<tr><td>Lampau negatif</td><td class="jp">高くなかったです</td><td class="jp">静かではありませんでした</td></tr>
+<tr><td>Sebelum noun</td><td class="jp">高い山</td><td class="jp">静かな町</td></tr>
+<tr><td>Penyambung (dan)</td><td class="jp">高くて</td><td class="jp">静かで</td></tr>
+<tr><td>Menjadi adverb</td><td class="jp">早く起きる</td><td class="jp">きれいに書く</td></tr>
+</table></div>
+<div class="tip"><b>Pengecualian.</b> いい berubah menjadi よくない, よかった. きれい dan 有名 adalah kata sifat な walaupun berakhiran い.</div>
+</div></details>
+
+<details class="topic"><summary><div><h3>Bahasa sopan: keigo dasar</h3><small>Sonkeigo dan kenjougo yang muncul di N4</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Biasa</th><th>Sonkeigo (menghormati lawan)</th><th>Kenjougo (merendahkan diri)</th></tr>
+<tr><td class="jp">行く・来る</td><td class="jp">いらっしゃる</td><td class="jp">参る（まいる）</td></tr>
+<tr><td class="jp">いる</td><td class="jp">いらっしゃる</td><td class="jp">おる</td></tr>
+<tr><td class="jp">言う</td><td class="jp">おっしゃる</td><td class="jp">申す（もうす）</td></tr>
+<tr><td class="jp">食べる・飲む</td><td class="jp">召し上がる（めしあがる）</td><td class="jp">いただく</td></tr>
+<tr><td class="jp">見る</td><td class="jp">ご覧になる</td><td class="jp">拝見する（はいけんする）</td></tr>
+<tr><td class="jp">する</td><td class="jp">なさる</td><td class="jp">いたす</td></tr>
+<tr><td class="jp">知っている</td><td class="jp">ご存じだ</td><td class="jp">存じている</td></tr>
+</table></div>
+<p>Pola umum: <span class="jp">お + V-ます + になる</span> (sonkeigo, <span class="jp">お待ちになる</span>) dan <span class="jp">お + V-ます + する</span> (kenjougo, <span class="jp">お持ちします</span>).</p>
+</div></details>
+
+<div class="grp">Kosakata dan ungkapan</div>
+<details class="topic"><summary><div><h3>Kata bantu bilangan dan waktu</h3><small>つ, 人, 本, 枚, 匹, 台, 冊, 回</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Penghitung</th><th>Untuk</th><th>Bacaan khusus</th></tr>
+<tr><td class="jp">～つ</td><td>benda umum (1–10)</td><td class="jp">ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお</td></tr>
+<tr><td class="jp">～人</td><td>orang</td><td class="jp">ひとり, ふたり, さんにん, よにん</td></tr>
+<tr><td class="jp">～本</td><td>benda panjang (pensil, botol)</td><td class="jp">いっぽん, にほん, さんぼん, ろっぽん, はっぽん, じゅっぽん</td></tr>
+<tr><td class="jp">～枚</td><td>benda tipis (kertas, kaos, tiket)</td><td class="jp">いちまい, にまい …</td></tr>
+<tr><td class="jp">～匹</td><td>hewan kecil</td><td class="jp">いっぴき, にひき, さんびき, ろっぴき</td></tr>
+<tr><td class="jp">～台</td><td>mesin, kendaraan</td><td class="jp">いちだい, にだい …</td></tr>
+<tr><td class="jp">～冊</td><td>buku</td><td class="jp">いっさつ, にさつ …</td></tr>
+<tr><td class="jp">～回</td><td>kali</td><td class="jp">いっかい, にかい, さんかい</td></tr>
+<tr><td class="jp">～階</td><td>lantai</td><td class="jp">いっかい, にかい, さんがい</td></tr>
+</table></div>
+<h4>Tanggal yang dibaca khusus</h4>
+<p class="jp">1日 ついたち · 2日 ふつか · 3日 みっか · 4日 よっか · 5日 いつか · 6日 むいか · 7日 なのか · 8日 ようか · 9日 ここのか · 10日 とおか · 14日 じゅうよっか · 20日 はつか · 24日 にじゅうよっか</p>
+<h4>Jam</h4>
+<p class="jp">4時 よじ · 7時 しちじ · 9時 くじ · 半 setengah · 何時 なんじ</p>
+</div></details>
+
+<details class="topic"><summary><div><h3>Ungkapan sehari-hari dan di tempat kerja</h3><small>Salam, toko, kantor, sopan santun (sering di JFT-Basic)</small></div></summary><div class="body">
+<div class="tw"><table>
+<tr><th>Situasi</th><th>Ungkapan</th><th>Arti</th></tr>
+<tr><td>Salam</td><td class="jp">おはようございます / こんにちは / こんばんは</td><td>Selamat pagi / siang / malam</td></tr>
+<tr><td>Pertama bertemu</td><td class="jp">はじめまして。どうぞよろしくお願いします。</td><td>Salam kenal, mohon bantuannya.</td></tr>
+<tr><td>Masuk ruangan</td><td class="jp">失礼します。</td><td>Permisi.</td></tr>
+<tr><td>Pulang kerja lebih dulu</td><td class="jp">お先に失礼します。</td><td>Saya pulang duluan.</td></tr>
+<tr><td>Menanggapi rekan yang pulang</td><td class="jp">お疲れさまでした。</td><td>Terima kasih atas kerja kerasnya.</td></tr>
+<tr><td>Berangkat / pulang ke rumah</td><td class="jp">いってきます / いってらっしゃい · ただいま / おかえりなさい</td><td>Saya berangkat / hati-hati · Saya pulang / selamat datang</td></tr>
+<tr><td>Sebelum / sesudah makan</td><td class="jp">いただきます / ごちそうさまでした</td><td>Selamat makan / terima kasih atas makanannya</td></tr>
+<tr><td>Minta maaf</td><td class="jp">すみません / 申し訳ありません</td><td>Maaf / mohon maaf (lebih sopan)</td></tr>
+<tr><td>Di toko</td><td class="jp">いらっしゃいませ · これをください · いくらですか</td><td>Selamat datang · Saya minta ini · Berapa harganya?</td></tr>
+<tr><td>Tidak mengerti</td><td class="jp">もう一度お願いします · ゆっくり話してください</td><td>Tolong ulangi · Tolong bicara pelan-pelan</td></tr>
+<tr><td>Sakit</td><td class="jp">熱があります · 頭が痛いです · お大事に</td><td>Saya demam · Kepala saya sakit · Semoga lekas sembuh</td></tr>
+<tr><td>Tanda umum</td><td class="jp">入口 · 出口 · 禁煙 · 危険 · 営業中 · 休み</td><td>Masuk · Keluar · Dilarang merokok · Bahaya · Buka · Libur</td></tr>
+</table></div>
+</div></details>
+
+<details class="topic"><summary><div><h3>Strategi choukai (mendengar) dan dokkai (membaca)</h3><small>Tips untuk semua ujian bahasa Jepang</small></div></summary><div class="body">
+<h4>Choukai</h4>
+<ul>
+<li>Baca pertanyaan dan pilihan (atau gambar) sebelum audio mulai. Tentukan apa yang dicari: siapa, kapan, apa yang dilakukan <b>pertama</b>.</li>
+<li>Waspadai kata pembalik seperti <span class="jp">でも, けど, じゃなくて, やっぱり</span>. Jawaban sering berubah setelah kata ini.</li>
+<li>Pada soal "apa yang akan dilakukan", jawaban biasanya ada di akhir percakapan setelah kedua pembicara setuju.</li>
+<li>Kenali penolakan halus: <span class="jp">ちょっと…</span> berarti "tidak bisa".</li>
+</ul>
+<h4>Dokkai</h4>
+<ul>
+<li>Baca pertanyaan dulu, lalu cari bagian teks yang relevan.</li>
+<li>Untuk pengumuman, jadwal, dan menu, cocokkan syarat satu per satu (hari, jam, harga).</li>
+<li>Kalimat setelah <span class="jp">つまり, だから, しかし</span> biasanya berisi poin utama.</li>
+</ul>
+</div></details>
+</section>
+
+<p class="empty" id="empty" hidden>Tidak ada materi yang cocok dengan pencarian.</p>
+</main>
+
+<div class="wrap"><footer>Materi ini ringkasan untuk belajar mandiri. Untuk aturan resmi terbaru, cek situs BKN, ETS, JLPT, J.TEST, dan JFT-Basic.</footer></div>
+
+<script>
+// ----- Tabel kana -----
+const ROWS = [
+  ['a','i','u','e','o'],
+  ['ka','ki','ku','ke','ko'],['sa','shi','su','se','so'],['ta','chi','tsu','te','to'],
+  ['na','ni','nu','ne','no'],['ha','hi','fu','he','ho'],['ma','mi','mu','me','mo'],
+  ['ya','','yu','','yo'],['ra','ri','ru','re','ro'],['wa','','','','wo'],['n','','','','']
+];
+const H = 'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわ　　　をん　　　　';
+const K = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤ　ユ　ヨラリルレロワ　　　ヲン　　　　';
+const DR = [['ga','gi','gu','ge','go'],['za','ji','zu','ze','zo'],['da','ji','zu','de','do'],['ba','bi','bu','be','bo'],['pa','pi','pu','pe','po']];
+const HD = 'がぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ';
+function kanaTable(chars, rows){
+  return rows.map((r,i)=>'<tr>'+r.map((ro,j)=>{const c=[...chars][i*5+j];return ro?`<td><span class="k">${c}</span><span class="r">${ro}</span></td>`:'<td></td>'}).join('')+'</tr>').join('');
+}
+document.querySelectorAll('[data-kana]').forEach(t=>{
+  const m=t.dataset.kana;
+  t.innerHTML = m==='hira'?kanaTable(H,ROWS):m==='kata'?kanaTable(K,ROWS):kanaTable(HD,DR);
+});
+
+// ----- Tab -----
+const tabs=[...document.querySelectorAll('.tab')];
+const panels=[...document.querySelectorAll('.panel')];
+function show(id,push){
+  if(!panels.some(p=>p.id===id)) id='cpns';
+  tabs.forEach(t=>t.setAttribute('aria-selected',t.getAttribute('aria-controls')===id));
+  panels.forEach(p=>p.hidden=p.id!==id);
+  if(push) history.replaceState(null,'','#'+id);
+}
+tabs.forEach(t=>t.addEventListener('click',()=>{q.value='';filter();show(t.getAttribute('aria-controls'),true)}));
+show(location.hash.slice(1)||'cpns');
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+// ----- Daftar isi per tab -----
+panels.forEach(p=>{
+  const toc=p.querySelector('.toc');
+  p.querySelectorAll('details.topic').forEach(d=>{
+    const b=document.createElement('button');
+    b.textContent=d.querySelector('h3').textContent;
+    b.addEventListener('click',()=>{d.open=true;d.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+    const li=document.createElement('li');li.append(b);toc.append(li);
+  });
+});
+
+// ----- Pencarian di semua tab -----
+const q=document.getElementById('q'), empty=document.getElementById('empty');
+const all=[...document.querySelectorAll('details.topic')];
+all.forEach(d=>d._html=d.innerHTML);
+function filter(){
+  const s=q.value.trim().toLowerCase();
+  all.forEach(d=>{d.innerHTML=d._html;d.hidden=false});
+  document.querySelectorAll('.grp,.toc').forEach(e=>e.hidden=false);
+  if(!s){empty.hidden=true;const cur=tabs.find(t=>t.getAttribute('aria-selected')==='true');show(cur?cur.getAttribute('aria-controls'):'cpns');return}
+  let n=0;
+  panels.forEach(p=>{
+    let pn=0;
+    p.querySelectorAll('details.topic').forEach(d=>{
+      const hit=d.textContent.toLowerCase().includes(s);
+      d.hidden=!hit; if(hit){pn++;d.open=true;mark(d,s)}
+    });
+    p.querySelectorAll('.grp,.toc').forEach(e=>e.hidden=true);
+    p.hidden=!pn; n+=pn;
+  });
+  empty.hidden=n>0;
+}
+function mark(root,s){
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const nodes=[];
+  while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(t=>{
+    const i=t.data.toLowerCase().indexOf(s); if(i<0)return;
+    const r=document.createRange();r.setStart(t,i);r.setEnd(t,i+s.length);
+    const m=document.createElement('mark');r.surroundContents(m);
+  });
+}
+q.addEventListener('input',filter);
+</script>
+</body>
+</html>
