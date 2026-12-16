@@ -161,6 +161,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 </div>
 </section>
 
+<section class="band" id="spPanel"></section>
+
 <section class="band info">
 <div class="wrap">
 <div class="sec"><h3>TWK · Wawasan Kebangsaan</h3>
@@ -218,6 +220,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 <div class="box" role="dialog" aria-modal="true" aria-labelledby="mText"><p id="mText"></p><div id="mBtns"></div></div>
 </div>
 
+<script src="../assets/progress.js"></script>
 <script>
 {
 const NP=10,PK={};let Q=[],ui={pack:0};
@@ -246,6 +249,25 @@ function renderStart(){
  const hist=lget(HK,{}),h=hist[ui.pack];
  $('pkgrid').innerHTML=Array.from({length:NP},(_,i)=>`<button data-pack="${i}" class="${i===ui.pack?'on':''}${hist[i]?' done':''}" aria-pressed="${i===ui.pack}" aria-label="Paket ${i+1}">${i+1}</button>`).join('');
  $('pkNote').textContent=`Paket ${ui.pack+1}`+(h?`. Hasil terakhir (${h.d}): ${h.t}.`:': belum dikerjakan.');
+ spPanel();
+}
+
+// Riwayat skor & latihan per topik (assets/progress.js). Topik diambil dari field "t" soal.
+const spItem=(q,pk)=>{const tkp=q.s==='tkp',S=SUB[q.s];return{id:SimProgress.id(pk,q.q,q.o.join('|')),topic:q.t||(tkp&&q.k)||`${S.n} (campuran)`,group:`${S.n} · ${S.long}`,src:`Paket ${pk+1}`,
+ stem:esc(q.q),opts:q.o.map(esc),ok:i=>tkp?q.p[i]===Math.max(...q.p):i===q.a,mark:tkp?i=>q.p[i]+' poin':null,
+ explain:i=>tkp?`<p>${i>=0?`Pilihanmu bernilai ${q.p[i]} poin. `:''}Opsi bernilai 5 ditandai biru.</p><p>${q.k?`<b>${esc(q.k)}.</b> `:''}${esc(q.e)}</p>`:`<p>Kunci: <b>${L[q.a]}. ${esc(q.o[q.a])}</b></p><p>${esc(q.e)}</p>`}};
+const spCfg={key:'skd-cpns',name:'SKD CPNS',letters:L,loadAll:async()=>{
+ const ps=await Promise.all(Array.from({length:NP},(_,i)=>getPack(i).then(P=>P.map(q=>spItem(q,i))).catch(()=>[])));
+ const all=ps.flat(),ord=['twk','tiu','tkp'];if(!all.length)throw new Error('kosong');
+ return all.sort((a,b)=>ord.indexOf(a.group.slice(0,3).toLowerCase())-ord.indexOf(b.group.slice(0,3).toLowerCase()));
+}};
+function spPanel(){if(window.SimProgress)SimProgress.panel($('spPanel'),spCfg)}
+function spRecord(r){
+ if(!window.SimProgress)return;
+ const ss=subs(),sum=f=>ss.reduce((a,s)=>a+f(s),0);
+ SimProgress.record('skd-cpns',{m:st.mode,ml:st.mode==='all'?'Tes lengkap':`${SUB[st.mode].n} saja`,p:`Paket ${st.pack+1}`,
+  s:sum(s=>r[s].sc),x:sum(s=>SUB[s].max),ref:sum(s=>SUB[s].pg),refl:ss.length>1?'Jumlah ambang':'Ambang',
+  items:items().map((q,i)=>{const a=st.ans[i];return{id:SimProgress.id(st.pack,q.q,q.o.join('|')),topic:spItem(q,st.pack).topic,group:spItem(q,st.pack).group,a:a>=0,ok:a>=0&&(q.s==='tkp'?q.p[a]===5:a===q.a)}})});
 }
 
 function renderExam(){
@@ -292,6 +314,7 @@ function finish(auto){
  const r=calc(),d=new Date(),dd=d.toLocaleDateString('id-ID',{day:'numeric',month:'short'});
  const t=subs().map(s=>`${SUB[s].n} ${r[s].sc}`).join(', ');
  const hist=lget(HK,{});hist[st.pack]={d:dd,t};lset(HK,hist);
+ spRecord(r);
  show();
  if(auto)modal('Waktu habis. Jawabanmu sudah dinilai.',[['Lihat hasil',null]]);
 }
