@@ -6,7 +6,7 @@ Halaman utama (`index.html`) menampilkan daftar simulasi yang bisa dipilih.
 | Folder | Simulasi | Isi |
 | --- | --- | --- |
 | [`skd-cpns/`](skd-cpns/) | Simulasi SKD CPNS | `index.html` + `packs/p1.json` ... `p10.json` (30 soal per paket) |
-| [`bahasa-jepang/`](bahasa-jepang/) | Simulasi Bahasa Jepang | `index.html` + `packs/jlpt-p1.json`, `jtest-p1.json`, `jft-p1.json` + audio choukai di `audio/<ujian>-p1/` (JLPT N4, J.TEST E-F, JFT-Basic) |
+| [`bahasa-jepang/`](bahasa-jepang/) | Simulasi Bahasa Jepang | `index.html` + `packs/pemula-p1..p5.json`, `jlpt-p1.json`, `jtest-p1.json`, `jft-p1.json` + audio choukai di `audio/<ujian>-p1/` (Pemula, JLPT N4, J.TEST E-F, JFT-Basic) |
 | [`toefl-itp/`](toefl-itp/) | Simulasi TOEFL ITP | `index.html` + `packs/p1.json` ... `p10.json` + 450 file audio Listening di `audio/` |
 
 ## Menjalankan
