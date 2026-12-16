@@ -43,6 +43,12 @@ header p{color:var(--mut);max-width:56ch;margin:14px 0 0;font-size:18px}
 .card .body p{margin:0}
 .card .meta{color:var(--mut);font-size:15px}
 .card .go{margin-top:auto;font-weight:700}
+.materi{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:22px 0 26px;padding:18px 20px;border:2px solid var(--line);border-radius:16px;background:var(--soft);color:inherit;text-decoration:none;transition:border-color .15s}
+.materi:hover,.materi:focus-visible{border-color:var(--ink)}
+.materi:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.materi h2{font-size:24px}
+.materi p{margin:4px 0 0;color:var(--mut)}
+.materi .go{font-weight:700;white-space:nowrap}
 footer{color:var(--mut);font-size:14px;padding-bottom:32px}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
 </style>
@@ -53,6 +59,10 @@ footer{color:var(--mut);font-size:14px;padding-bottom:32px}
 <h1>Pilih Simulasi</h1>
 <p>Latihan ujian dengan timer, skor, dan pembahasan. Pilih salah satu simulasi di bawah untuk mulai.</p>
 </header>
+<a class="materi" href="materi/">
+<div><h2>📚 Materi Belajar</h2><p>Ringkasan materi SKD CPNS, TOEFL ITP, dan Bahasa Jepang dalam satu menu.</p></div>
+<span class="go">Buka materi &rarr;</span>
+</a>
 <main class="grid" id="list"></main>
 <footer>Semua simulasi dibuat oleh Ray.</footer>
 </div>
