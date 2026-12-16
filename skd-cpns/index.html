@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulasi SKD CPNS</title>
-<meta name="claude:search" content="Simulasi ujian SKD CPNS berbahasa Indonesia dengan sistem mirip CAT BKN: sepuluh paket berisi masing-masing 30 soal TWK, TIU, dan TKP, timer, navigasi nomor soal, dan tanda ragu. Setelah selesai peserta mendapat skor per subtes, perbandingan dengan nilai ambang batas, serta kunci dan pembahasan setiap soal. Tampilannya seperti lembar jawaban bubble berwarna merah. Disebut juga try out CPNS atau latihan tes CAT.">
+<meta name="claude:search" content="Simulasi ujian SKD CPNS berbahasa Indonesia dengan sistem mirip CAT BKN: sepuluh paket berisi masing-masing 110 soal (30 TWK, 35 TIU, 45 TKP) seperti ujian asli, timer 100 menit, navigasi nomor soal, dan tanda ragu. Setelah selesai peserta mendapat skor per subtes, perbandingan dengan nilai ambang batas, serta kunci dan pembahasan setiap soal. Tampilannya seperti lembar jawaban bubble berwarna merah. Disebut juga try out CPNS atau latihan tes CAT.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -148,8 +148,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 <div class="wrap">
 <div>
 <div class="pk"><b>Pilih paket soal</b><div class="pkgrid" id="pkgrid" role="group" aria-label="Pilih paket soal"></div><p class="pknote" id="pkNote"></p></div>
-<h2>30 soal, 27 menit, langsung dinilai</h2>
-<p>Setiap paket latihan SKD berisi 10 soal TWK, 10 TIU, dan 10 TKP. Seperti CAT BKN, satu timer berjalan untuk semua soal dan kamu bebas lompat antarnomor. Setelah selesai kamu langsung melihat skor per subtes, perbandingannya dengan nilai ambang batas, dan pembahasan setiap soal.</p>
+<h2>110 soal, 100 menit, langsung dinilai</h2>
+<p>Setiap paket berisi 30 soal TWK, 35 TIU, dan 45 TKP, sama seperti SKD asli. Seperti CAT BKN, satu timer berjalan untuk semua soal dan kamu bebas lompat antarnomor. Setelah selesai kamu langsung melihat skor per subtes, perbandingannya dengan nilai ambang batas, dan pembahasan setiap soal.</p>
 <div class="cta">
 <button class="b w" data-mode="all">Mulai tes lengkap</button>
 <button class="b" data-mode="twk">TWK saja</button>
@@ -166,17 +166,17 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 <section class="band info">
 <div class="wrap">
 <div class="sec"><h3>TWK · Wawasan Kebangsaan</h3>
-<div class="nums"><div>10<small>soal</small></div><div>65<small>ambang dari 150</small></div></div>
+<div class="nums"><div>30<small>soal</small></div><div>65<small>ambang dari 150</small></div></div>
 <p>Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika, nasionalisme, integritas, bela negara, dan bahasa Indonesia. Benar 5 poin, salah 0.</p></div>
 <div class="sec"><h3>TIU · Intelegensia Umum</h3>
-<div class="nums"><div>10<small>soal</small></div><div>80<small>ambang dari 175</small></div></div>
+<div class="nums"><div>35<small>soal</small></div><div>80<small>ambang dari 175</small></div></div>
 <p>Sinonim, antonim, analogi, silogisme, penalaran analitis, deret angka dan huruf, hitungan, dan soal cerita. Benar 5 poin, salah 0.</p></div>
 <div class="sec"><h3>TKP · Karakteristik Pribadi</h3>
-<div class="nums"><div>10<small>soal</small></div><div>166<small>ambang dari 225</small></div></div>
+<div class="nums"><div>45<small>soal</small></div><div>166<small>ambang dari 225</small></div></div>
 <p>Pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi, profesionalisme, dan antiradikalisme. Setiap opsi bernilai 1 sampai 5.</p></div>
 <ul class="notes">
-<li>Ujian asli berisi 110 soal (30 TWK, 35 TIU, 45 TKP) dalam 100 menit. Paket ini memakai tempo yang sama, sekitar 55 detik per soal.</li>
-<li>Skor paket ini dikonversi ke skala ujian asli, lalu dibandingkan dengan ambang batas formasi umum CPNS 2026 (KepmenPANRB Nomor 674 Tahun 2026). Untuk lulus, ketiga subtes harus mencapai ambang batasnya.</li>
+<li>Komposisi dan waktu tes lengkap sama dengan ujian asli: 110 soal (30 TWK, 35 TIU, 45 TKP) dalam 100 menit. Latihan per subtes memakai tempo yang sama, sekitar 55 detik per soal.</li>
+<li>Skor dihitung seperti ujian asli (TWK maksimal 150, TIU 175, TKP 225), lalu dibandingkan dengan ambang batas formasi umum CPNS 2026 (KepmenPANRB Nomor 674 Tahun 2026). Untuk lulus, ketiga subtes harus mencapai ambang batasnya.</li>
 <li>Semua soal ditulis khusus untuk latihan ini, bukan soal resmi BKN. Jawaban tersimpan otomatis di browser ini.</li>
 </ul>
 </div>
@@ -229,7 +229,7 @@ const L='ABCDE',KEY='skd-cpns-sim-v1',HK='skd-cpns-hist2',UK='skd-cpns-ui';
 const SUB={twk:{n:'TWK',long:'Tes Wawasan Kebangsaan',max:150,pg:65,dir:'TWK: pilih satu jawaban yang paling tepat. Benar 5 poin, salah atau kosong 0.'},
  tiu:{n:'TIU',long:'Tes Intelegensia Umum',max:175,pg:80,dir:'TIU: pilih satu jawaban yang paling tepat. Benar 5 poin, salah atau kosong 0.'},
  tkp:{n:'TKP',long:'Tes Karakteristik Pribadi',max:225,pg:166,dir:'TKP: pilih tindakan yang paling menggambarkan sikap Anda. Setiap opsi bernilai 1 sampai 5.'}};
-const SEC_PER_Q=55;
+const SEC_PER_Q=55,FULL_SEC=100*60;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lget=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
@@ -238,7 +238,8 @@ let st={view:'start'},mAct=[];
 const items=()=>Q.map((q,i)=>({...q,gi:i})).filter(q=>st.mode==='all'||q.s===st.mode);
 const subs=()=>st.mode==='all'?['twk','tiu','tkp']:[st.mode];
 
-function fresh(mode){const n=mode==='all'?30:10;return{view:'exam',mode,pack:ui.pack,idx:0,ans:Array(n).fill(-1),flag:[],left:Math.round(n*SEC_PER_Q/60)*60,filter:'all',paused:false}}
+const countFor=mode=>Q.filter(q=>mode==='all'||q.s===mode).length;
+function fresh(mode){const n=countFor(mode);return{view:'exam',mode,pack:ui.pack,idx:0,ans:Array(n).fill(-1),flag:[],left:mode==='all'?FULL_SEC:Math.round(n*SEC_PER_Q/60)*60,filter:'all',paused:false}}
 const save=()=>lset(KEY,st),clear=()=>{try{localStorage.removeItem(KEY)}catch(e){}};
 
 function renderArt(){
@@ -324,17 +325,17 @@ function renderResult(){
  $('scards').innerHTML=ss.map(s=>{const R=r[s],S=SUB[s];
   return `<div class="scard"><h3>${S.n} · ${S.long} <span class="${R.pass?'pass':'fail'}">${R.pass?'Lolos ambang':'Di bawah ambang'}</span></h3>
   <div class="meter" role="img" aria-label="Skor ${R.sc} dari ${S.max}, ambang ${S.pg}"><i style="width:${R.sc/S.max*100}%"></i><u style="left:${S.pg/S.max*100}%"></u></div>
-  <p>Skor setara <b>${R.sc}</b> dari ${S.max}, ambang batas ${S.pg} (garis merah). ${s==='tkp'?`Poin mentah ${R.raw}/${R.max}, ${R.c} jawaban bernilai 5.`:`${R.c} dari ${R.n} benar.`}</p></div>`}).join('');
+  <p>Skor <b>${R.sc}</b> dari ${S.max}, ambang batas ${S.pg} (garis merah). ${s==='tkp'?`Poin mentah ${R.raw}/${R.max}, ${R.c} jawaban bernilai 5.`:`${R.c} dari ${R.n} benar.`}</p></div>`}).join('');
  const tot=ss.reduce((a,s)=>a+r[s].sc,0),all=ss.every(s=>r[s].pass);
  if(ss.length===3){
   $('rTitle').textContent=all?'Lolos semua ambang batas':'Belum lolos ambang batas';
   $('rBig').textContent=tot;
   const lack=ss.filter(s=>!r[s].pass).map(s=>`${SUB[s].n} kurang ${SUB[s].pg-r[s].sc} poin`);
-  $('rNote').textContent=`Paket ${st.pack+1}. Total skor setara ${tot} dari 550. `+(all?'TWK, TIU, dan TKP semuanya mencapai nilai ambang batas formasi umum.':`Yang masih perlu dikejar: ${lack.join(', ')}.`)+' Skor ini perkiraan dari 30 soal yang dikonversi ke skala ujian asli.';
+  $('rNote').textContent=`Paket ${st.pack+1}. Total skor ${tot} dari 550. `+(all?'TWK, TIU, dan TKP semuanya mencapai nilai ambang batas formasi umum.':`Yang masih perlu dikejar: ${lack.join(', ')}.`)+` Dihitung dari ${items().length} soal dengan sistem penilaian ujian asli.`;
  }else{
   const s=ss[0],R=r[s];
   $('rTitle').textContent=`Skor ${SUB[s].n}`;$('rBig').textContent=R.sc;
-  $('rNote').textContent=`Paket ${st.pack+1}. Setara ${R.sc} dari ${SUB[s].max} di ujian asli, ambang batasnya ${SUB[s].pg}. `+(R.pass?'Sudah mencapai ambang batas.':`Masih kurang ${SUB[s].pg-R.sc} poin.`);
+  $('rNote').textContent=`Paket ${st.pack+1}. Skor ${R.sc} dari ${SUB[s].max}, ambang batasnya ${SUB[s].pg}. `+(R.pass?'Sudah mencapai ambang batas.':`Masih kurang ${SUB[s].pg-R.sc} poin.`);
  }
  [...$('filters').children].forEach(b=>b.classList.toggle('on',b.dataset.f===st.filter));
  renderReview();
@@ -369,7 +370,7 @@ async function begin(mode){
  try{Q=await getPack(ui.pack)}catch(e){modal('Soal paket ini gagal dimuat. Periksa koneksi internet lalu coba lagi.',[['Tutup',null]]);return}
  lset(UK,{pack:ui.pack});st=fresh(mode);save();show();
  const n=st.ans.length;
- modal(`Paket ${st.pack+1}. `+(mode==='all'?`Tes lengkap: 30 soal (TWK, TIU, TKP) dalam ${st.left/60} menit. Kamu bebas pindah antarnomor. Timer mulai saat kamu menekan tombol.`:`${SUB[mode].long}: ${n} soal dalam ${st.left/60} menit. Timer mulai saat kamu menekan tombol.`),[['Mulai',null]]);
+ modal(`Paket ${st.pack+1}. `+(mode==='all'?`Tes lengkap: ${n} soal (${subs().map(s=>`${countFor(s)} ${SUB[s].n}`).join(', ')}) dalam ${st.left/60} menit. Kamu bebas pindah antarnomor. Timer mulai saat kamu menekan tombol.`:`${SUB[mode].long}: ${n} soal dalam ${st.left/60} menit. Timer mulai saat kamu menekan tombol.`),[['Mulai',null]]);
 }
 
 document.addEventListener('click',e=>{
@@ -406,7 +407,7 @@ async function start(){
 renderArt();
 ui.pack=Math.min(lget(UK,{}).pack||0,NP-1);
 let s=lget(KEY,null);
-if(s&&s.ans){s.pack=s.pack||0;if(s.pack>=NP)s=null;else try{Q=await getPack(s.pack)}catch(e){s=null}}
+if(s&&s.ans){s.pack=s.pack||0;if(s.pack>=NP)s=null;else try{Q=await getPack(s.pack);if(s.ans.length!==countFor(s.mode)){s=null;clear()}}catch(e){s=null}}
 if(s&&s.ans&&s.view==='result'){st=s;st.paused=false;show()}
 else if(s&&s.ans&&s.view==='exam'){st=s;show();modal('Ada tes yang belum selesai. Timer berjalan lagi saat kamu melanjutkan.',[['Mulai dari awal',()=>{clear();st={view:'start'};show()}],['Lanjutkan',null]])}
 else show();
