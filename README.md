@@ -16,6 +16,16 @@ Simulasi memuat soal dengan `fetch()`, jadi harus dibuka lewat server web, bukan
 - **GitHub Pages:** aktifkan di Settings → Pages → Deploy from a branch → `main` / root. Halaman utama akan ada di `https://raykazuki.github.io/simulasi/`.
 - **Lokal:** jalankan `python3 -m http.server` di folder repo, lalu buka `http://localhost:8000/`.
 
+## Riwayat skor & latihan per topik
+
+`assets/progress.js` dipakai bersama oleh ketiga simulasi. Di halaman awal setiap simulasi ada panel **Kemajuan & latihan**:
+
+- **Riwayat skor:** setiap tes yang selesai dicatat (per jenis tes: lengkap atau per subtes/section/bagian) dan ditampilkan sebagai grafik kemajuan, lengkap dengan garis ambang batas bila ada. Data disimpan di `localStorage` browser dengan kunci `sp-<simulasi>`.
+- **Latihan per topik:** soal diambil dari semua paket yang ada, diacak, tanpa timer, dan kunci serta pembahasan muncul setelah menjawab. Persentase benar per topik dihitung dari tes dan latihan.
+- **Ulang soal yang salah:** soal yang salah dijawab di tes atau latihan disimpan, dan hilang dari daftar setelah dijawab benar.
+
+Topik diambil dari data paket: field `t` di soal CPNS (bila belum ada, TKP memakai `k`), jenis soal di TOEFL (Listening Part A/B/C, Structure, Written Expression, Reading), dan `id` setiap bagian (`parts`) di paket bahasa Jepang. Paket baru otomatis ikut selama jumlah paket di `index.html` simulasinya dinaikkan.
+
 ## Menambah simulasi baru
 
 1. Buat folder baru berisi `index.html` simulasi (dan file pendukungnya).

@@ -186,6 +186,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 <div class="card" aria-hidden="true"><div class="kana">日本語</div><div class="q"><u>試験</u> のよみかたは？</div><div class="o"><span><i class="x">1</i>しけん</span><span><i>2</i>しげん</span><span><i>3</i>じけん</span><span><i>4</i>しっけん</span></div></div>
 </div>
 </section>
+<section class="band" id="spPanel"></section>
 <section class="band info"><div class="wrap" id="info"></div></section>
 </main>
 
@@ -237,6 +238,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 <div class="box" role="dialog" aria-modal="true" aria-labelledby="mText"><p id="mText"></p><div id="mBtns"></div></div>
 </div>
 
+<script src="../assets/progress.js"></script>
 <script>
 {
 // Konfigurasi ujian. Untuk menambah paket: taruh packs/<ujian>-pN.json (dan audio/<ujian>-pN/), lalu naikkan angka packs.
@@ -309,6 +311,33 @@ function renderStart(){
  $('practice').checked=ui.practice;
  $('info').innerHTML=X.secs.map((c,i)=>`<div class="sec"><h3>${i+1}. ${esc(c.id)}</h3><p class="ja">${esc(c.n)}</p><div class="nums"><div>${c.q}<small>soal</small></div>${X.shared?'':`<div>${Math.round(c.t/60)}<small>menit</small></div>`}</div><p>${esc(c.d)}</p></div>`).join('')+
  `<ul class="notes">${X.shared?`<li>JFT-Basic memakai satu timer ${X.shared/60} menit untuk semua bagian. Kalau berlatih satu bagian saja, waktunya 15 menit.</li>`:''}${ui.ex==='pemula'?'<li>Romaji ditulis mengikuti huruf kana: vokal panjang ditulis dobel (おおきい = ookii, コーヒー = koohii), dan っ/ッ menggandakan konsonan (きっぷ = kippu).</li><li>Tidak ada bagian audio. Soal bergambar memakai ilustrasi emoji.</li><li>Skor adalah persentase jawaban benar.':'<li>Semua soal ditulis khusus untuk latihan ini, bukan soal resmi. Strukturnya mengikuti bagian-bagian ujian aslinya.</li><li>Suara choukai dibuat dengan AI (text-to-speech), jadi intonasinya bisa sedikit kaku. Pakai earphone. Soal bergambar diganti ilustrasi emoji.</li><li>Skor adalah perkiraan dari jumlah jawaban benar, bukan skor resmi.'} Timer berjalan terus begitu bagian dimulai, dan jawaban tersimpan otomatis di browser ini.</li></ul>`;
+ spPanel();
+}
+
+// Riwayat skor & latihan per topik (assets/progress.js), terpisah per ujian (Pemula, JLPT, J.TEST, JFT).
+const spId=(q,ex,pk)=>SimProgress.id(ex+pk,q.q,q.o.join('|'),q.k||'',q.pic||'');
+function spItem(q,ex,pk){
+ const pt=q.pt,ps=q.p!=null&&pt.ps?pt.ps[q.p]:null;
+ let stem=`<p class="dirj" style="margin:0 0 10px;color:var(--mut)">${esc(pt.dir)}</p>`;
+ if(ps&&ps.text)stem+=`<div class="spx-pas jp"><b>${esc(ps.title)}</b>${ps.text.map(t=>`<p style="white-space:pre-wrap">${fq(t)}</p>`).join('')}</div>`;
+ if(q.pic||q.k)stem+=`<p class="spx-big jp">${esc(q.pic||q.k)}</p>`;
+ stem+=`<div class="jp">${fq(q.q)}</div>`;
+ return{id:spId(q,ex,pk),topic:pt.id,group:EX[ex].secs[q.si].id,src:`Paket ${pk+1}`,stem,opts:q.o.map(o=>`<span class="jp">${esc(o)}</span>`),ok:i=>i===q.a,
+  audio:q.url?[{label:'Putar audio',url:q.url}]:null,after:q.url?`<details><summary>Transkrip</summary>${script(q)}</details>`:'',
+  explain:()=>`<p>Kunci: <b class="jp">${N[q.a]}. ${esc(q.o[q.a])}</b></p><p>${esc(q.e)}</p>`};
+}
+const SPC={};
+function spCfg(ex){return SPC[ex]||(SPC[ex]={key:'jp-'+ex,name:EX[ex].name,letters:N,loadAll:async()=>{
+ const ps=await Promise.all(Array.from({length:EX[ex].packs},(_,i)=>getPack(ex,i).then(()=>IT[ex+i].flat().map(q=>spItem(q,ex,i))).catch(()=>[])));
+ const all=ps.flat();if(!all.length)throw new Error('kosong');return all;
+}})}
+function spPanel(){if(window.SimProgress)SimProgress.panel($('spPanel'),spCfg(ui.ex))}
+function spRecord(r){
+ if(!window.SimProgress)return;
+ const full=st.mode==='full',m=String(r.big).match(/^(\d+)(?:<small> \/ (\d+))?/),sc=m?+m[1]:0,mx=m&&m[2]?+m[2]:100;
+ const REF={jlpt:[90,'Batas lulus'],jft:[200,'A2'],jtest:[250,'Tingkat F']}[st.ex],ref=full&&REF?REF:[];
+ SimProgress.record('jp-'+st.ex,{m:st.mode,ml:full?'Tes lengkap':`Bagian ${st.mode+1} saja`,p:`Paket ${st.pack+1}`,s:sc,x:mx,lo:st.ex==='jft'&&full?10:0,ref:ref[0],refl:ref[1],
+  items:seq(st).flatMap(x=>I()[x].map((q,i)=>{const a=st.ans[x][i];return{id:spId(q,st.ex,st.pack),topic:q.pt.id,group:E().secs[x].id,a:a>=0,ok:a===q.a}}))});
 }
 
 function stopAudio(){$('au').pause();playing=false}
@@ -379,6 +408,7 @@ function finish(auto){
  st.view='result';save();
  const r=result(),hist=lget(HK,{}),d=new Date();
  hist[st.ex+st.pack]={s:r.hist,d:d.toLocaleDateString('id-ID',{day:'numeric',month:'short'})};lset(HK,hist);
+ spRecord(r);
  show();
  if(auto)modal('Waktu habis. Jawabanmu sudah dinilai.',[['Lihat hasil',null]]);
 }
