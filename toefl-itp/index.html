@@ -85,6 +85,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 </div>
 </section>
 
+<section class="band" id="spPanel"></section>
+
 <section class="band info">
 <style>
 .info{padding-block:clamp(26px,4vw,52px)}
@@ -253,6 +255,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 <div class="box" role="dialog" aria-modal="true" aria-labelledby="mText"><p id="mText"></p><div id="mBtns"></div></div>
 </div>
 
+<script src="../assets/progress.js"></script>
 <script>
 {
 const META=[{"l": true, "a": "audio/p1/"}, {"l": true, "a": "audio/"}, {"l": true, "a": "audio/p3/"}, {"l": true, "a": "audio/p4/"}, {"l": true, "a": "audio/p5/"}, {"l": true, "a": "audio/p6/"}, {"l": true, "a": "audio/p7/"}, {"l": true, "a": "audio/p8/"}, {"l": true, "a": "audio/p9/"}, {"l": true, "a": "audio/p10/"}];
@@ -316,6 +319,36 @@ function renderStart(){
  $('heroTitle').textContent=hasL?'140 soal, 115 menit, langsung dinilai':'90 soal, 80 menit, langsung dinilai';
  $('heroText').textContent=hasL?'Tiga section TOEFL ITP lengkap, termasuk Listening dengan suara AI, dengan jumlah soal dan batas waktu seperti ujian aslinya. Setelah selesai kamu langsung dapat perkiraan skor, transkrip, dan pembahasan untuk setiap soal.':'Paket pertama: Section 2 dan 3 tanpa Listening, dengan jumlah soal dan batas waktu seperti ujian aslinya. Setelah selesai kamu langsung dapat perkiraan skor dan pembahasan untuk setiap soal.';
  $('practice').checked=ui.practice;
+ spPanel();
+}
+
+// Riwayat skor & latihan per topik (assets/progress.js).
+const SPT={la:[1,'Listening Part A'],lb:[1,'Listening Part B'],lc:[1,'Listening Part C'],st:[2,'Structure'],we:[2,'Written Expression'],rd:[3,'Reading']};
+const SPG={1:'Section 1 · Listening',2:'Section 2 · Structure & Written Expression',3:'Section 3 · Reading'};
+const spId=(q,pk)=>SimProgress.id(pk,q.t,q.q||q.s,q.o.join('|'));
+function spItem(q,pk){
+ const [g,tp]=SPT[q.t];let stem=qHTML(q),audio=null,after='';
+ if(q.t==='rd'){const r=PK[pk].reading[q.pi];stem=`<div class="spx-pas"><b>Bacaan: ${esc(r.title)}</b>${r.p.map((t,i)=>`<p>(${i+1}) ${esc(t)}</p>`).join('')}</div>`+stem}
+ if(q.t[0]==='l'){
+  audio=[{label:q.t==='la'?'Putar audio':q.first?'Putar audio lengkap':'Putar pertanyaan',url:q.au}];
+  if(q.t!=='la'&&!q.first)audio.unshift({label:`Putar ${q.t==='lb'?'percakapan':'kuliah'} (soal ${q.firstN})`,url:ITEMS[pk][1][q.firstN-1].au});
+  after=`<details><summary>Transkrip</summary>${script(q)}</details>`;
+ }
+ return{id:spId(q,pk),topic:tp,group:SPG[g],src:`Paket ${pk+1}`,stem,opts:q.o.map(esc),ok:i=>i===q.a,audio,after,
+  explain:()=>`<p>Kunci: <b>${L[q.a]}. ${esc(q.o[q.a])}</b></p><p>${esc(q.e)}</p>`};
+}
+const spCfg={key:'toefl-itp',name:'TOEFL ITP',letters:L,loadAll:async()=>{
+ const ps=await Promise.all(META.map((_,i)=>getPack(i).then(()=>[1,2,3].flatMap(s=>(ITEMS[i][s]||[]).map(q=>spItem(q,i)))).catch(()=>[])));
+ const all=ps.flat();if(!all.length)throw new Error('kosong');
+ return all.sort((a,b)=>a.group.localeCompare(b.group));
+}};
+function spPanel(){if(window.SimProgress)SimProgress.panel($('spPanel'),spCfg)}
+function spRecord(){
+ if(!window.SimProgress)return;
+ const secs=seq(st),v=secs.map(x=>CONV[x][score(x)]),full=secs.length>1;
+ const s=full?Math.min(677,Math.max(310,secs.length===3?Math.round((v[0]+v[1]+v[2])*10/3):Math.round((v[0]+v[1])*5))):v[0];
+ SimProgress.record('toefl-itp',{m:st.mode,ml:st.mode==='full'?'Tes lengkap':`${NAME[secs[0]]} saja`,p:`Paket ${st.pack+1}`,s,x:full?677:68,lo:full?310:20,
+  items:secs.flatMap(x=>I()[x].map((q,i)=>{const a=st.ans[x][i];return{id:spId(q,st.pack),topic:SPT[q.t][1],group:SPG[SPT[q.t][0]],a:a>=0,ok:a===q.a}}))});
 }
 
 function stopAudio(){const a=$('au');a.pause();playing=false}
@@ -375,6 +408,7 @@ function endSection(auto){
  }
  st.view='result';save();
  {const sc=seq(st).map(x=>CONV[x][score(x)]),n=sc.length,tot=n===3?Math.round((sc[0]+sc[1]+sc[2])*10/3):n===2?Math.round((sc[0]+sc[1])*5):sc[0],hist=lget(HK,{}),d=new Date();hist[st.pack]={s:n>1?Math.min(677,Math.max(310,tot)):`${NAME[seq(st)[0]]}: ${tot}`,d:d.toLocaleDateString('id-ID',{day:'numeric',month:'short'})};lset(HK,hist)}
+ spRecord();
  show();
  if(auto)modal(`Waktu ${NAME[s]} habis. Jawabanmu sudah dinilai.`,[['Lihat hasil',null]]);
 }
