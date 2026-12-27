@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi SKB CPNS</title>
+<meta name="description" content="Simulasi SKB CPNS dengan sistem mirip CAT BKN untuk Pemeriksa Ahli Pertama (BPK) dan Penyuluh KB Ahli Pertama (Kemendukbangga/BKKBN): 100 soal, 90 menit, skor, dan pembahasan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151313);--ink:light-dark(#191717,#f2eeed);--band:light-dark(#df4336,#a8342a);--soft:light-dark(#fdeeec,#261d1c);--line:light-dark(#ecd4d0,#3d2f2d);--mut:light-dark(#5f5552,#bcb0ae);--fill:light-dark(#1d1b1b,#f2eeed);--ok:light-dark(#1557c0,#8bb8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.b{min-height:44px;border-radius:10px;border:2px solid var(--ink);background:transparent;padding:8px 18px;font-weight:700}
+.b:disabled{opacity:.35;cursor:default}
+.pri{background:var(--band);border-color:var(--band);color:#fff}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{background:var(--band);color:#fff;padding-block:12px;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top h1{font-size:19px;flex:1;white-space:nowrap}
+.chip{background:rgba(0,0,0,.2);border-radius:99px;padding:3px 12px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip.low{background:#fff;color:#b3261e}
+@media(max-width:480px){.top h1{font-size:16px}.chip{padding:3px 10px;font-size:15px}}
+
+.hero{background:var(--band);color:#fff;padding-block:clamp(22px,5vw,60px)}
+.hero .wrap{display:grid;gap:28px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h2{font-size:clamp(34px,6vw,52px)}
+.hero p{max-width:58ch;font-size:18px;margin:16px 0 20px}
+.pk{margin-bottom:18px}
+.jobs{display:grid;gap:8px;max-width:540px;margin-top:8px}
+.jobs button{text-align:left;border:2px solid #fff;border-radius:12px;background:transparent;color:#fff;padding:9px 14px;font-weight:700;line-height:1.35}
+.jobs button small{display:block;font-weight:400;font-size:15px}
+.jobs button.on{background:#fff;color:#b3261e}
+.other{color:#fff}
+.tp{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:4px;font-size:15px}
+.tp li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #ecd4d0;padding-top:4px}
+.tp b{white-space:nowrap}
+.pknote{margin:8px 0 0!important;font-size:15px!important}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta .b{border-color:#fff;color:#fff}
+.cta .w{background:#fff;color:#b3261e}
+.last{margin:14px 0 0;font-size:15px}
+.sheet{background:#fff;color:#1d1b1b;border-radius:16px;padding:18px 20px;box-shadow:10px 12px 0 rgba(0,0,0,.18);transform:rotate(1.2deg)}
+.sheet h3{font-size:17px;display:flex;justify-content:space-between;border-bottom:2px solid #1d1b1b;padding-bottom:8px;margin-bottom:10px}
+.sheet h3 span{color:#df4336}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;row-gap:7px}
+.row{display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px}
+.row b{width:1.7em;text-align:right;color:#8a7d7a}
+.row i{width:21px;height:21px;border-radius:50%;border:1.6px solid #df4336;display:grid;place-items:center;font-style:normal;font-size:11px;color:#df4336}
+.row i.x{background:#1d1b1b;border-color:#1d1b1b;color:#fff}
+
+.info{padding-block:clamp(26px,4vw,52px)}
+.info .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+@media(max-width:900px){.info .wrap{grid-template-columns:minmax(0,1fr)}}
+.sec h3{font-size:22px;margin-bottom:12px}
+.nums{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:8px}
+.nums div{font-family:Archivo,sans-serif;font-weight:800;font-size:44px;line-height:1;color:var(--band)}
+.nums small{display:block;font-family:"Atkinson Hyperlegible",sans-serif;font-weight:700;font-size:15px;color:var(--mut);margin-top:6px}
+.sec p{margin:6px 0 0;color:var(--mut)}
+.notes{grid-column:1/-1;border-top:2px solid var(--line);padding-top:18px;margin:0;padding-left:20px;color:var(--mut);font-size:15px}
+.notes li{margin-bottom:4px}
+
+.exam{padding-block:20px 48px}
+.qcol{max-width:760px;width:100%;margin-inline:auto}
+.dir{color:var(--mut);font-size:15px;margin:0 0 8px}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.qhead span{font-family:Archivo,sans-serif;font-weight:800;font-size:24px}
+.qtext{font-size:19px;margin:14px 0 18px;line-height:1.7}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:9px 14px;min-height:54px}
+.opt:hover{border-color:var(--band)}
+.bub{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--band);color:var(--band);display:grid;place-items:center;font-weight:700;font-size:15px}
+.opt.on{border-color:var(--fill)}
+.opt.on .bub{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.navrow{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.navrow .b{flex:1 1 120px}
+#flagBtn{min-height:40px;padding:4px 14px;font-size:15px}
+#flagBtn.on{background:var(--band);color:#fff;border-color:var(--band)}
+.gridhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px;border-top:2px solid var(--line);padding-top:16px}
+.gridhead span{color:var(--mut);font-size:15px}
+.glabel{font-weight:700;font-size:14px;color:var(--mut);margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:6px}
+.grid button{height:44px;border:2px solid var(--line);border-radius:8px;background:transparent;font-weight:700;position:relative;font-size:15px}
+.grid .f{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.grid .cur{outline:3px solid var(--band);outline-offset:1px}
+.grid .fl::after{content:"";position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%;background:var(--band)}
+
+.rhero{background:var(--band);color:#fff;padding-block:clamp(24px,5vw,56px)}
+.rhero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.rhero .wrap{grid-template-columns:minmax(0,1fr)}}
+.big{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(64px,13vw,120px);line-height:.95}
+.rhero h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.rhero p{margin:10px 0 0;opacity:.95;max-width:52ch}
+.scards{display:grid;gap:12px}
+.scard{background:#fff;color:#1d1b1b;border-radius:14px;padding:14px 18px}
+.scard h3{font-size:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.scard h3 span{font-family:"Atkinson Hyperlegible",sans-serif;font-size:15px;border-radius:99px;padding:1px 12px;border:2px solid currentColor}
+.meter{position:relative;height:14px;background:#f4dcd8;border-radius:99px;margin:12px 0 6px}
+.meter i{position:absolute;inset:0 auto 0 0;background:#1d1b1b;border-radius:99px}
+.scard p{margin:0;font-size:15px;color:#5f5552}
+.ract{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.ract .b{border-color:#fff;color:#fff}
+.ract .w{background:#fff;color:#b3261e}
+
+.review{padding-block:clamp(24px,4vw,48px)}
+.review h2{font-size:clamp(26px,4vw,36px)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}
+.filters .b{font-size:15px}
+.filters .on{background:var(--fill);color:var(--bg);border-color:var(--fill)}
+.rv{border-top:2px solid var(--line);padding:16px 0;max-width:820px}
+.rv header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700}
+.tag{border-radius:99px;padding:1px 12px;font-size:14px;border:2px solid currentColor}
+.tag.ok{color:var(--ok)}.tag.no{color:var(--band)}.tag.na{color:var(--mut)}
+.rv .qt{font-size:17.5px;margin:6px 0;line-height:1.7}
+.rv .ans{margin:6px 0;font-size:16px}
+.rv .ans b{color:var(--ok)}
+.rv .ans s{color:var(--band)}
+.rv .ex{background:var(--soft);border-radius:10px;padding:10px 14px;margin:8px 0 0;font-size:16px}
+
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:16px;z-index:20}
+#modal .box{background:var(--bg);color:var(--ink);border-radius:16px;padding:22px;max-width:440px;width:100%}
+#modal p{margin:0 0 18px;font-size:18px}
+#mBtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+</style>
+</head>
+<body>
+
+<header class="top band">
+<div class="wrap"><h1>Simulasi SKB CPNS</h1><span class="chip" id="secChip" hidden></span><span class="chip" id="timer" hidden></span></div>
+</header>
+
+<main id="vStart">
+<section class="hero band">
+<div class="wrap">
+<div>
+<div class="pk"><b>Pilih jabatan</b><div class="jobs" id="jobs" role="group" aria-label="Pilih jabatan"></div><p class="pknote" id="pkNote"></p></div>
+<h2>100 soal, 90 menit, langsung dinilai</h2>
+<p>Seperti CAT BKN, satu timer berjalan untuk semua soal dan kamu bebas lompat antarnomor. Setelah selesai kamu langsung melihat skor, penguasaan setiap topik, dan pembahasan setiap soal.</p>
+<div class="cta">
+<button class="b w" data-mode="all">Mulai tes lengkap</button>
+<button class="b" data-mode="um">Kemampuan umum</button>
+<button class="b" data-mode="kh">Kemampuan khusus</button>
+</div>
+<p class="last"><a class="other" href="../skd-cpns/">Buka Simulasi SKD (TWK, TIU, TKP)</a></p>
+</div>
+<div class="sheet" aria-hidden="true"><h3>Lembar jawaban <span>SKB</span></h3><div class="rows" id="art"></div></div>
+</div>
+</section>
+
+<section class="band" id="spPanel"></section>
+
+<section class="band info">
+<div class="wrap">
+<div class="sec"><h3>Aturan tes</h3>
+<div class="nums"><div>100<small>soal</small></div><div>90<small>menit</small></div></div>
+<p>Benar 5 poin, salah atau kosong 0, jadi nilai tertinggi 500. Latihan per bagian memakai tempo yang sama, 54 detik per soal.</p></div>
+<div class="sec"><h3>Kemampuan umum</h3>
+<div class="nums"><div id="nUm"></div></div><p id="tUm"></p></div>
+<div class="sec"><h3>Kemampuan khusus</h3>
+<div class="nums"><div id="nKh"></div></div><p id="tKh"></p></div>
+<ul class="notes">
+<li id="jobNote"></li>
+<li>Topik mengikuti materi pokok SKB CPNS 2024 (surat MenPANRB B/5457/2024). Saat simulasi ini dibuat (Desember 2026), materi pokok 2026 belum terbit, jadi cocokkan lagi setelah diumumkan. Pembagian jumlah soal per topik adalah perkiraan.</li>
+<li>Menurut KepmenPANRB Nomor 674 Tahun 2026, SKB CAT berisi 100 soal, atau 80 soal untuk jabatan yang materinya dominan hitungan, dalam 90 menit. Simulasi ini memakai 100 soal untuk kedua jabatan.</li>
+<li>Semua soal ditulis khusus untuk latihan ini, bukan soal resmi BKN. Jawaban tersimpan otomatis di browser ini.</li>
+</ul>
+</div>
+</section>
+</main>
+
+<main id="vExam" class="band" hidden>
+<div class="wrap exam">
+<div class="qcol">
+<p class="dir" id="dir"></p>
+<div class="qhead"><span id="qnum"></span><button class="b" id="flagBtn" aria-pressed="false">Tandai ragu</button></div>
+<div class="qtext" id="qtext"></div>
+<div class="opts" id="opts" role="radiogroup" aria-label="Pilihan jawaban"></div>
+<div class="navrow"><button class="b" id="prev">Sebelumnya</button><button class="b pri" id="next">Berikutnya</button></div>
+<div class="gridhead"><span id="answered"></span><button class="b" id="finish">Selesai ujian</button></div>
+<div id="grid"></div>
+</div>
+</div>
+</main>
+
+<main id="vResult" hidden>
+<section class="band rhero">
+<div class="wrap">
+<div><h2 id="rTitle"></h2><div class="big" id="rBig"></div><p id="rNote"></p>
+<div class="ract"><button class="b w" id="again">Ulangi dari awal</button></div></div>
+<div class="scards" id="scards"></div>
+</div>
+</section>
+<section class="band review">
+<div class="wrap">
+<h2>Pembahasan</h2>
+<div class="filters" id="filters">
+<button class="b on" data-f="all">Semua</button><button class="b" data-f="wrong">Salah &amp; kosong</button><button class="b" data-f="flag">Ditandai ragu</button>
+</div>
+<div id="rlist"></div>
+</div>
+</section>
+</main>
+
+<div id="modal" hidden>
+<div class="box" role="dialog" aria-modal="true" aria-labelledby="mText"><p id="mText"></p><div id="mBtns"></div></div>
+</div>
+
+<script src="../assets/progress.js"></script>
+<script>
+{
+const PK={};let Q=[],ui={job:'bpk'};
+// Jabatan baru: tambahkan satu entri di sini dan file packs/<id>-p1.json.
+const JOBS={bpk:{n:'Pemeriksa Ahli Pertama',i:'Badan Pemeriksa Keuangan (BPK)',note:'Di BPK, SKB CAT digabung dengan tes psikologi lanjutan, tes psikiatri, dan wawancara. Simulasi ini hanya melatih SKB CAT.'},
+ pkb:{n:'Penyuluh KB Ahli Pertama',i:'Kemendukbangga/BKKBN',note:'Kemendukbangga/BKKBN hanya memakai CAT untuk SKB, dengan bobot 60% dari nilai akhir.'}};
+async function getPack(j){if(!PK[j]){const r=await fetch(`packs/${j}-p1.json`);if(!r.ok)throw new Error(r.status);PK[j]=await r.json()}return PK[j]}
+const L='ABCDE',KEY='skb-cpns-sim-v1',HK='skb-cpns-hist',UK='skb-cpns-ui';
+const DIR='Pilih satu jawaban yang paling tepat. Benar 5 poin, salah atau kosong 0.';
+const SUB={um:{n:'Umum',long:'Kemampuan umum',dir:DIR},kh:{n:'Khusus',long:'Kemampuan khusus',dir:DIR}};
+const SEC_PER_Q=54;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lget=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const fmt=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+let st={view:'start'},mAct=[];
+const items=()=>Q.map((q,i)=>({...q,gi:i})).filter(q=>st.mode==='all'||q.s===st.mode);
+const subs=()=>st.mode==='all'?['um','kh']:[st.mode];
+
+const countFor=mode=>Q.filter(q=>mode==='all'||q.s===mode).length;
+function fresh(mode){const n=countFor(mode);return{view:'exam',mode,job:ui.job,idx:0,ans:Array(n).fill(-1),flag:[],left:Math.round(n*SEC_PER_Q/60)*60,filter:'all',paused:false}}
+const save=()=>lset(KEY,st),clear=()=>{try{localStorage.removeItem(KEY)}catch(e){}};
+
+function renderArt(){
+ const f=[2,3,1,0,3,1,2,3,1,2,2,1];
+ $('art').innerHTML=f.map((x,r)=>`<div class="row"><b>${r+1}</b>${[0,1,2,3,4].map(i=>`<i class="${r<9&&i===x?'x':''}">${L[i]}</i>`).join('')}</div>`).join('');
+}
+function renderStart(){
+ const h=lget(HK,{})[ui.job],J=JOBS[ui.job],job=ui.job;
+ $('jobs').innerHTML=Object.keys(JOBS).map(k=>`<button data-job="${k}" class="${k===job?'on':''}" aria-pressed="${k===job}">${esc(JOBS[k].n)}<small>${esc(JOBS[k].i)}</small></button>`).join('');
+ $('pkNote').textContent=h?`Hasil terakhir (${h.d}): ${h.t}.`:'Belum dikerjakan.';
+ $('jobNote').textContent=J.note;
+ getPack(job).then(P=>{if(ui.job!==job)return;[['um','Um'],['kh','Kh']].forEach(([s,x])=>{const q=P.filter(q=>q.s===s);
+  $('n'+x).innerHTML=`${q.length}<small>soal</small>`;$('t'+x).textContent=[...new Set(q.map(q=>q.t))].join(', ')+'.'})}).catch(()=>{});
+ spPanel();
+}
+
+// Riwayat skor & latihan per topik (assets/progress.js), terpisah untuk setiap jabatan.
+const spItem=(q,j)=>({id:SimProgress.id(j,q.q,q.o.join('|')),topic:q.t,group:SUB[q.s].long,src:JOBS[j].n,
+ stem:esc(q.q),opts:q.o.map(esc),ok:i=>i===q.a,explain:()=>`<p>Kunci: <b>${L[q.a]}. ${esc(q.o[q.a])}</b></p><p>${esc(q.e)}</p>`});
+const spCfg=Object.fromEntries(Object.keys(JOBS).map(j=>[j,{key:'skb-'+j,name:'SKB '+JOBS[j].n,letters:L,loadAll:async()=>(await getPack(j)).map(q=>spItem(q,j))}]));
+function spPanel(){if(window.SimProgress)SimProgress.panel($('spPanel'),spCfg[ui.job])}
+function spRecord(r){
+ if(!window.SimProgress)return;
+ const ss=subs(),sum=f=>ss.reduce((a,s)=>a+r[s][f],0);
+ SimProgress.record('skb-'+st.job,{m:st.mode,ml:st.mode==='all'?'Tes lengkap':SUB[st.mode].long,p:'Paket 1',s:sum('raw'),x:sum('max'),
+  items:items().map((q,i)=>{const a=st.ans[i],x=spItem(q,st.job);return{id:x.id,topic:x.topic,group:x.group,a:a>=0,ok:a===q.a}})});
+}
+
+function renderExam(){
+ const it=items(),q=it[st.idx],a=st.ans[st.idx];
+ $('secChip').textContent=SUB[q.s].n;
+ $('qnum').textContent=`Soal ${st.idx+1} / ${it.length}`;
+ $('dir').textContent=SUB[q.s].dir;
+ $('qtext').textContent=q.q;
+ $('opts').innerHTML=q.o.map((o,i)=>`<button class="opt${a===i?' on':''}" role="radio" aria-checked="${a===i}" data-i="${i}"><span class="bub">${L[i]}</span><span>${esc(o)}</span></button>`).join('');
+ const fl=st.flag.includes(st.idx);
+ $('flagBtn').classList.toggle('on',fl);$('flagBtn').setAttribute('aria-pressed',fl);$('flagBtn').textContent=fl?'Ditandai ragu':'Tandai ragu';
+ $('prev').disabled=st.idx===0;
+ $('next').textContent=st.idx===it.length-1?'Selesai ujian':'Berikutnya';
+ let g='';
+ subs().forEach(s=>{
+  g+=`<p class="glabel">${SUB[s].n}</p><div class="grid">`;
+  it.forEach((x,i)=>{if(x.s===s)g+=`<button data-g="${i}" class="${st.ans[i]>=0?'f':''}${st.flag.includes(i)?' fl':''}${i===st.idx?' cur':''}" aria-label="Soal ${i+1}">${i+1}</button>`});
+  g+='</div>';
+ });
+ $('grid').innerHTML=g;
+ $('answered').textContent=`${st.ans.filter(x=>x>=0).length} dari ${it.length} terjawab`;
+ renderTimer();
+}
+function renderTimer(){$('timer').textContent=fmt(st.left);$('timer').classList.toggle('low',st.left<=180)}
+function go(i){st.idx=i;save();renderExam();window.scrollTo(0,0)}
+
+function modal(text,btns){st.paused=true;mAct=btns;$('mText').textContent=text;$('mBtns').innerHTML=btns.map((b,i)=>`<button class="b${i===btns.length-1?' pri':''}" data-m="${i}">${esc(b[0])}</button>`).join('');$('modal').hidden=false;$('mBtns').lastElementChild.focus()}
+function askFinish(){
+ const left=st.ans.filter(x=>x<0).length;
+ modal('Selesaikan ujian?'+(left?` Masih ada ${left} soal yang belum dijawab.`:' Semua soal sudah dijawab.')+' Setelah diselesaikan, jawaban tidak bisa diubah.',[['Kembali',null],['Ya, selesaikan',()=>finish(false)]]);
+}
+
+function calc(){
+ const it=items(),r={};
+ subs().forEach(s=>r[s]={raw:0,max:0,n:0,c:0});
+ it.forEach((q,i)=>{const R=r[q.s];R.max+=5;R.n++;if(st.ans[i]===q.a){R.raw+=5;R.c++}});
+ return r;
+}
+function finish(auto){
+ st.view='result';save();
+ const r=calc(),d=new Date(),dd=d.toLocaleDateString('id-ID',{day:'numeric',month:'short'});
+ const t=(st.mode==='all'?'tes lengkap':SUB[st.mode].long.toLowerCase())+` ${subs().reduce((a,s)=>a+r[s].raw,0)} dari ${subs().reduce((a,s)=>a+r[s].max,0)}`;
+ const hist=lget(HK,{});hist[st.job]={d:dd,t};lset(HK,hist);
+ spRecord(r);
+ show();
+ if(auto)modal('Waktu habis. Jawabanmu sudah dinilai.',[['Lihat hasil',null]]);
+}
+
+function renderResult(){
+ const r=calc(),ss=subs(),it=items();
+ $('scards').innerHTML=ss.map(s=>{const R=r[s],tp={};
+  it.forEach((q,i)=>{if(q.s!==s)return;const T=tp[q.t]||(tp[q.t]={c:0,n:0});T.n++;if(st.ans[i]===q.a)T.c++});
+  return `<div class="scard"><h3>${SUB[s].long}</h3>
+  <div class="meter" role="img" aria-label="Skor ${R.raw} dari ${R.max}"><i style="width:${R.raw/R.max*100}%"></i></div>
+  <p>Skor <b>${R.raw}</b> dari ${R.max}. ${R.c} dari ${R.n} benar.</p>
+  <ul class="tp">${Object.keys(tp).sort((a,b)=>tp[a].c/tp[a].n-tp[b].c/tp[b].n).map(t=>`<li><span>${esc(t)}</span><b>${tp[t].c} / ${tp[t].n}</b></li>`).join('')}</ul></div>`}).join('');
+ const sum=f=>ss.reduce((a,s)=>a+r[s][f],0);
+ $('rTitle').textContent=ss.length===2?'Skor SKB':'Skor '+SUB[ss[0]].long.toLowerCase();
+ $('rBig').textContent=sum('raw');
+ $('rNote').textContent=`${JOBS[st.job].n}. ${sum('c')} dari ${sum('n')} soal benar, skor ${sum('raw')} dari ${sum('max')}. Topik diurutkan dari yang paling perlu dipelajari.`;
+ [...$('filters').children].forEach(b=>b.classList.toggle('on',b.dataset.f===st.filter));
+ renderReview();
+}
+function renderReview(){
+ let out='';
+ items().forEach((q,i)=>{
+  const a=st.ans[i],fl=st.flag.includes(i),ok=a===q.a;
+  if(st.filter==='wrong'&&ok)return;
+  if(st.filter==='flag'&&!fl)return;
+  const tag=a<0?'<span class="tag na">Kosong</span>':ok?'<span class="tag ok">Benar</span>':'<span class="tag no">Salah</span>';
+  const mine=a<0?'tidak dijawab':`${L[a]}. ${esc(q.o[a])}`;
+  const body=`<p class="ans">Jawabanmu: ${ok?`<b>${mine}</b>`:`<s>${mine}</s>`}${ok?'':`<br>Kunci: <b>${L[q.a]}. ${esc(q.o[q.a])}</b>`}</p><p class="ex">${esc(q.e)}</p>`;
+  out+=`<article class="rv"><header><span>${esc(q.t)} · Soal ${i+1}${fl?' · ditandai':''}</span>${tag}</header><p class="qt">${esc(q.q)}</p>${body}</article>`;
+ });
+ $('rlist').innerHTML=out||'<p>Tidak ada soal untuk filter ini.</p>';
+}
+
+function show(){
+ $('vStart').hidden=st.view!=='start';$('vExam').hidden=st.view!=='exam';$('vResult').hidden=st.view!=='result';
+ const ex=st.view==='exam';$('secChip').hidden=!ex;$('timer').hidden=!ex;
+ if(ex)renderExam();if(st.view==='result')renderResult();if(st.view==='start')renderStart();
+ window.scrollTo(0,0);
+}
+async function begin(mode){
+ try{Q=await getPack(ui.job)}catch(e){modal('Soal paket ini gagal dimuat. Periksa koneksi internet lalu coba lagi.',[['Tutup',null]]);return}
+ lset(UK,{job:ui.job});st=fresh(mode);save();show();
+ const n=st.ans.length;
+ modal(`${JOBS[st.job].n}. ${mode==='all'?'Tes lengkap':SUB[mode].long}: ${n} soal dalam ${st.left/60} menit. Kamu bebas pindah antarnomor. Timer mulai saat kamu menekan tombol.`,[['Mulai',null]]);
+}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.job){ui.job=t.dataset.job;lset(UK,{job:ui.job});renderStart();return}
+ if(t.dataset.mode){const s=lget(KEY,null);if(s&&s.view==='exam')modal('Tes yang sedang berjalan akan dihapus. Mulai tes baru?',[['Batal',null],['Mulai baru',()=>begin(t.dataset.mode)]]);else begin(t.dataset.mode);return}
+ if(t.dataset.i!==undefined&&t.closest('#opts')){const i=+t.dataset.i;st.ans[st.idx]=st.ans[st.idx]===i?-1:i;save();renderExam();return}
+ if(t.dataset.g!==undefined){go(+t.dataset.g);return}
+ if(t.dataset.m!==undefined){$('modal').hidden=true;st.paused=false;const f=mAct[+t.dataset.m][1];save();if(f)f();return}
+ if(t.dataset.f){st.filter=t.dataset.f;save();renderResult();return}
+ switch(t.id){
+  case 'prev':if(st.idx>0)go(st.idx-1);break;
+  case 'next':if(st.idx<items().length-1)go(st.idx+1);else askFinish();break;
+  case 'finish':askFinish();break;
+  case 'flagBtn':{const k=st.flag.indexOf(st.idx);k<0?st.flag.push(st.idx):st.flag.splice(k,1);save();renderExam();break}
+  case 'again':modal('Hapus semua jawaban dan kembali ke awal?',[['Batal',null],['Ya, ulangi',()=>{clear();st={view:'start'};show()}]]);break;
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(st.view!=='exam'||!$('modal').hidden)return;
+ const k=e.key.toUpperCase();
+ if(k.length===1&&L.includes(k)){st.ans[st.idx]=L.indexOf(k);save();renderExam()}
+ else if(e.key==='ArrowRight'&&st.idx<items().length-1)go(st.idx+1);
+ else if(e.key==='ArrowLeft'&&st.idx>0)go(st.idx-1);
+});
+setInterval(()=>{
+ if(st.view!=='exam'||st.paused)return;
+ st.left--;
+ if(st.left<=0){st.left=0;renderTimer();finish(true);return}
+ renderTimer();if(st.left%5===0)save();
+},1000);
+
+async function start(){
+renderArt();
+{const h=location.hash.slice(1),u=lget(UK,{}).job;ui.job=JOBS[h]?h:JOBS[u]?u:'bpk'}
+let s=lget(KEY,null);
+if(s&&s.ans){if(!JOBS[s.job])s=null;else try{Q=await getPack(s.job);if(s.ans.length!==countFor(s.mode)){s=null;clear()}else ui.job=s.job}catch(e){s=null}}
+if(s&&s.ans&&s.view==='result'){st=s;st.paused=false;show()}
+else if(s&&s.ans&&s.view==='exam'){st=s;show();modal('Ada tes yang belum selesai. Timer berjalan lagi saat kamu melanjutkan.',[['Mulai dari awal',()=>{clear();st={view:'start'};show()}],['Lanjutkan',null]])}
+else show();
+}
+start();
+}
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /* Riwayat skor, grafik kemajuan, dan latihan per topik untuk semua simulasi.
  *
- * Dipakai oleh skd-cpns/, toefl-itp/, dan bahasa-jepang/. Semua data disimpan di
+ * Dipakai oleh skd-cpns/, skb-cpns/, toefl-itp/, dan bahasa-jepang/. Semua data disimpan di
  * localStorage browser dengan kunci "sp-<key>" (key per simulasi atau per ujian).
  *
  * API:
