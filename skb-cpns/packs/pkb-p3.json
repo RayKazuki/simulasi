@@ -1,0 +1,1402 @@
+[
+{
+"s": "um",
+"t": "Pembangunan Keluarga",
+"q": "Pembentukan Kampung Keluarga Berkualitas yang baik dimulai dari...",
+"o": [
+"pemilihan kegiatan yang sama dengan desa lain yang sudah berhasil",
+"pemetaan masalah dan potensi berdasarkan data keluarga",
+"penunjukan pengurus tanpa musyawarah warga",
+"pembangunan gapura dan papan nama kampung",
+"penyediaan hadiah bagi warga yang hadir"
+],
+"a": 1,
+"e": "Data membantu warga dan lintas sektor memilih kegiatan yang sesuai kebutuhan."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "Menurut Malthus, masalah kependudukan muncul karena penduduk cenderung bertambah...",
+"o": [
+"lebih lambat daripada produksi pangan",
+"sama cepat dengan produksi pangan",
+"hanya jika terjadi migrasi masuk",
+"hanya jika angka kematian meningkat",
+"lebih cepat daripada produksi pangan"
+],
+"a": 4,
+"e": "Malthus berpendapat bahwa penduduk bertambah menurut deret ukur, sedangkan pangan menurut deret hitung."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Klien ingin mengganti pil dengan implan. Tindakan awal penyuluh yang tepat adalah...",
+"o": [
+"meminta suaminya yang menentukan metode pengganti",
+"memasangkan implan sendiri agar klien tidak perlu ke fasilitas",
+"melarangnya karena pergantian metode selalu berbahaya",
+"memintanya berhenti ber-KB selama enam bulan dahulu agar tubuhnya kembali normal",
+"menggali alasan lalu memberi informasi dan rujukan ke petugas kesehatan"
+],
+"a": 4,
+"e": "Klien berhak mengganti metode. Penapisan medis dan pemasangan dilakukan oleh tenaga kesehatan."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "Penduduk usia 0-14 tahun 24.000 jiwa, 15-64 tahun 80.000 jiwa, dan 65 tahun ke atas 8.000 jiwa. Rasio ketergantungan lansia adalah...",
+"o": [
+"8",
+"10",
+"30",
+"33",
+"40"
+],
+"a": 1,
+"e": "Rasio ketergantungan lansia = 8.000 ÷ 80.000 × 100 = 10. Rasio totalnya 40."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Efektivitas pil sangat bergantung pada...",
+"o": [
+"jenis makanan yang disantap",
+"kedisiplinan minum setiap hari",
+"jumlah anak yang dimiliki",
+"golongan darah pemakai",
+"berat badan suami"
+],
+"a": 1,
+"e": "Metode jangka panjang lebih efektif dalam pemakaian sehari-hari karena tidak bergantung pada ingatan pemakai."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "ASFR tujuh kelompok umur lima tahunan berjumlah 460 per 1.000 perempuan. Nilai TFR adalah...",
+"o": [
+"0,46",
+"1,8",
+"2,3",
+"4,6",
+"9,2"
+],
+"a": 2,
+"e": "TFR = 5 × 460 ÷ 1.000 = 2,3 anak per perempuan."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Seorang ibu yang baru berhenti memakai suntik 3 bulan ingin segera hamil. Informasi yang tepat adalah...",
+"o": [
+"kesuburan dapat kembali lebih lambat selama beberapa bulan",
+"suntik 3 bulan menyebabkan kemandulan yang menetap",
+"ibu harus dioperasi terlebih dahulu agar dapat hamil",
+"kesuburan dipastikan kembali pada hari berikutnya",
+"ibu harus memakai pil selama satu tahun sebelum hamil agar rahimnya siap"
+],
+"a": 0,
+"e": "Kembalinya kesuburan setelah DMPA lebih lambat daripada metode hormonal lain, tetapi tidak menyebabkan kemandulan."
+},
+{
+"s": "um",
+"t": "Pembangunan Keluarga",
+"q": "Suatu desa memiliki 480 keluarga dan 72 di antaranya berisiko stunting. Persentasenya adalah...",
+"o": [
+"7,2%",
+"12%",
+"15%",
+"18%",
+"24%"
+],
+"a": 2,
+"e": "72 ÷ 480 × 100% = 15%."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "TFR yang jauh di bawah 2,1 dalam waktu lama dapat menimbulkan masalah berupa...",
+"o": [
+"kepadatan penduduk yang terus melonjak",
+"kekurangan tenaga kerja dan bertambahnya beban lansia",
+"kekurangan lansia di dalam masyarakat",
+"turunnya usia harapan hidup secara langsung",
+"ledakan jumlah siswa sekolah dasar dan kekurangan ruang kelas"
+],
+"a": 1,
+"e": "Karena itu, sasaran pengendalian penduduk adalah penduduk tumbuh seimbang, bukan kelahiran serendah mungkin."
+},
+{
+"s": "um",
+"t": "Konsep Dasar Keluarga",
+"q": "Keluarga berkualitas menurut UU Nomor 52 Tahun 2009 dibentuk berdasarkan...",
+"o": [
+"perkawinan yang sah",
+"besarnya penghasilan",
+"jumlah anak minimal dua",
+"kepemilikan rumah sendiri",
+"jenjang pendidikan suami"
+],
+"a": 0,
+"e": "Cirinya antara lain sejahtera, sehat, maju, mandiri, memiliki jumlah anak ideal, berwawasan ke depan, bertanggung jawab, harmonis, dan bertakwa."
+},
+{
+"s": "um",
+"t": "Pembangunan Keluarga",
+"q": "Pola asuh yang hangat, menetapkan aturan yang jelas, dan memberi penjelasan kepada anak disebut...",
+"o": [
+"otoriter",
+"demokratis (otoritatif)",
+"abai",
+"protektif berlebihan",
+"permisif"
+],
+"a": 1,
+"e": "Pola otoriter menekankan kepatuhan tanpa dialog, sedangkan permisif hampir tidak memberi batas."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "Daerah dengan 1.200 migran masuk dan 1.900 migran keluar dalam setahun mengalami migrasi neto...",
+"o": [
+"negatif 700 jiwa",
+"positif 700 jiwa",
+"negatif 1.900 jiwa",
+"positif 1.200 jiwa",
+"positif 3.100 jiwa"
+],
+"a": 0,
+"e": "Migrasi neto = masuk − keluar = 1.200 − 1.900 = −700 jiwa."
+},
+{
+"s": "um",
+"t": "Advokasi, KIE, dan KIP",
+"q": "Beredar pesan di grup warga bahwa imunisasi dan KB menyebabkan kemandulan. Tindakan penyuluh yang paling tepat adalah...",
+"o": [
+"membalas dengan pesan lain yang belum diperiksa",
+"membiarkannya karena akan hilang dengan sendirinya",
+"keluar dari grup agar tidak terlibat perdebatan",
+"mempermalukan pengirim pesan di grup tersebut agar yang lain tidak meniru",
+"menyampaikan fakta dari sumber resmi dengan bahasa sederhana"
+],
+"a": 4,
+"e": "Luruskan informasi dengan sopan dan sediakan tempat bertanya bagi warga."
+},
+{
+"s": "um",
+"t": "Pembangunan Keluarga",
+"q": "Bina Keluarga Balita, Remaja, dan Lansia memiliki kesamaan, yaitu...",
+"o": [
+"meningkatkan pengetahuan dan keterampilan keluarga",
+"memberikan pelayanan pengobatan kepada anggota yang sakit",
+"memberikan pinjaman modal kepada anggota",
+"melayani pemasangan alat kontrasepsi",
+"menyelenggarakan pendidikan formal berijazah"
+],
+"a": 0,
+"e": "Sasaran ketiganya adalah keluarga sebagai pengasuh dan pendamping."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Cara memakai kondom yang benar adalah...",
+"o": [
+"membuka kemasan dengan gunting atau gigi",
+"mencuci kondom agar dapat digunakan lagi",
+"memakai dua kondom sekaligus agar lebih kuat",
+"memakai minyak goreng sebagai pelumas",
+"memakai kondom baru setiap kali berhubungan"
+],
+"a": 4,
+"e": "Dua kondom sekaligus mudah robek karena gesekan, dan pelumas berbahan minyak merusak lateks."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Dari 640 PUS, sebanyak 416 sedang memakai kontrasepsi. Angka prevalensi kontrasepsi (CPR) adalah...",
+"o": [
+"35%",
+"54%",
+"61%",
+"65%",
+"72%"
+],
+"a": 3,
+"e": "CPR = 416 ÷ 640 × 100% = 65%."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Ibu dengan kanker payudara membutuhkan kontrasepsi yang tidak mengandung hormon. Pilihan yang dapat dibicarakan dengan dokter adalah...",
+"o": [
+"suntik 3 bulan",
+"suntik bulanan",
+"implan",
+"AKDR tembaga",
+"pil kombinasi"
+],
+"a": 3,
+"e": "AKDR tembaga bebas hormon. Kelayakannya tetap ditentukan melalui pemeriksaan tenaga kesehatan."
+},
+{
+"s": "um",
+"t": "Pembangunan Keluarga",
+"q": "Ciri keluarga yang memiliki ketahanan baik ketika kepala keluarganya kehilangan pekerjaan adalah...",
+"o": [
+"menyalahkan satu anggota atas kesulitan yang terjadi",
+"mengambil pinjaman daring tanpa menghitung kemampuan",
+"berbagi peran, berkomunikasi, dan mencari jalan keluar bersama",
+"menyembunyikan masalah dari semua anggota keluarga",
+"menghentikan sekolah anak sebagai langkah pertama untuk mengurangi pengeluaran"
+],
+"a": 2,
+"e": "Ketahanan keluarga tampak dari kemampuan mengelola sumber daya dan menghadapi masalah."
+},
+{
+"s": "um",
+"t": "Pembangunan Keluarga",
+"q": "Contoh kesetaraan peran dalam keluarga adalah...",
+"o": [
+"anak laki-laki lebih diutamakan untuk bersekolah",
+"semua pekerjaan rumah dikerjakan anak perempuan",
+"suami dan istri membagi tugas rumah berdasarkan kesepakatan",
+"istri dilarang menyampaikan pendapat dalam keluarga",
+"keputusan keuangan hanya diketahui oleh suami karena ia yang mencari nafkah"
+],
+"a": 2,
+"e": "Pembagian peran yang adil memperkuat keharmonisan dan memberi contoh kepada anak."
+},
+{
+"s": "um",
+"t": "Advokasi, KIE, dan KIP",
+"q": "Evaluasi yang menunjukkan perubahan pengetahuan peserta setelah penyuluhan adalah...",
+"o": [
+"membandingkan nilai tes sebelum dan sesudah kegiatan",
+"menilai keindahan dekorasi ruang kegiatan",
+"menghitung jumlah konsumsi yang dibagikan",
+"mencatat lama sambutan para pejabat",
+"menghitung jumlah foto yang diunggah dan komentar yang diterima"
+],
+"a": 0,
+"e": "Pretes dan postes mengukur hasil belajar, sedangkan jumlah peserta hanya mengukur keluaran kegiatan."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Pelayanan KB pascapersalinan penting karena...",
+"o": [
+"kesuburan dapat kembali sebelum haid pertama muncul",
+"kontrasepsi hanya berfungsi setelah melahirkan",
+"bayi tidak memerlukan ASI jika ibunya ikut KB",
+"ibu menyusui tidak boleh memakai kontrasepsi apa pun",
+"ibu pasti langsung hamil pada bulan pertama"
+],
+"a": 0,
+"e": "Ovulasi dapat mendahului haid pertama, sehingga kehamilan yang tidak direncanakan dapat terjadi."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "TFR Desa A 3,1 dan Desa B 2,0. Desa A juga memiliki banyak perkawinan usia muda. Prioritas penyuluhan di Desa A adalah...",
+"o": [
+"ajakan menambah jumlah anak dalam keluarga",
+"pemindahan sebagian penduduk ke Desa B",
+"penghentian pendataan pasangan usia subur",
+"penundaan usia kawin dan pengaturan jarak kelahiran",
+"pengurangan layanan kontrasepsi di desa dan penambahan jumlah kader"
+],
+"a": 3,
+"e": "Perkawinan muda memperpanjang masa reproduksi sehingga berpotensi menaikkan jumlah kelahiran."
+},
+{
+"s": "um",
+"t": "Konsep Dasar Keluarga",
+"q": "Desa memiliki nilai iBangga 38. Penyuluh sebaiknya terlebih dahulu...",
+"o": [
+"menjalankan semua program dengan porsi yang sama di seluruh wilayah desa",
+"membandingkan jumlah kader dengan desa tetangga",
+"memeriksa dimensi dan indikator yang nilainya paling rendah",
+"menghentikan kegiatan sampai pendataan berikutnya",
+"mengubah data agar desa masuk kategori berkembang"
+],
+"a": 2,
+"e": "Nilai di bawah 40 tergolong rentan. Indikator terlemah menunjukkan intervensi yang paling dibutuhkan."
+},
+{
+"s": "um",
+"t": "Konsep Dasar Keluarga",
+"q": "Seorang ayah lebih banyak memakai gawai ketika anaknya ingin bercerita. Fungsi keluarga yang paling perlu diperkuat adalah...",
+"o": [
+"sosial budaya",
+"pembinaan lingkungan",
+"ekonomi",
+"cinta kasih",
+"reproduksi"
+],
+"a": 3,
+"e": "Perhatian dan waktu berkualitas membangun kedekatan emosional orang tua dan anak."
+},
+{
+"s": "um",
+"t": "Advokasi, KIE, dan KIP",
+"q": "Setelah klien bercerita, penyuluh berkata, \"Jadi, Ibu ingin menunda kehamilan, tetapi khawatir berat badan naik, benar?\" Teknik ini disebut...",
+"o": [
+"mengalihkan topik",
+"merangkum atau parafrase",
+"menilai klien",
+"memberi perintah",
+"membandingkan klien"
+],
+"a": 1,
+"e": "Mengulang inti cerita dengan kata sendiri memastikan pemahaman dan membuat klien merasa didengar."
+},
+{
+"s": "um",
+"t": "Advokasi, KIE, dan KIP",
+"q": "Nilai rata-rata pretes 60 dan postes 75. Kenaikan nilai dibandingkan pretes adalah...",
+"o": [
+"15%",
+"20%",
+"25%",
+"60%",
+"80%"
+],
+"a": 2,
+"e": "(75 − 60) ÷ 60 × 100% = 25%."
+},
+{
+"s": "um",
+"t": "Advokasi, KIE, dan KIP",
+"q": "Contoh KIE massa adalah...",
+"o": [
+"diskusi kelompok dengan sepuluh kader",
+"kunjungan rumah ke satu keluarga",
+"siaran radio tentang perencanaan keluarga",
+"konseling pasangan di balai penyuluhan",
+"percakapan telepon dengan satu akseptor"
+],
+"a": 2,
+"e": "KIE dibedakan menjadi perorangan, kelompok, dan massa menurut jumlah sasarannya."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "Banyaknya kelahiran per 1.000 perempuan usia 15 sampai 49 tahun dalam setahun disebut...",
+"o": [
+"Infant Mortality Rate",
+"General Fertility Rate",
+"Crude Death Rate",
+"Net Reproduction Rate",
+"Crude Birth Rate"
+],
+"a": 1,
+"e": "CBR memakai seluruh penduduk sebagai penyebut, sedangkan GFR hanya perempuan usia subur."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Gejala setelah pemasangan AKDR yang harus segera dirujuk adalah...",
+"o": [
+"haid sedikit lebih banyak pada bulan awal",
+"benang teraba pendek di dalam vagina",
+"nyeri perut hebat disertai demam",
+"kram ringan pada hari pertama",
+"bercak sedikit pada minggu pertama"
+],
+"a": 2,
+"e": "Nyeri hebat disertai demam dapat menandakan infeksi atau komplikasi lain."
+},
+{
+"s": "um",
+"t": "Advokasi, KIE, dan KIP",
+"q": "Pesan KIE untuk remaja tentang pencegahan perkawinan anak sebaiknya...",
+"o": [
+"sama persis dengan pesan bagi kepala desa",
+"panjang dan penuh istilah hukum agar terlihat resmi",
+"menakut-nakuti dengan gambar yang menyeramkan tentang akibat perkawinan anak",
+"hanya disampaikan melalui surat kepada orang tua",
+"singkat, positif, dan disampaikan melalui media yang mereka pakai"
+],
+"a": 4,
+"e": "Isi, bahasa, dan media harus sesuai karakteristik sasaran."
+},
+{
+"s": "um",
+"t": "Advokasi, KIE, dan KIP",
+"q": "Tahap konseling saat penyuluh membantu klien mencocokkan kebutuhan dan kondisinya dengan pilihan metode disebut...",
+"o": [
+"menyapa dan memberi salam",
+"menjadwalkan kunjungan ulang",
+"mencatat hasil dalam laporan",
+"membantu klien menentukan pilihan",
+"menutup pertemuan konseling"
+],
+"a": 3,
+"e": "Pada langkah BanTU dalam SATU TUJU, keputusan tetap berada pada klien."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "Angka kelahiran kasar 20 per 1.000 dan angka kematian kasar 7 per 1.000. Laju pertumbuhan alaminya adalah...",
+"o": [
+"0,7%",
+"1,3%",
+"2,0%",
+"2,7%",
+"13%"
+],
+"a": 1,
+"e": "(20 − 7) per 1.000 = 13 per 1.000 = 1,3%."
+},
+{
+"s": "um",
+"t": "Pembangunan Keluarga",
+"q": "Calon pengantin memiliki lingkar lengan atas (LILA) kurang dari 23,5 cm. Kondisi ini menandakan risiko...",
+"o": [
+"tekanan darah tinggi",
+"kelebihan berat badan",
+"kadar gula tinggi",
+"kurang energi kronis",
+"gangguan penglihatan"
+],
+"a": 3,
+"e": "LILA di bawah 23,5 cm pada perempuan usia subur menandakan risiko KEK dan perlu perbaikan gizi."
+},
+{
+"s": "um",
+"t": "Konsep Dasar Keluarga",
+"q": "Keluarga yang terdiri atas ayah, ibu, dan anak yang belum menikah disebut...",
+"o": [
+"keluarga besar",
+"kerabat jauh",
+"keluarga campuran",
+"keluarga inti",
+"keluarga angkat"
+],
+"a": 3,
+"e": "Keluarga besar mencakup kerabat lain, misalnya kakek, nenek, paman, atau bibi."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Kontrasepsi hormonal yang diberikan dengan suntikan progestin DMPA diulang setiap...",
+"o": [
+"1 tahun",
+"2 minggu",
+"3 bulan",
+"1 minggu",
+"6 bulan"
+],
+"a": 2,
+"e": "Ada pula suntikan kombinasi yang diberikan setiap bulan."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "Grand Design Pembangunan Kependudukan menurut Perpres Nomor 153 Tahun 2014 memuat lima pokok, antara lain pengendalian kuantitas, peningkatan kualitas, pembangunan keluarga, dan...",
+"o": [
+"pemindahan seluruh penduduk kota",
+"penyeragaman jumlah anak setiap keluarga",
+"pembatasan perpindahan antarprovinsi dan antarpulau",
+"penataan persebaran dan pengarahan mobilitas",
+"penghapusan migrasi tenaga kerja"
+],
+"a": 3,
+"e": "Pokok kelimanya adalah penataan administrasi kependudukan."
+},
+{
+"s": "um",
+"t": "Pengendalian Penduduk",
+"q": "Perpindahan penduduk dari desa ke kota disebut...",
+"o": [
+"emigrasi",
+"transmigrasi",
+"urbanisasi",
+"imigrasi",
+"repatriasi"
+],
+"a": 2,
+"e": "Dalam demografi, urbanisasi juga berarti meningkatnya proporsi penduduk yang tinggal di perkotaan."
+},
+{
+"s": "um",
+"t": "Konsep Dasar Keluarga",
+"q": "Rutin berekreasi atau berinteraksi bersama anggota keluarga paling dekat dengan dimensi iBangga...",
+"o": [
+"kemandirian",
+"kesehatan",
+"pendidikan",
+"kependudukan",
+"kebahagiaan"
+],
+"a": 4,
+"e": "Dimensi kebahagiaan antara lain dilihat dari interaksi keluarga dan interaksi sosial."
+},
+{
+"s": "um",
+"t": "Alat dan Metode Kontrasepsi",
+"q": "Pasangan pengantin baru ingin menunda kehamilan selama dua tahun. Prinsip pilihan metodenya adalah...",
+"o": [
+"metode operasi agar perlindungannya paling lama",
+"tanpa metode karena belum mempunyai anak",
+"hanya metode tradisional karena masih muda",
+"metode apa pun asalkan dipilih oleh kader",
+"metode yang dapat dihentikan dan kesuburannya pulih"
+],
+"a": 4,
+"e": "Tujuan menunda memerlukan metode reversibel, seperti pil, kondom, implan, atau AKDR sesuai hasil penapisan."
+},
+{
+"s": "um",
+"t": "Konsep Dasar Keluarga",
+"q": "Dimensi iBangga yang berkaitan dengan kemampuan keluarga memenuhi kebutuhan dasar secara ekonomi adalah...",
+"o": [
+"kemandirian",
+"ketenteraman",
+"keindahan",
+"kebahagiaan",
+"keagamaan"
+],
+"a": 0,
+"e": "Kemandirian mencakup antara lain sumber penghasilan, pangan, rumah layak, kesehatan, dan pendidikan."
+},
+{
+"s": "kh",
+"t": "Kemandirian Ekonomi Keluarga",
+"q": "Hasil usaha kelompok menurun karena semua tugas dikerjakan ketua. Pembinaan yang paling tepat adalah...",
+"o": [
+"menambah produk baru tanpa menambah pembagian tugas",
+"mengganti semua anggota dengan keluarga ketua",
+"menghentikan pertemuan agar ketua fokus bekerja",
+"membagi tugas sesuai kemampuan dan meninjaunya bersama",
+"memberikan seluruh laba kepada ketua kelompok sebagai penghargaan"
+],
+"a": 3,
+"e": "Pembagian peran yang jelas meningkatkan partisipasi dan keberlanjutan kelompok."
+},
+{
+"s": "kh",
+"t": "Pencatatan dan Pelaporan",
+"q": "Catatan kegiatan sebaiknya dibuat segera setelah kegiatan selesai agar...",
+"o": [
+"tidak perlu membuat dokumentasi",
+"laporan terlihat lebih panjang",
+"rincian penting tidak terlupakan",
+"kegiatan berikutnya dapat dibatalkan",
+"jumlah peserta dapat disesuaikan"
+],
+"a": 2,
+"e": "Catatan yang ditunda lebih mudah keliru karena mengandalkan ingatan."
+},
+{
+"s": "kh",
+"t": "Remaja dan BKR",
+"q": "Dampak sosial ekonomi perkawinan anak yang paling umum adalah...",
+"o": [
+"pengalaman pengasuhan yang lebih matang",
+"kenaikan pendapatan keluarga secara langsung",
+"berkurangnya risiko kekerasan rumah tangga",
+"jaminan pekerjaan setelah menikah",
+"putus sekolah dan peluang kerja yang terbatas"
+],
+"a": 4,
+"e": "Perkawinan anak memutus pendidikan dan memperbesar risiko kemiskinan antargenerasi."
+},
+{
+"s": "kh",
+"t": "Tugas Penyuluh KB",
+"q": "Anggaran penyuluhan Rp3.600.000,00 dipakai untuk 6 desa secara merata. Jika 25% setiap bagian untuk media, dana media per desa adalah...",
+"o": [
+"Rp125.000,00",
+"Rp150.000,00",
+"Rp250.000,00",
+"Rp450.000,00",
+"Rp600.000,00"
+],
+"a": 1,
+"e": "Bagian setiap desa 3.600.000 ÷ 6 = Rp600.000,00. 25% × 600.000 = Rp150.000,00."
+},
+{
+"s": "kh",
+"t": "Kemandirian Ekonomi Keluarga",
+"q": "Dana darurat keluarga sebaiknya digunakan untuk...",
+"o": [
+"biaya mendesak seperti sakit atau kehilangan pekerjaan",
+"membeli gawai keluaran terbaru",
+"menambah koleksi pakaian",
+"berlibur pada akhir tahun",
+"mengikuti arisan dengan setoran besar agar uangnya terus berputar"
+],
+"a": 0,
+"e": "Dana darurat disimpan terpisah dan mudah dicairkan saat dibutuhkan."
+},
+{
+"s": "kh",
+"t": "Remaja dan BKR",
+"q": "Seorang remaja menerima permintaan foto pribadi dari kenalan di internet. Saran yang tepat adalah...",
+"o": [
+"menolak, memblokir, dan memberi tahu orang dewasa tepercaya",
+"mengirimkan foto dengan wajah yang ditutup dan tidak memperlihatkan identitas",
+"meminta foto orang itu terlebih dahulu",
+"merahasiakannya karena khawatir dimarahi",
+"menemui orang itu sendirian untuk memastikan"
+],
+"a": 0,
+"e": "Permintaan tersebut dapat berujung pada pemerasan atau eksploitasi seksual."
+},
+{
+"s": "kh",
+"t": "Pembinaan IMP dan Tim Pendamping Keluarga",
+"q": "Tim Pendamping Keluarga menemukan keluarga yang belum menerima bantuan sosial padahal memenuhi syarat. Peran tim adalah...",
+"o": [
+"mengalihkan bantuan milik keluarga lain",
+"menjanjikan bahwa bantuan pasti diterima",
+"membantu menghubungkannya dengan layanan yang sesuai",
+"menyuruh keluarga mengganti data penghasilannya",
+"memberikan bantuan dari uang pribadi kader"
+],
+"a": 2,
+"e": "Pendampingan mencakup fasilitasi rujukan dan akses bantuan, sedangkan penetapan penerima dilakukan pihak berwenang."
+},
+{
+"s": "kh",
+"t": "Lansia dan BKL",
+"q": "Kelompok BKL memiliki 48 anggota dan 36 hadir pada pertemuan bulan ini. Tingkat kehadirannya adalah...",
+"o": [
+"36%",
+"65%",
+"70%",
+"75%",
+"80%"
+],
+"a": 3,
+"e": "36 ÷ 48 × 100% = 75%."
+},
+{
+"s": "kh",
+"t": "Tugas Penyuluh KB",
+"q": "Tujuan utama monitoring kegiatan adalah...",
+"o": [
+"mencari kesalahan kader untuk diberi hukuman",
+"memenuhi lemari dengan dokumen laporan",
+"mengganti rencana setiap minggu",
+"mengetahui kemajuan dan memperbaiki hambatan saat berjalan",
+"menilai dampak jangka panjang setelah program berakhir"
+],
+"a": 3,
+"e": "Monitoring dilakukan secara berkala selama kegiatan. Evaluasi menilai hasil terhadap tujuan."
+},
+{
+"s": "kh",
+"t": "Lansia dan BKL",
+"q": "Keluarga ingin melarang nenek mengikuti semua kegiatan karena khawatir. Saran penyuluh yang tepat adalah...",
+"o": [
+"memindahkan nenek ke panti tanpa bermusyawarah",
+"membiarkan nenek pergi tanpa memperhatikan kondisinya",
+"meminta nenek memutuskan hubungan dengan teman-temannya",
+"membantu nenek memilih kegiatan yang aman sesuai kemampuannya",
+"menyetujui larangan agar nenek terus beristirahat di rumah sepanjang hari"
+],
+"a": 3,
+"e": "Lansia perlu tetap aktif dan dihargai pilihannya, dengan pengamanan yang sesuai."
+},
+{
+"s": "kh",
+"t": "Lansia dan BKL",
+"q": "Makanan yang dianjurkan bagi lansia dengan tekanan darah tinggi adalah...",
+"o": [
+"mi instan dengan bumbu lengkap",
+"ikan asin dan acar kemasan",
+"sayur, buah, dan makanan rendah garam",
+"daging olahan setiap hari",
+"gorengan dan makanan bersantan kental"
+],
+"a": 2,
+"e": "Pembatasan garam membantu mengendalikan tekanan darah. Obat tetap diminum sesuai anjuran dokter."
+},
+{
+"s": "kh",
+"t": "Pencatatan dan Pelaporan",
+"q": "Indikator keluaran (output) kegiatan penyuluhan adalah...",
+"o": [
+"jumlah dana yang direncanakan",
+"jumlah peserta yang mengikuti penyuluhan",
+"penurunan angka kelahiran di kabupaten",
+"peningkatan kesejahteraan keluarga",
+"perubahan perilaku pasangan dalam setahun"
+],
+"a": 1,
+"e": "Dana termasuk masukan. Perubahan perilaku termasuk hasil, dan penurunan kelahiran termasuk dampak."
+},
+{
+"s": "kh",
+"t": "PIK Remaja",
+"q": "Dari 120 anggota PIK Remaja, 45% laki-laki. Jumlah anggota perempuan adalah...",
+"o": [
+"45 orang",
+"54 orang",
+"60 orang",
+"66 orang",
+"75 orang"
+],
+"a": 3,
+"e": "Perempuan 55% × 120 = 66 orang."
+},
+{
+"s": "kh",
+"t": "Pendataan Keluarga",
+"q": "Pertanyaan wawancara yang tidak mengarahkan jawaban adalah...",
+"o": [
+"\"Air minum keluarga ini pasti bersih, ya?\"",
+"\"Ibu tidak memakai air sungai, bukan?\"",
+"\"Tentu semua anak sudah diimunisasi, kan?\"",
+"\"Bapak setuju bahwa desa ini sudah baik?\"",
+"\"Apa sumber air minum utama keluarga ini?\""
+],
+"a": 4,
+"e": "Pertanyaan netral menghasilkan jawaban yang lebih jujur dan akurat."
+},
+{
+"s": "kh",
+"t": "PIK Remaja",
+"q": "Topik yang paling tepat untuk pertemuan PIK Remaja tentang perencanaan masa depan adalah...",
+"o": [
+"menghitung kebutuhan perawatan lansia",
+"memilih alat kontrasepsi setelah melahirkan anak pertama kelak",
+"menyusun tujuan pendidikan dan langkah mencapainya",
+"menyusun menu makanan pendamping ASI",
+"memantau berat badan balita di KMS"
+],
+"a": 2,
+"e": "Topik ini sesuai dengan masa transisi remaja dan semangat GenRe."
+},
+{
+"s": "kh",
+"t": "Remaja dan BKR",
+"q": "Dispensasi kawin bagi calon pengantin yang belum berusia 19 tahun diajukan kepada...",
+"o": [
+"balai penyuluhan KB",
+"kantor desa",
+"puskesmas",
+"pengadilan",
+"sekolah"
+],
+"a": 3,
+"e": "Orang tua mengajukan permohonan ke pengadilan dengan alasan sangat mendesak dan bukti pendukung."
+},
+{
+"s": "kh",
+"t": "Pembinaan IMP dan Tim Pendamping Keluarga",
+"q": "Kader menyarankan ibu berhenti memberi ASI karena bayi diare. Penyuluh perlu meluruskan bahwa...",
+"o": [
+"ASI baru boleh diberikan setelah minum obat",
+"bayi langsung diberi makanan padat berserat",
+"ASI diganti dengan air putih selama seminggu",
+"bayi dipuasakan sampai diarenya berhenti",
+"ASI tetap diberikan dan bayi diperiksakan bila memburuk"
+],
+"a": 4,
+"e": "ASI mencegah kekurangan cairan dan mendukung pemulihan. Tanda dehidrasi memerlukan pertolongan segera."
+},
+{
+"s": "kh",
+"t": "Pembinaan IMP dan Tim Pendamping Keluarga",
+"q": "Kader menceritakan kondisi kesehatan keluarga dampingannya kepada tetangga. Penyuluh perlu menegaskan prinsip...",
+"o": [
+"efisiensi waktu",
+"kerahasiaan",
+"keseragaman metode",
+"keterbukaan anggaran",
+"kompetisi sehat"
+],
+"a": 1,
+"e": "Informasi keluarga hanya dibagikan kepada pihak yang berwenang untuk memberi bantuan."
+},
+{
+"s": "kh",
+"t": "Tugas Penyuluh KB",
+"q": "Lokakarya mini di kecamatan paling tepat dimanfaatkan penyuluh untuk...",
+"o": [
+"memilih kepala desa untuk periode berikutnya",
+"mengumumkan identitas keluarga bermasalah",
+"menyelaraskan rencana dan masalah dengan lintas sektor",
+"menyelesaikan urusan pribadi antarpegawai",
+"memberikan pelayanan medis kepada akseptor"
+],
+"a": 2,
+"e": "Pertemuan mempertemukan KB, kesehatan, pemerintah desa, dan mitra agar kegiatannya terpadu."
+},
+{
+"s": "kh",
+"t": "Lansia dan BKL",
+"q": "Contoh kekerasan ekonomi terhadap lansia adalah...",
+"o": [
+"mengajaknya berdiskusi tentang keuangan",
+"mengambil uang pensiunnya tanpa izin",
+"menemaninya mengambil uang di bank",
+"membayarkan tagihan atas permintaannya",
+"membantunya mencatat pengeluaran"
+],
+"a": 1,
+"e": "Pengambilan harta tanpa persetujuan merupakan penyalahgunaan dan perlu dilaporkan."
+},
+{
+"s": "kh",
+"t": "Pendataan Keluarga",
+"q": "Data menunjukkan 40 keluarga tidak memiliki akses air layak. Pemanfaatan data yang paling tepat adalah...",
+"o": [
+"menghapusnya agar nilai desa tidak menurun",
+"mengumumkan nama keluarganya di papan desa",
+"menyimpannya sampai pendataan berikutnya agar datanya lebih lengkap",
+"menyampaikannya dalam musyawarah desa sebagai dasar usulan",
+"memberikannya kepada penjual air kemasan"
+],
+"a": 3,
+"e": "Data keluarga menjadi dasar perencanaan dan intervensi lintas sektor."
+},
+{
+"s": "kh",
+"t": "Remaja dan BKR",
+"q": "Kesehatan reproduksi remaja sebaiknya dibicarakan dalam keluarga...",
+"o": [
+"dengan ancaman agar anak merasa takut",
+"hanya setelah anak menikah dan tinggal terpisah",
+"secara bertahap sesuai umur dan dengan bahasa yang benar",
+"dengan istilah kiasan yang sulit dipahami",
+"hanya jika anak telah mengalami masalah atau bertanya lebih dahulu"
+],
+"a": 2,
+"e": "Informasi yang benar dari orang tua mengurangi risiko remaja mencari sumber yang keliru."
+},
+{
+"s": "kh",
+"t": "Pembinaan IMP dan Tim Pendamping Keluarga",
+"q": "Suatu desa memiliki 5 tim. Setiap tim mendampingi 14 keluarga dan mengunjungi masing-masing 2 kali sebulan. Jumlah kunjungan seluruh tim per bulan adalah...",
+"o": [
+"28",
+"70",
+"100",
+"140",
+"280"
+],
+"a": 3,
+"e": "5 × 14 × 2 = 140 kunjungan."
+},
+{
+"s": "kh",
+"t": "Pembinaan IMP dan Tim Pendamping Keluarga",
+"q": "Dari 160 keluarga sasaran, 136 telah dikunjungi. Jumlah minimal keluarga lagi agar cakupan mencapai 95% adalah...",
+"o": [
+"8 keluarga",
+"12 keluarga",
+"16 keluarga",
+"20 keluarga",
+"24 keluarga"
+],
+"a": 2,
+"e": "95% × 160 = 152 keluarga. 152 − 136 = 16 keluarga."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Lingkar kepala anak perlu diukur secara berkala untuk...",
+"o": [
+"memantau pertumbuhan otak",
+"mengetahui golongan darah",
+"menilai ketajaman penglihatan",
+"menghitung kebutuhan pakaian",
+"menentukan kecerdasan secara pasti"
+],
+"a": 0,
+"e": "Lingkar kepala di luar rentang normal perlu diperiksa lebih lanjut."
+},
+{
+"s": "kh",
+"t": "Kemandirian Ekonomi Keluarga",
+"q": "Hubungan UPPKA dengan program KB yang paling tepat adalah...",
+"o": [
+"anggota wajib berhenti ber-KB setelah usahanya maju",
+"usaha produktif mendukung kesejahteraan dan kesertaan ber-KB",
+"usaha menggantikan seluruh kegiatan penyuluhan dan pelayanan KB di desa",
+"usaha hanya boleh menjual alat kontrasepsi",
+"keuntungan usaha menjadi hadiah agar orang dipaksa ber-KB"
+],
+"a": 1,
+"e": "Peningkatan ekonomi memperkuat kemampuan keluarga merencanakan kehidupannya."
+},
+{
+"s": "kh",
+"t": "PIK Remaja",
+"q": "Remaja putus sekolah di desa belum tersentuh PIK Remaja di sekolah. Langkah penyuluh yang tepat adalah...",
+"o": [
+"mengembangkan PIK Remaja melalui jalur masyarakat",
+"melarang mereka bergabung dengan pelajar",
+"meminta mereka menunggu sampai kembali bersekolah",
+"menyerahkan pembinaan kepada orang tua saja",
+"menghapus mereka dari sasaran pembinaan"
+],
+"a": 0,
+"e": "PIK jalur masyarakat, misalnya melalui karang taruna, menjangkau remaja di luar sekolah."
+},
+{
+"s": "kh",
+"t": "Lansia dan BKL",
+"q": "Pada lansia yang berbaring terus, luka tekan dicegah terutama dengan...",
+"o": [
+"membiarkan kulitnya tetap lembap",
+"mengubah posisi tubuhnya secara teratur",
+"memijat bagian kulit yang memerah dengan kuat",
+"mengurangi minum setiap hari",
+"menutup semua jendela kamar"
+],
+"a": 1,
+"e": "Mengubah posisi secara teratur, umumnya setiap 2 jam, serta menjaga kulit bersih dan kering mengurangi risiko luka."
+},
+{
+"s": "kh",
+"t": "Tugas Penyuluh KB",
+"q": "Penyuluh KB terlambat menyampaikan laporan karena lupa. Sikap akuntabel yang tepat adalah...",
+"o": [
+"mengubah tanggal pada laporan",
+"mengakui, segera menyelesaikan, dan mencegahnya terulang",
+"menyalahkan kader di depan atasan",
+"menunggu sampai atasan menanyakan",
+"mengirim laporan tanpa memeriksa isinya"
+],
+"a": 1,
+"e": "Akuntabilitas berarti bertanggung jawab atas pekerjaan dan memperbaiki kesalahan."
+},
+{
+"s": "kh",
+"t": "Pendataan Keluarga",
+"q": "Desa memiliki 350 keluarga, tetapi data mencatat 364 karena ada entri ganda. Jumlah entri yang perlu diperiksa sebagai kelebihan adalah...",
+"o": [
+"4",
+"10",
+"14",
+"24",
+"36"
+],
+"a": 2,
+"e": "364 − 350 = 14 entri. Periksa kesamaan nomor KK, nama, dan alamat."
+},
+{
+"s": "kh",
+"t": "Pembinaan IMP dan Tim Pendamping Keluarga",
+"q": "Kader baru belum percaya diri melakukan kunjungan rumah. Metode pelatihan yang paling tepat adalah...",
+"o": [
+"bermain peran lalu mendampinginya saat kunjungan",
+"memintanya langsung mengunjungi keluarga tersulit",
+"menunjukkan daftar kesalahan kader sebelumnya",
+"menunggu sampai ia merasa siap sendiri",
+"memberikan buku tebal untuk dibaca sendiri"
+],
+"a": 0,
+"e": "Latihan bertahap dan pendampingan langsung meningkatkan keterampilan serta kepercayaan diri."
+},
+{
+"s": "kh",
+"t": "Pendataan Keluarga",
+"q": "Wawancara pendataan menanyakan jumlah anak yang pernah dilahirkan. Seorang ibu terlihat sedih karena anaknya meninggal. Kader sebaiknya...",
+"o": [
+"menceritakan kasus kematian lain di desa",
+"menunjukkan empati dan memberi waktu sebelum melanjutkan",
+"menghapus keluarga itu dari pendataan",
+"meminta ibu segera menjawab agar cepat selesai",
+"mengisi sendiri jawabannya lalu pergi dengan segera agar ibu tidak sedih"
+],
+"a": 1,
+"e": "Empati menjaga perasaan responden dan membantu memperoleh jawaban yang benar."
+},
+{
+"s": "kh",
+"t": "PIK Remaja",
+"q": "Seorang remaja takut datang ke PIK karena dianggap \"bermasalah\". Upaya yang paling tepat adalah...",
+"o": [
+"membatasi layanan hanya untuk remaja bermasalah agar pengelola lebih fokus",
+"mengumumkan nama remaja yang pernah berkonsultasi",
+"mewajibkan remaja bercerita di depan kelompok",
+"memindahkan kegiatan ke tempat yang dirahasiakan",
+"mempromosikan PIK sebagai tempat belajar yang ramah bagi semua"
+],
+"a": 4,
+"e": "Suasana ramah dan jaminan privasi mengurangi stigma terhadap layanan konseling."
+},
+{
+"s": "kh",
+"t": "Remaja dan BKR",
+"q": "Dari 25 perkawinan di suatu desa, 4 melibatkan pengantin berusia di bawah 19 tahun. Persentasenya adalah...",
+"o": [
+"4%",
+"12%",
+"16%",
+"19%",
+"21%"
+],
+"a": 2,
+"e": "4 ÷ 25 × 100% = 16%."
+},
+{
+"s": "kh",
+"t": "Kemandirian Ekonomi Keluarga",
+"q": "Nomor Induk Berusaha (NIB) bagi usaha kelompok diperoleh melalui...",
+"o": [
+"aplikasi SIGA",
+"kantor pos",
+"posyandu",
+"perpustakaan daerah",
+"sistem OSS"
+],
+"a": 4,
+"e": "Online Single Submission (OSS) adalah sistem perizinan berusaha terintegrasi secara elektronik."
+},
+{
+"s": "kh",
+"t": "PIK Remaja",
+"q": "Kegiatan PIK Remaja dievaluasi dengan melihat perubahan perilaku. Indikator yang paling sesuai adalah...",
+"o": [
+"besarnya ruangan yang dipakai kegiatan",
+"jumlah kursi yang dimiliki kelompok",
+"lamanya sambutan pada acara pembukaan",
+"bertambahnya remaja yang mampu menolak ajakan berisiko",
+"jumlah lembar brosur yang selesai dicetak dan dibagikan kepada anggota"
+],
+"a": 3,
+"e": "Jumlah brosur termasuk keluaran, sedangkan perubahan perilaku termasuk hasil."
+},
+{
+"s": "kh",
+"t": "Pendataan Keluarga",
+"q": "Warga lanjut usia kesulitan memahami istilah dalam kuesioner. Kader sebaiknya...",
+"o": [
+"melewati semua pertanyaan yang sulit",
+"membacakan istilahnya berulang-ulang saja",
+"menjawab atas nama warga tersebut",
+"menjelaskan dengan bahasa sederhana tanpa mengubah maksudnya",
+"mengganti pertanyaan sesuai keinginannya agar wawancara lebih cepat"
+],
+"a": 3,
+"e": "Makna pertanyaan harus tetap sama agar jawaban antarkeluarga dapat dibandingkan."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Penyuluhan BKB dikelompokkan menurut umur anak karena...",
+"o": [
+"jumlah kader selalu sama di setiap kelompok",
+"orang tua tidak boleh saling mengenal",
+"setiap anak harus mencapai kemampuan yang sama",
+"kebutuhan stimulasi setiap kelompok umur berbeda",
+"buku administrasi menjadi lebih sedikit"
+],
+"a": 3,
+"e": "Materi dan permainan disesuaikan dengan tahap perkembangan anak."
+},
+{
+"s": "kh",
+"t": "Pendataan Keluarga",
+"q": "Pengecekan ulang sebagian data oleh penyelia bertujuan...",
+"o": [
+"menunda pengiriman hasil pendataan",
+"mencari alasan memberhentikan kader",
+"memastikan mutu dan kebenaran hasil pendataan",
+"menambah jumlah keluarga secara tertulis dalam laporan",
+"mengganti seluruh jawaban keluarga"
+],
+"a": 2,
+"e": "Pemeriksaan sampel membantu menemukan kesalahan yang perlu diperbaiki."
+},
+{
+"s": "kh",
+"t": "Remaja dan BKR",
+"q": "Remaja mudah mengambil risiko terutama karena...",
+"o": [
+"mereka tidak membutuhkan hubungan sosial",
+"bagian otak pengendali diri masih berkembang",
+"ingatan mereka sudah mulai menurun",
+"mereka tidak mampu belajar dari pengalaman",
+"perkembangan fisiknya telah lama berhenti"
+],
+"a": 1,
+"e": "Bagian otak yang mengatur pertimbangan matang sampai awal usia dua puluhan, sehingga remaja masih memerlukan pendampingan."
+},
+{
+"s": "kh",
+"t": "Kemandirian Ekonomi Keluarga",
+"q": "Anggota kelompok tergoda pinjaman daring yang cair cepat tanpa syarat. Saran penyuluh yang tepat adalah...",
+"o": [
+"meminjam dari beberapa aplikasi sekaligus",
+"memakai KTP anggota lain untuk mendaftar",
+"memeriksa izin OJK, bunga, dan kemampuan membayar dahulu",
+"memberikan akses seluruh kontak agar disetujui dengan lebih cepat",
+"segera meminjam sebelum penawarannya berakhir"
+],
+"a": 2,
+"e": "Pinjaman ilegal berisiko menetapkan bunga tinggi dan menyalahgunakan data pribadi."
+},
+{
+"s": "kh",
+"t": "Lansia dan BKL",
+"q": "Anak yang merawat ibunya yang sakit menahun mulai mudah marah dan kurang tidur. Saran yang tepat adalah...",
+"o": [
+"menyembunyikan kelelahan dari keluarga",
+"menambah pekerjaan agar lupa masalahnya",
+"menghentikan perawatan tanpa pengganti sampai tenaganya pulih kembali",
+"meminta lansia mengurus dirinya sendiri",
+"membagi tugas perawatan dan memberi waktu istirahat"
+],
+"a": 4,
+"e": "Pengasuh juga perlu dirawat agar tidak mengalami kelelahan fisik dan emosional."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Anak ditimbang di posyandu dengan berat 12,5 kg, sedangkan bulan lalu 12,1 kg. Kenaikan beratnya adalah...",
+"o": [
+"40 gram",
+"140 gram",
+"400 gram",
+"460 gram",
+"4.000 gram"
+],
+"a": 2,
+"e": "12,5 − 12,1 = 0,4 kg = 400 gram."
+},
+{
+"s": "kh",
+"t": "Tugas Penyuluh KB",
+"q": "Penyuluh bertugas di masyarakat yang memiliki adat kuat. Pendekatan yang paling tepat adalah...",
+"o": [
+"mengabaikan adat karena menghambat program",
+"menunggu warga meminta penyuluhan",
+"menyampaikan bahwa semua adat harus diganti",
+"melakukan kegiatan tanpa memberi tahu tokoh",
+"memahami nilai setempat dan melibatkan tokoh adat"
+],
+"a": 4,
+"e": "Pesan lebih mudah diterima jika selaras dengan budaya dan disampaikan oleh tokoh yang dipercaya."
+},
+{
+"s": "kh",
+"t": "Pencatatan dan Pelaporan",
+"q": "Dari 480 peserta KB, perbandingan pemakai MKJP dan non-MKJP adalah 3 : 5. Jumlah pemakai MKJP adalah...",
+"o": [
+"160 orang",
+"180 orang",
+"240 orang",
+"288 orang",
+"300 orang"
+],
+"a": 1,
+"e": "3 ÷ 8 × 480 = 180 orang."
+},
+{
+"s": "kh",
+"t": "Pembinaan IMP dan Tim Pendamping Keluarga",
+"q": "Pembagian wilayah dampingan kader sebaiknya mempertimbangkan...",
+"o": [
+"hubungan keluarga kader dengan kepala desa",
+"urutan pendaftaran kader saja",
+"kesamaan warna rumah warga",
+"jumlah sasaran, jarak, dan kemampuan kader",
+"jumlah kendaraan milik warga"
+],
+"a": 3,
+"e": "Pembagian yang seimbang membuat setiap keluarga sasaran dapat dikunjungi."
+},
+{
+"s": "kh",
+"t": "Kemandirian Ekonomi Keluarga",
+"q": "Modal Rp2.000.000,00 menghasilkan laba Rp360.000,00. Persentase laba terhadap modal adalah...",
+"o": [
+"15%",
+"16,4%",
+"18%",
+"20%",
+"36%"
+],
+"a": 2,
+"e": "360.000 ÷ 2.000.000 × 100% = 18%."
+},
+{
+"s": "kh",
+"t": "Pencatatan dan Pelaporan",
+"q": "Data di kartu peserta berbeda dari rekap bulanan. Tindakan yang tepat adalah...",
+"o": [
+"menelusuri sumber data lalu memperbaiki dengan catatan koreksi",
+"mengambil rata-rata dari kedua angka tersebut agar selisihnya tidak terlalu besar",
+"memilih angka yang paling besar untuk dilaporkan",
+"menunggu pemeriksa menemukan perbedaannya",
+"membuang kartu peserta agar tidak membingungkan"
+],
+"a": 0,
+"e": "Koreksi harus dapat ditelusuri supaya laporan dapat dipertanggungjawabkan."
+},
+{
+"s": "kh",
+"t": "Pendataan Keluarga",
+"q": "Dari 500 keluarga, 210 memiliki balita, 180 memiliki lansia, dan 60 memiliki keduanya. Keluarga yang tidak memiliki keduanya berjumlah...",
+"o": [
+"110",
+"140",
+"170",
+"200",
+"230"
+],
+"a": 2,
+"e": "Yang memiliki balita atau lansia = 210 + 180 − 60 = 330. Sisanya 500 − 330 = 170."
+},
+{
+"s": "kh",
+"t": "Pencatatan dan Pelaporan",
+"q": "Desa belum mengirim laporan sampai batas waktu. Langkah pertama penyuluh adalah...",
+"o": [
+"mengisi laporan dengan angka bulan sebelumnya supaya tidak terlambat dikirim",
+"menghapus desa itu dari rekapitulasi",
+"mengirim laporan tanpa memberi keterangan",
+"melaporkan bahwa desa tidak memiliki kegiatan",
+"menghubungi petugas desa dan membantu mengatasi kendalanya"
+],
+"a": 4,
+"e": "Data bulan lalu tidak boleh disalin sebagai data baru. Keterlambatan harus dicatat apa adanya."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Bermain peran sebagai dokter dan pasien terutama melatih aspek...",
+"o": [
+"kekuatan otot kaki",
+"sosial emosional dan bahasa",
+"berat badan",
+"pertumbuhan tulang",
+"ketajaman penciuman"
+],
+"a": 1,
+"e": "Anak belajar bekerja sama, memahami perasaan orang lain, dan berkomunikasi."
+},
+{
+"s": "kh",
+"t": "Pencatatan dan Pelaporan",
+"q": "Peserta aktif di tiga desa berjumlah 320, 280, dan 360 orang. Rata-ratanya adalah...",
+"o": [
+"300",
+"310",
+"320",
+"340",
+"960"
+],
+"a": 2,
+"e": "(320 + 280 + 360) ÷ 3 = 960 ÷ 3 = 320 orang."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Orang tua khawatir karena anaknya yang berusia 2 tahun belum mengucapkan satu kata pun yang bermakna. Saran kader yang tepat adalah...",
+"o": [
+"menambah waktu anak menonton video",
+"membandingkannya dengan anak tetangga",
+"memarahi anak agar mau berbicara",
+"menunggu sampai anak masuk sekolah dasar karena nanti lancar sendiri",
+"segera memeriksakan anak ke tenaga kesehatan"
+],
+"a": 4,
+"e": "Pada usia 2 tahun, anak umumnya dapat merangkai dua kata. Deteksi dini memungkinkan penanganan lebih cepat."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Pengasuhan positif terhadap anak yang menumpahkan minum tanpa sengaja adalah...",
+"o": [
+"mengurungnya di kamar sampai menyesal",
+"menyebutnya anak yang ceroboh",
+"mengajaknya membersihkan bersama dengan tenang",
+"melarangnya memakai gelas selamanya dan menggantinya dengan botol",
+"membentaknya agar lebih berhati-hati"
+],
+"a": 2,
+"e": "Anak belajar bertanggung jawab tanpa kekerasan atau pemberian label buruk."
+},
+{
+"s": "kh",
+"t": "Tugas Penyuluh KB",
+"q": "Contoh kegiatan pengembangan dalam jabatan Penyuluh KB adalah...",
+"o": [
+"mengantar akseptor ke puskesmas",
+"menyusun model penyuluhan baru berdasarkan hasil kajian",
+"membagikan leaflet yang sudah tersedia",
+"mengantar surat undangan rapat ke desa",
+"mencatat tamu yang datang ke kantor"
+],
+"a": 1,
+"e": "Pengembangan menghasilkan perbaikan metode, media, atau model pelaksanaan program."
+},
+{
+"s": "kh",
+"t": "PIK Remaja",
+"q": "Konselor sebaya menyimpan catatan konseling dengan cara yang tepat, yaitu...",
+"o": [
+"di tempat terkunci dan hanya diakses pihak berwenang",
+"diserahkan kepada orang tua tanpa persetujuan",
+"ditempel di ruang kegiatan agar mudah dilihat",
+"dibagikan kepada semua pengurus melalui pesan agar semua mengetahui",
+"dijadikan contoh lengkap dengan nama aslinya"
+],
+"a": 0,
+"e": "Catatan memuat data pribadi yang harus dilindungi."
+},
+{
+"s": "kh",
+"t": "Remaja dan BKR",
+"q": "Komunikasi orang tua yang menghambat keterbukaan remaja adalah...",
+"o": [
+"langsung menghakimi sebelum cerita selesai",
+"memberi waktu untuk menyelesaikan cerita",
+"meminta maaf ketika melakukan kesalahan",
+"menghargai pendapat yang berbeda",
+"bertanya dengan nada yang tenang"
+],
+"a": 0,
+"e": "Remaja cenderung berhenti bercerita jika merasa selalu disalahkan."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Dari 90 keluarga yang memiliki balita, 63 aktif di BKB. Persentase keluarga yang aktif adalah...",
+"o": [
+"27%",
+"57%",
+"63%",
+"70%",
+"73%"
+],
+"a": 3,
+"e": "63 ÷ 90 × 100% = 70%."
+},
+{
+"s": "kh",
+"t": "Tumbuh Kembang Anak dan BKB",
+"q": "Inisiasi Menyusu Dini (IMD) dilakukan dengan...",
+"o": [
+"memberi susu formula pada satu jam pertama",
+"meletakkan bayi di dada ibu segera setelah lahir",
+"memandikan bayi dahulu sebelum bertemu ibu",
+"menunda menyusui sampai bayi berumur tiga hari",
+"memberikan air gula sebelum bayi menyusu"
+],
+"a": 1,
+"e": "IMD dilakukan dengan kontak kulit setidaknya satu jam. Kolostrum mengandung zat kekebalan."
+},
+{
+"s": "kh",
+"t": "Tugas Penyuluh KB",
+"q": "Rencana kerja penyuluh yang baik memuat sasaran yang terukur, misalnya...",
+"o": [
+"menambah 20 anggota aktif BKB dalam 6 bulan",
+"melaksanakan penyuluhan sebanyak-banyaknya",
+"membuat kegiatan yang lebih baik dari sebelumnya",
+"memperbaiki keadaan keluarga secepatnya",
+"meningkatkan semangat semua warga desa"
+],
+"a": 0,
+"e": "Sasaran yang terukur menyebut jumlah dan batas waktu sehingga capaiannya dapat dinilai."
+}
+]
