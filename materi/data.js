@@ -983,6 +983,43 @@ const VOCAB = `#Kata kerja
 笑い|わらい|tawa
 割合|わりあい|perbandingan`;
 const QUIZ = {
+"Format SKB dan peta materi Prakom":[
+["Instansi pembina Jabatan Fungsional Pranata Komputer adalah…",["BPK","BPS","BSSN","BKN"],1,"PermenPANRB 32/2020 menetapkan lembaga di bidang statistik, yaitu BPS."]],
+"Arsitektur enterprise, SPBE, dan tata kelola TI":[
+["Langkah membandingkan kondisi as-is dan to-be disebut…",["Gap analysis","Unit testing","Eskalasi","Rollback"],0,"Gap analysis menemukan selisih yang harus ditutup."],
+["Dalam RACI, orang yang dimintai pendapat ditandai huruf…",["R","A","C","I"],2,"C berarti Consulted."]],
+"Manajemen proyek dan kelayakan investasi TI":[
+["EV 90 dan AC 75. CPI-nya…",["0,83","1,2","1,5","15"],1,"CPI = EV ÷ AC = 90 ÷ 75 = 1,2, artinya hemat biaya."],
+["Acara Scrum untuk memperbaiki cara kerja tim adalah…",["Sprint Review","Daily Scrum","Sprint Retrospective","Sprint Planning"],2,"Review membahas hasil kerja, retrospective membahas cara kerja."]],
+"ITIL: insiden, masalah, dan perubahan":[
+["Kesepakatan tingkat layanan antarunit internal disebut…",["SLA","OLA","UC","RFC"],1,"SLA dibuat dengan pelanggan dan UC dengan pemasok."],
+["Mencari akar penyebab gangguan berulang termasuk manajemen…",["Insiden","Masalah","Permintaan","Aset"],1,"Manajemen masalah menghilangkan akar penyebab."]],
+"Hitungan ketersediaan layanan":[
+["Dua server paralel masing-masing 90%. Ketersediaan gabungannya…",["81%","90%","95%","99%"],3,"1 − 0,1 × 0,1 = 0,99."],
+["MTBF 180 jam dan MTTR 20 jam. Ketersediaannya…",["80%","88%","90%","98%"],2,"180 ÷ 200 = 90%."]],
+"Model data dan normalisasi":[
+["Ketergantungan pada sebagian kunci komposit dihilangkan pada…",["1NF","2NF","3NF","BCNF"],1,"2NF menghilangkan ketergantungan parsial, 3NF transitif."]],
+"SQL dan transaksi":[
+["Untuk menyaring hasil SUM per kelompok, dipakai…",["WHERE","HAVING","ORDER BY","DISTINCT"],1,"HAVING bekerja setelah GROUP BY."],
+["Kolom berisi 5, NULL, 7. COUNT(kolom) menghasilkan…",["1","2","3","12"],1,"COUNT(kolom) mengabaikan NULL."]],
+"Mutu data, Satu Data, dan pelindungan data pribadi":[
+["Yang termasuk data pribadi spesifik adalah…",["Nama","Agama","Data kesehatan","Kewarganegaraan"],2,"Data kesehatan termasuk data spesifik, lainnya data umum."],
+["Pihak yang menghasilkan data dan wajib memenuhi standar data adalah…",["Wali Data","Produsen Data","Pembina Data","Prosesor"],1,"Wali Data memastikan mutu dan penyebarluasannya."]],
+"Risiko, backup, dan pemulihan":[
+["SLE Rp30 juta dan kejadian 2 kali per tahun. ALE-nya…",["Rp15 juta","Rp30 juta","Rp32 juta","Rp60 juta"],3,"ALE = SLE × ARO = 30 × 2 = Rp60 juta."],
+["Layanan harus pulih dalam 2 jam. Target ini disebut…",["RPO","RTO","ARO","SLE"],1,"RTO adalah batas waktu pemulihan layanan."]],
+"Keamanan informasi":[
+["Tanda tangan digital dibuat dengan…",["Kunci publik penerima","Kunci privat pengirim","Kunci publik pengirim","Kunci privat penerima"],1,"Penerima memeriksanya dengan kunci publik pengirim."]],
+"Jaringan komputer dan subnetting":[
+["Jumlah host pada jaringan /28 adalah…",["6","14","16","30"],1,"2⁴ − 2 = 14."],
+["Alamat jaringan dari 192.168.1.200/26 adalah…",["192.168.1.128","192.168.1.192","192.168.1.196","192.168.1.200"],1,"Blok 64: 0, 64, 128, 192. Angka 200 ada di blok 192."]],
+"Server, penyimpanan, awan, dan Linux":[
+["Lima diska 1 TB dalam RAID 6 memberi kapasitas…",["2 TB","3 TB","4 TB","5 TB"],1,"n − 2 = 3 diska."],
+["Hak rwxr-x--- setara dengan chmod…",["640","700","750","755"],2,"rwx = 7, r-x = 5, --- = 0."]],
+"Analisis, pengujian, dan rilis perangkat lunak":[
+["Pengguna belum login saat membuka API. Status yang tepat adalah…",["200","401","403","500"],1,"401 belum terautentikasi, 403 sudah dikenal tetapi tidak berhak."]],
+"Algoritma, multimedia, dan SIG":[
+["Gambar 400 × 300 piksel, 8 bit per piksel. Ukurannya…",["12.000 byte","96.000 byte","120.000 byte","960.000 byte"],2,"400 × 300 × 8 ÷ 8 = 120.000 byte."]],
 "Format dan sistem nilai SKD":[
 ["Ambang batas TIU pada simulasi ini adalah…",["65","80","100","166"],1,"TIU: 35 soal, nilai maksimal 175, ambang batas 80."],
 ["Peserta dengan TWK 60, TIU 120, TKP 200 dinyatakan…",["Lulus karena total 380","Lulus karena TKP tinggi","Tidak lulus karena TWK di bawah 65","Tidak lulus karena TIU kurang"],2,"Ketiga subtes harus melewati ambang. TWK 60 di bawah 65."]],
