@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulasi SKB CPNS</title>
-<meta name="description" content="Simulasi SKB CPNS dengan sistem mirip CAT BKN untuk Pranata Komputer Ahli Pertama (BPK dan instansi lain) dan Penyuluh KB Ahli Pertama (Kemendukbangga/BKKBN): 100 soal, 90 menit, skor, dan pembahasan.">
+<meta name="description" content="Simulasi SKB CPNS dengan sistem mirip CAT BKN untuk Pranata Komputer Ahli Pertama (BPK dan instansi lain) dan Penyuluh KB Ahli Pertama (Kemendukbangga/BKKBN): 3 paket per jabatan, 100 soal, 90 menit, skor, dan pembahasan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -42,6 +42,9 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 .jobs button{text-align:left;border:2px solid #fff;border-radius:12px;background:transparent;color:#fff;padding:9px 14px;font-weight:700;line-height:1.35}
 .jobs button small{display:block;font-weight:400;font-size:15px}
 .jobs button.on{background:#fff;color:#b3261e}
+.pkgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:540px;margin-top:8px}
+.pkgrid button{min-height:44px;border:2px solid #fff;border-radius:10px;background:transparent;color:#fff;font-weight:700}
+.pkgrid button.on{background:#fff;color:#b3261e}
 .other{color:#fff}
 .tp{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:4px;font-size:15px}
 .tp li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #ecd4d0;padding-top:4px}
@@ -144,7 +147,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 <section class="hero band">
 <div class="wrap">
 <div>
-<div class="pk"><b>Pilih jabatan</b><div class="jobs" id="jobs" role="group" aria-label="Pilih jabatan"></div><p class="pknote" id="pkNote"></p></div>
+<div class="pk"><b>Pilih jabatan</b><div class="jobs" id="jobs" role="group" aria-label="Pilih jabatan"></div></div>
+<div class="pk"><b>Pilih paket</b><div class="pkgrid" id="packs" role="group" aria-label="Pilih paket soal"></div><p class="pknote" id="pkNote"></p></div>
 <h2>100 soal, 90 menit, langsung dinilai</h2>
 <p>Seperti CAT BKN, satu timer berjalan untuk semua soal dan kamu bebas lompat antarnomor. Setelah selesai kamu langsung melihat skor, penguasaan setiap topik, dan pembahasan setiap soal.</p>
 <div class="cta">
@@ -220,13 +224,14 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ok);outline-off
 <script src="../assets/progress.js"></script>
 <script>
 {
-const PK={};let Q=[],ui={job:'prakom'};
-// Jabatan baru: tambahkan satu entri di sini dan file packs/<id>-p1.json.
+const PK={},NPACK=3;let Q=[],ui={job:'prakom',pack:0};
+// Jabatan baru: tambahkan satu entri di sini dan file packs/<id>-p1.json sampai -p<NPACK>.json.
 const JOBS={prakom:{n:'Pranata Komputer Ahli Pertama',i:'Badan Pemeriksa Keuangan (BPK) dan instansi lain',um:'Tata kelola dan layanan TI',kh:'Data, infrastruktur, dan sistem informasi',materi:'skb-prakom',
   note:'Materi pokok Pranata Komputer terdiri atas enam topik. Pembagian menjadi dua bagian hanya untuk memudahkan latihan. Di BPK, SKB CAT digabung dengan tes psikologi lanjutan, tes psikiatri, dan wawancara, yang tidak dilatih di sini.'},
  pkb:{n:'Penyuluh KB Ahli Pertama',i:'Kemendukbangga/BKKBN',um:'Kemampuan umum',kh:'Kemampuan khusus',
   note:'Kemendukbangga/BKKBN hanya memakai CAT untuk SKB, dengan bobot 60% dari nilai akhir.'}};
-async function getPack(j){if(!PK[j]){const r=await fetch(`packs/${j}-p1.json`);if(!r.ok)throw new Error(r.status);PK[j]=await r.json()}return PK[j]}
+async function getPack(j,p){const k=`${j}-p${p+1}`;if(!PK[k]){const r=await fetch(`packs/${k}.json`);if(!r.ok)throw new Error(r.status);PK[k]=await r.json()}return PK[k]}
+const packs=[...Array(NPACK).keys()];
 const L='ABCDE',KEY='skb-cpns-sim-v1',HK='skb-cpns-hist',UK='skb-cpns-ui';
 const DIR='Pilih satu jawaban yang paling tepat. Benar 5 poin, salah atau kosong 0.';
 const part=(s,j=ui.job)=>JOBS[j][s];
@@ -240,35 +245,38 @@ const items=()=>Q.map((q,i)=>({...q,gi:i})).filter(q=>st.mode==='all'||q.s===st.
 const subs=()=>st.mode==='all'?['um','kh']:[st.mode];
 
 const countFor=mode=>Q.filter(q=>mode==='all'||q.s===mode).length;
-function fresh(mode){const n=countFor(mode);return{view:'exam',mode,job:ui.job,idx:0,ans:Array(n).fill(-1),flag:[],left:Math.round(n*SEC_PER_Q/60)*60,filter:'all',paused:false}}
+function fresh(mode){const n=countFor(mode);return{view:'exam',mode,job:ui.job,pack:ui.pack,idx:0,ans:Array(n).fill(-1),flag:[],left:Math.round(n*SEC_PER_Q/60)*60,filter:'all',paused:false}}
 const save=()=>lset(KEY,st),clear=()=>{try{localStorage.removeItem(KEY)}catch(e){}};
 
 function renderArt(){
  const f=[2,3,1,0,3,1,2,3,1,2,2,1];
  $('art').innerHTML=f.map((x,r)=>`<div class="row"><b>${r+1}</b>${[0,1,2,3,4].map(i=>`<i class="${r<9&&i===x?'x':''}">${L[i]}</i>`).join('')}</div>`).join('');
 }
+// Paket 1 memakai kunci lama (tanpa nomor) supaya riwayat sebelum ada pilihan paket tetap terbaca.
+const histKey=(j,p)=>p?`${j}-${p+1}`:j;
 function renderStart(){
- const h=lget(HK,{})[ui.job],J=JOBS[ui.job],job=ui.job;
+ const J=JOBS[ui.job],{job,pack}=ui,hist=lget(HK,{}),h=hist[histKey(job,pack)];
  $('jobs').innerHTML=Object.keys(JOBS).map(k=>`<button data-job="${k}" class="${k===job?'on':''}" aria-pressed="${k===job}">${esc(JOBS[k].n)}<small>${esc(JOBS[k].i)}</small></button>`).join('');
- $('pkNote').textContent=h?`Hasil terakhir (${h.d}): ${h.t}.`:'Belum dikerjakan.';
+ $('packs').innerHTML=packs.map(p=>`<button data-p="${p}" class="${p===pack?'on':''}" aria-pressed="${p===pack}">Paket ${p+1}${hist[histKey(job,p)]?' ✓':''}</button>`).join('');
+ $('pkNote').textContent=h?`Hasil terakhir Paket ${pack+1} (${h.d}): ${h.t}.`:`Paket ${pack+1} belum dikerjakan.`;
  $('jobNote').textContent=J.note;
  $('hUm').textContent=document.querySelector('[data-mode=um]').textContent=J.um;$('hKh').textContent=document.querySelector('[data-mode=kh]').textContent=J.kh;
  $('materi').hidden=!J.materi;if(J.materi)$('materi').href='../materi/#'+J.materi;
- getPack(job).then(P=>{if(ui.job!==job)return;[['um','Um'],['kh','Kh']].forEach(([s,x])=>{const q=P.filter(q=>q.s===s);
+ getPack(job,pack).then(P=>{if(ui.job!==job||ui.pack!==pack)return;[['um','Um'],['kh','Kh']].forEach(([s,x])=>{const q=P.filter(q=>q.s===s);
   $('n'+x).innerHTML=`${q.length}<small>soal</small>`;$('t'+x).textContent=[...new Set(q.map(q=>q.t))].join(', ')+'.'})}).catch(()=>{});
  spPanel();
 }
 
 // Riwayat skor & latihan per topik (assets/progress.js), terpisah untuk setiap jabatan.
-const spItem=(q,j)=>({id:SimProgress.id(j,q.q,q.o.join('|')),topic:q.t,group:part(q.s,j),src:JOBS[j].n,
+const spItem=(q,j,p)=>({id:SimProgress.id(j,q.q,q.o.join('|')),topic:q.t,group:part(q.s,j),src:`${JOBS[j].n}, Paket ${p+1}`,
  stem:esc(q.q),opts:q.o.map(esc),ok:i=>i===q.a,explain:()=>`<p>Kunci: <b>${L[q.a]}. ${esc(q.o[q.a])}</b></p><p>${esc(q.e)}</p>`});
-const spCfg=Object.fromEntries(Object.keys(JOBS).map(j=>[j,{key:'skb-'+j,name:'SKB '+JOBS[j].n,letters:L,loadAll:async()=>(await getPack(j)).map(q=>spItem(q,j))}]));
+const spCfg=Object.fromEntries(Object.keys(JOBS).map(j=>[j,{key:'skb-'+j,name:'SKB '+JOBS[j].n,letters:L,loadAll:async()=>(await Promise.all(packs.map(p=>getPack(j,p)))).flatMap((P,p)=>P.map(q=>spItem(q,j,p)))}]));
 function spPanel(){if(window.SimProgress)SimProgress.panel($('spPanel'),spCfg[ui.job])}
 function spRecord(r){
  if(!window.SimProgress)return;
  const ss=subs(),sum=f=>ss.reduce((a,s)=>a+r[s][f],0);
- SimProgress.record('skb-'+st.job,{m:st.mode,ml:st.mode==='all'?'Tes lengkap':part(st.mode),p:'Paket 1',s:sum('raw'),x:sum('max'),
-  items:items().map((q,i)=>{const a=st.ans[i],x=spItem(q,st.job);return{id:x.id,topic:x.topic,group:x.group,a:a>=0,ok:a===q.a}})});
+ SimProgress.record('skb-'+st.job,{m:st.mode,ml:st.mode==='all'?'Tes lengkap':part(st.mode),p:`Paket ${st.pack+1}`,s:sum('raw'),x:sum('max'),
+  items:items().map((q,i)=>{const a=st.ans[i],x=spItem(q,st.job,st.pack);return{id:x.id,topic:x.topic,group:x.group,a:a>=0,ok:a===q.a}})});
 }
 
 function renderExam(){
@@ -311,7 +319,7 @@ function finish(auto){
  st.view='result';save();
  const r=calc(),d=new Date(),dd=d.toLocaleDateString('id-ID',{day:'numeric',month:'short'});
  const t=(st.mode==='all'?'tes lengkap':part(st.mode))+` ${subs().reduce((a,s)=>a+r[s].raw,0)} dari ${subs().reduce((a,s)=>a+r[s].max,0)}`;
- const hist=lget(HK,{});hist[st.job]={d:dd,t};lset(HK,hist);
+ const hist=lget(HK,{});hist[histKey(st.job,st.pack)]={d:dd,t};lset(HK,hist);
  spRecord(r);
  show();
  if(auto)modal('Waktu habis. Jawabanmu sudah dinilai.',[['Lihat hasil',null]]);
@@ -328,7 +336,7 @@ function renderResult(){
  const sum=f=>ss.reduce((a,s)=>a+r[s][f],0);
  $('rTitle').textContent=ss.length===2?'Skor SKB':part(ss[0]);
  $('rBig').textContent=sum('raw');
- $('rNote').textContent=`${JOBS[st.job].n}. ${sum('c')} dari ${sum('n')} soal benar, skor ${sum('raw')} dari ${sum('max')}. Topik diurutkan dari yang paling perlu dipelajari.`;
+ $('rNote').textContent=`${JOBS[st.job].n}, Paket ${st.pack+1}. ${sum('c')} dari ${sum('n')} soal benar, skor ${sum('raw')} dari ${sum('max')}. Topik diurutkan dari yang paling perlu dipelajari.`;
  [...$('filters').children].forEach(b=>b.classList.toggle('on',b.dataset.f===st.filter));
  renderReview();
 }
@@ -353,15 +361,16 @@ function show(){
  window.scrollTo(0,0);
 }
 async function begin(mode){
- try{Q=await getPack(ui.job)}catch(e){modal('Soal paket ini gagal dimuat. Periksa koneksi internet lalu coba lagi.',[['Tutup',null]]);return}
- lset(UK,{job:ui.job});st=fresh(mode);save();show();
+ try{Q=await getPack(ui.job,ui.pack)}catch(e){modal('Soal paket ini gagal dimuat. Periksa koneksi internet lalu coba lagi.',[['Tutup',null]]);return}
+ lset(UK,ui);st=fresh(mode);save();show();
  const n=st.ans.length;
- modal(`${JOBS[st.job].n}. ${mode==='all'?'Tes lengkap':part(mode)}: ${n} soal dalam ${st.left/60} menit. Kamu bebas pindah antarnomor. Timer mulai saat kamu menekan tombol.`,[['Mulai',null]]);
+ modal(`${JOBS[st.job].n}, Paket ${st.pack+1}. ${mode==='all'?'Tes lengkap':part(mode)}: ${n} soal dalam ${st.left/60} menit. Kamu bebas pindah antarnomor. Timer mulai saat kamu menekan tombol.`,[['Mulai',null]]);
 }
 
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;
- if(t.dataset.job){ui.job=t.dataset.job;lset(UK,{job:ui.job});renderStart();return}
+ if(t.dataset.job){ui.job=t.dataset.job;lset(UK,ui);renderStart();return}
+ if(t.dataset.p!==undefined){ui.pack=+t.dataset.p;lset(UK,ui);renderStart();return}
  if(t.dataset.mode){const s=lget(KEY,null);if(s&&s.view==='exam')modal('Tes yang sedang berjalan akan dihapus. Mulai tes baru?',[['Batal',null],['Mulai baru',()=>begin(t.dataset.mode)]]);else begin(t.dataset.mode);return}
  if(t.dataset.i!==undefined&&t.closest('#opts')){const i=+t.dataset.i;st.ans[st.idx]=st.ans[st.idx]===i?-1:i;save();renderExam();return}
  if(t.dataset.g!==undefined){go(+t.dataset.g);return}
@@ -391,9 +400,9 @@ setInterval(()=>{
 
 async function start(){
 renderArt();
-{const h=location.hash.slice(1),u=lget(UK,{}).job;ui.job=JOBS[h]?h:JOBS[u]?u:'prakom'}
+{const h=location.hash.slice(1),u=lget(UK,{});ui.job=JOBS[h]?h:JOBS[u.job]?u.job:'prakom';ui.pack=packs.includes(u.pack)?u.pack:0}
 let s=lget(KEY,null);
-if(s&&s.ans){if(!JOBS[s.job])s=null;else try{Q=await getPack(s.job);if(s.ans.length!==countFor(s.mode)){s=null;clear()}else ui.job=s.job}catch(e){s=null}}
+if(s&&s.ans){s.pack=s.pack||0;if(!JOBS[s.job]||!packs.includes(s.pack))s=null;else try{Q=await getPack(s.job,s.pack);if(s.ans.length!==countFor(s.mode)){s=null;clear()}else{ui.job=s.job;ui.pack=s.pack}}catch(e){s=null}}
 if(s&&s.ans&&s.view==='result'){st=s;st.paused=false;show()}
 else if(s&&s.ans&&s.view==='exam'){st=s;show();modal('Ada tes yang belum selesai. Timer berjalan lagi saat kamu melanjutkan.',[['Mulai dari awal',()=>{clear();st={view:'start'};show()}],['Lanjutkan',null]])}
 else show();
