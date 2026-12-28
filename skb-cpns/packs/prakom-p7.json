@@ -1,0 +1,1402 @@
+[
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Usulan pembaruan basis data dinilai risikonya sebelum disetujui. Praktik ITIL yang paling sesuai adalah...",
+"o": [
+"Pengendalian perubahan",
+"Manajemen rilis",
+"Manajemen permintaan layanan",
+"Manajemen insiden",
+"Manajemen konfigurasi layanan"
+],
+"a": 0,
+"e": "Pengendalian perubahan: menilai risiko dan mengesahkan perubahan. Bedakan dengan Manajemen permintaan layanan: menangani permintaan rutin pengguna."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Proyek TI menelan biaya Rp600 juta dan menghasilkan manfaat total Rp840 juta. ROI proyek adalah...",
+"o": [
+"28,57%",
+"32%",
+"40%",
+"71,43%",
+"140%"
+],
+"a": 2,
+"e": "ROI = (manfaat − biaya) ÷ biaya = (840 − 600) ÷ 600 × 100% = 40%."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Realisasi biaya setiap bulan dibandingkan dengan rencana biaya yang telah disetujui. Istilah manajemen proyek yang dimaksud adalah...",
+"o": [
+"Jalur kritis",
+"Critical success factor",
+"Baseline",
+"Lag",
+"Fast tracking"
+],
+"a": 2,
+"e": "Baseline: rencana yang disetujui sebagai pembanding kinerja. Bedakan dengan Jalur kritis: rangkaian kegiatan yang menentukan durasi proyek."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Pembuat perintah bayar tidak boleh menyetujui pembayarannya sendiri. Prinsip keamanan yang diterapkan adalah...",
+"o": [
+"Fail secure",
+"Defense in depth",
+"Need to know",
+"Security by design",
+"Separation of duties"
+],
+"a": 4,
+"e": "Separation of duties: tugas penting dibagi kepada orang berbeda. Bedakan dengan Fail secure: saat gagal, sistem tetap dalam keadaan aman."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Dewan penasihat meninjau jadwal perubahan yang saling bertabrakan. Praktik ITIL yang paling sesuai adalah...",
+"o": [
+"Manajemen masalah",
+"Pengendalian perubahan",
+"Manajemen insiden",
+"Manajemen tingkat layanan",
+"Manajemen konfigurasi layanan"
+],
+"a": 1,
+"e": "Pengendalian perubahan: menilai risiko dan mengesahkan perubahan. Bedakan dengan Manajemen insiden: memulihkan layanan yang terganggu secepat mungkin."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Lisensi dibeli khusus untuk satu proyek aplikasi. Kelompok manfaat atau biaya yang sesuai adalah...",
+"o": [
+"Biaya peluang",
+"Manfaat berwujud",
+"Biaya hangus",
+"Manfaat tak berwujud",
+"Biaya langsung"
+],
+"a": 4,
+"e": "Biaya langsung: biaya yang dapat ditelusuri ke satu proyek atau layanan. Bedakan dengan Biaya peluang: manfaat pilihan lain yang dilepaskan."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Risiko dinilai dengan kemungkinan × dampak. Sebelum pengendalian nilainya 4 × 5, dan sesudahnya 2 × 3. Penurunan skor risikonya adalah...",
+"o": [
+"4",
+"6",
+"14",
+"20",
+"26"
+],
+"a": 2,
+"e": "20 − 6 = 14. Skor sisanya, 6, adalah risiko residual."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Server memiliki MTBF 245 jam dan MTTR 5 jam. Dengan rumus MTBF ÷ (MTBF + MTTR), ketersediaannya adalah...",
+"o": [
+"94%",
+"95%",
+"96%",
+"98%",
+"99%"
+],
+"a": 3,
+"e": "245 ÷ (245 + 5) × 100% = 98%."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Manajer proyek menemukan selisih biaya dan mengusulkan tindakan koreksi. Proses kelompok manajemen proyek yang sesuai adalah...",
+"o": [
+"Penutupan",
+"Perencanaan",
+"Pelaksanaan",
+"Pemantauan dan pengendalian",
+"Inisiasi"
+],
+"a": 3,
+"e": "Pemantauan dan pengendalian: membandingkan kinerja dengan rencana dan mengoreksinya. Bedakan dengan Penutupan: menyerahkan hasil dan mengakhiri proyek secara resmi."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Waktu pemulihan empat insiden adalah 100, 20, 60, dan 20 menit. MTTR-nya adalah...",
+"o": [
+"25 menit",
+"40 menit",
+"50 menit",
+"66,67 menit",
+"200 menit"
+],
+"a": 2,
+"e": "MTTR = (100 + 20 + 60 + 20) ÷ 4 = 50 menit."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Suatu kegiatan proyek diperkirakan selesai paling cepat 3 hari, paling mungkin 6 hari, dan paling lama 15 hari. Dengan rumus PERT, perkiraan durasinya adalah...",
+"o": [
+"6 hari",
+"7 hari",
+"7,7 hari",
+"8 hari",
+"9 hari"
+],
+"a": 1,
+"e": "PERT = (O + 4M + P) ÷ 6 = (3 + 24 + 15) ÷ 6 = 7 hari."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "ALE sebelum pengendalian Rp200 juta dan sesudahnya Rp60 juta. Biaya pengendalian Rp50 juta per tahun. Nilai bersih pengendalian itu adalah...",
+"o": [
+"Rp90 juta",
+"Rp110 juta",
+"Rp140 juta",
+"Rp150 juta",
+"Rp190 juta"
+],
+"a": 0,
+"e": "Nilai bersih = ALE sebelum − ALE sesudah − biaya = 200 − 60 − 50 = Rp90 juta per tahun."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Suatu proyek memiliki nilai hasil (EV) Rp72 juta, biaya aktual (AC) Rp90 juta, dan nilai rencana (PV) Rp80 juta. Cost Performance Index (CPI) proyek adalah...",
+"o": [
+"0,8",
+"0,89",
+"0,9",
+"1,12",
+"1,25"
+],
+"a": 0,
+"e": "CPI = EV ÷ AC = 72 ÷ 90 = 0,8. Nilai di bawah 1 berarti biaya melebihi rencana."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Program menyebar sendiri ke komputer lain melalui celah jaringan tanpa tindakan pengguna. Jenis malware yang dimaksud adalah...",
+"o": [
+"Logic bomb",
+"Adware",
+"Keylogger",
+"Spyware",
+"Worm"
+],
+"a": 4,
+"e": "Worm: menyebar sendiri melalui jaringan. Bedakan dengan Keylogger: merekam ketikan papan tombol."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Pegawai mencari pelajaran dari penugasan terdahulu dalam satu tempat. Jenis sistem informasi yang paling sesuai adalah...",
+"o": [
+"Knowledge Management System",
+"Geographic Information System",
+"Decision Support System",
+"Executive Information System",
+"Enterprise Resource Planning"
+],
+"a": 0,
+"e": "Knowledge Management System: menyimpan dan membagikan pengetahuan organisasi. Bedakan dengan Enterprise Resource Planning: mengintegrasikan proses inti dalam satu sistem."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Satu kantor perwakilan memakai sistem baru sebelum kantor lain. Metode pemindahan ke sistem baru yang dimaksud adalah...",
+"o": [
+"Sandbox",
+"Paralel",
+"Percontohan (pilot)",
+"Bertahap (phased)",
+"Langsung (big bang)"
+],
+"a": 2,
+"e": "Percontohan (pilot): sistem dicoba pada satu lokasi dahulu. Bedakan dengan Langsung (big bang): sistem lama dihentikan dan diganti sekaligus."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Cara baru yang berhasil dijadikan prosedur baku untuk semua unit. Kegiatan perbaikan berkelanjutan (PDCA) yang sedang dilakukan adalah...",
+"o": [
+"Check",
+"Act",
+"Plan",
+"Do",
+"Audit"
+],
+"a": 1,
+"e": "Act: membakukan hasil baik atau memperbaiki rencana. Bedakan dengan Plan: menentukan masalah, sasaran, dan rencana."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Seseorang membantu tim menyingkirkan hambatan dan memahami aturan Scrum. Unsur Scrum yang dimaksud adalah...",
+"o": [
+"Sprint review",
+"Definition of Done",
+"Scrum Master",
+"Developers",
+"Sprint retrospective"
+],
+"a": 2,
+"e": "Scrum Master: membantu tim menerapkan Scrum dan menghilangkan hambatan. Bedakan dengan Definition of Done: kriteria mutu agar pekerjaan dinyatakan selesai."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Daftar gaji terkirim kepada pegawai yang tidak berhak. Aspek keamanan informasi yang paling terkait adalah...",
+"o": [
+"Nirsangkal",
+"Integritas",
+"Ketersediaan",
+"Kerahasiaan",
+"Autentisitas"
+],
+"a": 3,
+"e": "Kerahasiaan: informasi hanya diketahui pihak berwenang. Bedakan dengan Autentisitas: identitas atau sumber informasi terbukti asli."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Pasangan surel dan kata sandi yang bocor dari situs lain dicoba di aplikasi instansi. Jenis serangan yang dimaksud adalah...",
+"o": [
+"Credential stuffing",
+"Tailgating",
+"Man-in-the-middle",
+"Spear phishing",
+"Vishing"
+],
+"a": 0,
+"e": "Credential stuffing: mencoba pasangan akun bocoran di layanan lain. Bedakan dengan Man-in-the-middle: penyadapan atau perubahan komunikasi dua pihak."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Tim ingin melihat sebaran waktu penyelesaian 500 tiket. Alat analisis yang paling sesuai adalah...",
+"o": [
+"Flowchart",
+"Histogram",
+"Diagram Pareto",
+"Diagram tulang ikan",
+"Control chart"
+],
+"a": 1,
+"e": "Histogram: memperlihatkan sebaran data numerik. Bedakan dengan Diagram Pareto: mengurutkan penyebab dari yang paling sering."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Sistem memproses 1.200 transaksi setiap menit. Istilah kinerja layanan yang dimaksud adalah...",
+"o": [
+"Latensi",
+"Backlog",
+"MTBF",
+"Throughput",
+"Availability"
+],
+"a": 3,
+"e": "Throughput: jumlah pekerjaan yang diselesaikan per satuan waktu. Bedakan dengan Availability: persentase waktu layanan dapat digunakan."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Seluruh pegawai yang menerima pengumuman jadwal perpindahan sistem. Peran pada matriks RACI yang sesuai adalah...",
+"o": [
+"Observer",
+"Informed",
+"Accountable",
+"Consulted",
+"Responsible"
+],
+"a": 1,
+"e": "Informed: pihak yang diberi tahu perkembangan atau hasil. Bedakan dengan Consulted: pihak yang dimintai pendapat sebelum keputusan."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Pedoman instalasi dan diagram jaringan. Jenis aset atau item yang dimaksud adalah...",
+"o": [
+"Dokumentasi",
+"Perangkat keras",
+"Lisensi",
+"Layanan pemasok",
+"Perangkat lunak"
+],
+"a": 0,
+"e": "Dokumentasi: pedoman dan catatan tentang sistem. Bedakan dengan Lisensi: hak memakai perangkat lunak dengan batas tertentu."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Pesan dienkripsi dengan kunci publik dan hanya dapat dibuka dengan kunci privat. Konsep kriptografi yang dimaksud adalah...",
+"o": [
+"Sertifikat digital",
+"Salt",
+"Enkripsi asimetris",
+"Tanda tangan digital",
+"Fungsi hash"
+],
+"a": 2,
+"e": "Enkripsi asimetris: memakai pasangan kunci publik dan privat. Bedakan dengan Sertifikat digital: mengikat identitas dengan kunci publik."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Server yang terinfeksi dipisahkan dari jaringan. Tahap penanganan insiden siber yang sedang dilakukan adalah...",
+"o": [
+"Persiapan",
+"Penahanan",
+"Deteksi dan analisis",
+"Pemulihan",
+"Pembelajaran"
+],
+"a": 1,
+"e": "Penahanan: membatasi penyebaran dan kerusakan. Bedakan dengan Deteksi dan analisis: memastikan insiden dan menilai cakupannya."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Lokasi cadangan hanya memiliki ruang, listrik, dan pendingin tanpa server. Istilah kelangsungan layanan yang dimaksud adalah...",
+"o": [
+"RPO",
+"Warm site",
+"Cold site",
+"RTO",
+"Failover"
+],
+"a": 2,
+"e": "Cold site: lokasi cadangan kosong dengan fasilitas dasar. Bedakan dengan Warm site: lokasi cadangan dengan perlengkapan sebagian."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Pimpinan menandatangani keputusan untuk menanggung kerugian kecil yang jarang terjadi. Perlakuan risiko yang diterapkan adalah...",
+"o": [
+"Mengabaikan risiko",
+"Mengurangi risiko (mitigasi)",
+"Menghindari risiko (avoid)",
+"Menerima risiko (accept)",
+"Memindahkan risiko (transfer)"
+],
+"a": 3,
+"e": "Menerima risiko (accept): menanggung risiko secara sadar karena masih dapat ditoleransi. Bedakan dengan Memindahkan risiko (transfer): membagi akibat risiko dengan pihak lain."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "SLA menetapkan ketersediaan 99,6% untuk 750 jam layanan. Batas gangguan yang diperbolehkan adalah...",
+"o": [
+"90 menit",
+"180 menit",
+"300 menit",
+"360 menit",
+"1.800 menit"
+],
+"a": 1,
+"e": "0,4% × 750 jam = 3 jam = 180 menit."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Hasil analisis kesenjangan digabung menjadi beberapa paket pekerjaan awal. Fase TOGAF ADM yang sesuai adalah...",
+"o": [
+"Business Architecture",
+"Architecture Change Management",
+"Migration Planning",
+"Opportunities and Solutions",
+"Technology Architecture"
+],
+"a": 3,
+"e": "Opportunities and Solutions: mengelompokkan kesenjangan menjadi paket pekerjaan. Bedakan dengan Migration Planning: mengurutkan dan memprioritaskan paket kerja."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Aplikasi versi jam tangan disepakati tidak masuk rilis ini. Kategori prioritas MoSCoW yang paling sesuai adalah...",
+"o": [
+"Could have",
+"Must have",
+"Won't have",
+"Never change",
+"Should have"
+],
+"a": 2,
+"e": "Won't have: disepakati tidak dikerjakan pada rilis ini. Bedakan dengan Must have: wajib ada agar rilis dapat digunakan."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Indikator \"persentase penghematan biaya lisensi perangkat lunak\". Perspektif Balanced Scorecard yang paling sesuai adalah...",
+"o": [
+"Tata kelola eksternal",
+"Pelanggan atau pemangku kepentingan",
+"Proses internal",
+"Pembelajaran dan pertumbuhan",
+"Keuangan"
+],
+"a": 4,
+"e": "Keuangan: pengelolaan anggaran dan nilai biaya. Bedakan dengan Pembelajaran dan pertumbuhan: kemampuan pegawai, budaya, dan sistem informasi."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Kegiatan A (5 hari) diikuti dua jalur: B (4 hari) lalu D (3 hari), dan C (8 hari) lalu E (2 hari). Kegiatan F (2 hari) dimulai setelah D dan E selesai. Durasi tercepat proyek adalah...",
+"o": [
+"14 hari",
+"15 hari",
+"17 hari",
+"19 hari",
+"24 hari"
+],
+"a": 2,
+"e": "Jalur A-B-D-F = 14 hari dan jalur A-C-E-F = 17 hari. Jalur terpanjang menentukan durasi proyek, yaitu 17 hari."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Informasi dijaga kerahasiaan, keutuhan, dan ketersediaannya. Prinsip SPBE menurut Perpres Nomor 95 Tahun 2018 yang paling sesuai adalah...",
+"o": [
+"Keterpaduan",
+"Akuntabilitas",
+"Efektivitas",
+"Kesinambungan",
+"Keamanan"
+],
+"a": 4,
+"e": "Keamanan: kerahasiaan, keutuhan, ketersediaan, keaslian, dan kenirsangkalan. Bedakan dengan Kesinambungan: keberlanjutan SPBE secara terencana dan bertahap."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Dari 640 tiket yang ditutup bulan ini, 544 tiket selesai dalam batas waktu SLA. Persentase pemenuhan SLA adalah...",
+"o": [
+"15%",
+"79%",
+"82%",
+"85%",
+"88%"
+],
+"a": 3,
+"e": "544 ÷ 640 × 100% = 85%."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Nilai aset Rp500 juta, faktor paparan 20%, dan kejadian diperkirakan 2 kali setahun. Annualized Loss Expectancy (ALE) adalah...",
+"o": [
+"Rp50 juta",
+"Rp200 juta",
+"Rp300 juta",
+"Rp500 juta",
+"Rp1.000 juta"
+],
+"a": 1,
+"e": "SLE = 500 × 20% = Rp100 juta. ALE = 100 × 2 = Rp200 juta per tahun."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Kebijakan tertulis mengatur cara pegawai memakai surel dinas. Jenis pengendalian menurut fungsinya adalah...",
+"o": [
+"Detektif",
+"Kompensasi",
+"Preventif",
+"Korektif",
+"Direktif"
+],
+"a": 4,
+"e": "Direktif: mengarahkan perilaku melalui kebijakan atau pedoman. Bedakan dengan Kompensasi: pengganti ketika pengendalian utama tidak dapat diterapkan."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Pegawai ingin mengetahui layanan TI apa saja yang dapat diminta. Dokumen yang paling tepat digunakan adalah...",
+"o": [
+"OLA",
+"Underpinning contract",
+"Katalog layanan",
+"SLA",
+"Rencana rollback"
+],
+"a": 2,
+"e": "Katalog layanan: daftar layanan yang tersedia beserta cara memintanya. Bedakan dengan SLA: kesepakatan target layanan antara penyedia dan pengguna."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Dokumentasi aplikasi lama tidak lengkap dan hanya dipahami oleh satu pegawai. Aspek SWOT yang sesuai adalah...",
+"o": [
+"Kelemahan (weakness)",
+"Peluang (opportunity)",
+"Ancaman (threat)",
+"Risiko residual",
+"Kekuatan (strength)"
+],
+"a": 0,
+"e": "Kelemahan (weakness): kondisi internal yang menghambat organisasi. Bedakan dengan Ancaman (threat): kondisi eksternal yang dapat merugikan."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Gempa bumi dapat terjadi di lokasi pusat data. Unsur risiko yang ditunjukkan adalah...",
+"o": [
+"Ancaman",
+"Pengendalian",
+"Selera risiko",
+"Dampak",
+"Kerentanan"
+],
+"a": 0,
+"e": "Ancaman: penyebab potensial kejadian yang merugikan. Bedakan dengan Pengendalian: tindakan yang mengubah tingkat risiko."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Perusahaan awan menyimpan data warga atas perintah instansi. Istilah data pribadi menurut UU Nomor 27 Tahun 2022 yang sesuai adalah...",
+"o": [
+"Pengendali data pribadi",
+"Subjek data pribadi",
+"Data pribadi spesifik",
+"Prosesor data pribadi",
+"Data pribadi umum"
+],
+"a": 3,
+"e": "Prosesor data pribadi: pihak yang memproses data atas nama pengendali. Bedakan dengan Subjek data pribadi: orang perseorangan yang datanya diproses."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Kode akses terdiri atas 3 karakter dan setiap karakter memiliki 10 kemungkinan. Jumlah seluruh kombinasinya adalah...",
+"o": [
+"30",
+"100",
+"990",
+"1.000",
+"59.049"
+],
+"a": 3,
+"e": "10 pangkat 3 = 1.000 kombinasi. Menambah panjang kode memperbanyak kombinasi secara eksponensial."
+},
+{
+"s": "um",
+"t": "Manajemen Risiko TI",
+"q": "Aplikasi masih memakai pustaka lama yang memiliki celah. Unsur risiko yang ditunjukkan adalah...",
+"o": [
+"Aset",
+"Kerentanan",
+"Dampak",
+"Ancaman",
+"Selera risiko"
+],
+"a": 1,
+"e": "Kerentanan: kelemahan yang dapat dimanfaatkan. Bedakan dengan Dampak: akibat jika kejadian terjadi."
+},
+{
+"s": "um",
+"t": "IT Enterprise",
+"q": "Tim mendaftar semua sistem, fungsi masing-masing, dan hubungan integrasinya. Domain arsitektur enterprise yang sesuai adalah...",
+"o": [
+"Arsitektur data",
+"Arsitektur aplikasi",
+"Arsitektur teknologi",
+"Arsitektur bisnis",
+"Arsitektur keamanan"
+],
+"a": 1,
+"e": "Arsitektur aplikasi: aplikasi, fungsi, dan hubungannya. Bedakan dengan Arsitektur keamanan: pengendalian perlindungan di seluruh lapisan."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Pengguna menyatakan layanan sudah normal dan menyetujui penyelesaian. Tindakan service desk yang paling tepat adalah...",
+"o": [
+"Menutup tiket",
+"Memberi solusi sementara",
+"Eskalasi fungsional",
+"Eskalasi hierarkis",
+"Menautkan ke insiden induk"
+],
+"a": 0,
+"e": "Menutup tiket: dilakukan setelah pengguna mengonfirmasi penyelesaian. Bedakan dengan Menautkan ke insiden induk: menghubungkan laporan serupa agar ditangani bersama."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Waktu layanan yang disepakati 600 jam dan total gangguan 9 jam. Ketersediaan layanan adalah...",
+"o": [
+"85%",
+"91%",
+"97%",
+"98,5%",
+"99,25%"
+],
+"a": 3,
+"e": "(600 − 9) ÷ 600 × 100% = 98,5%."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Papan kerja dibuka untuk semua tim agar hambatan terlihat bersama. Prinsip panduan ITIL 4 yang paling sesuai adalah...",
+"o": [
+"Berpikir dan bekerja secara menyeluruh",
+"Mulai dari kondisi saat ini",
+"Fokus pada nilai",
+"Kolaborasi dan keterbukaan",
+"Jaga agar sederhana dan praktis"
+],
+"a": 3,
+"e": "Kolaborasi dan keterbukaan: libatkan pihak terkait dan perlihatkan pekerjaan. Bedakan dengan Jaga agar sederhana dan praktis: hilangkan langkah yang tidak bernilai."
+},
+{
+"s": "um",
+"t": "Manajemen Layanan TI",
+"q": "Waktu muat laporan dipercepat atas permintaan pengguna. Jenis pemeliharaan yang sesuai adalah...",
+"o": [
+"Preventif",
+"Korektif",
+"Adaptif",
+"Prediktif",
+"Perfektif"
+],
+"a": 4,
+"e": "Perfektif: meningkatkan fungsi, kinerja, atau kemudahan pakai. Bedakan dengan Adaptif: menyesuaikan sistem dengan perubahan lingkungan."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Data harga pasar baru tersedia tiga bulan setelah keputusan dibuat. Dimensi mutu data yang bermasalah adalah...",
+"o": [
+"Kelengkapan",
+"Validitas",
+"Ketepatan waktu",
+"Keunikan",
+"Konsistensi"
+],
+"a": 2,
+"e": "Ketepatan waktu: data tersedia dan mutakhir saat dibutuhkan. Bedakan dengan Kelengkapan: semua nilai yang diperlukan tersedia."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Pusat data memakai daya total 520 kW, sedangkan perangkat TI memakai 400 kW. Nilai PUE adalah...",
+"o": [
+"0,3",
+"0,77",
+"1,3",
+"1,5",
+"1,7"
+],
+"a": 2,
+"e": "PUE = daya total ÷ daya perangkat TI = 520 ÷ 400 = 1,3. Nilai ideal mendekati 1."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Alur kerja dengan percabangan \"disetujui\" atau \"ditolak\". Diagram yang paling sesuai adalah...",
+"o": [
+"Data flow diagram",
+"Class diagram",
+"State machine diagram",
+"Activity diagram",
+"Deployment diagram"
+],
+"a": 3,
+"e": "Activity diagram: alur kegiatan dan percabangan. Bedakan dengan Class diagram: kelas, atribut, metode, dan hubungannya."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Bilangan heksadesimal 4B sama dengan bilangan desimal...",
+"o": [
+"15",
+"59",
+"74",
+"75",
+"91"
+],
+"a": 3,
+"e": "4 × 16 + 11 = 75."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Bilangan biner 1100110 sama dengan bilangan desimal...",
+"o": [
+"98",
+"101",
+"102",
+"104",
+"110"
+],
+"a": 2,
+"e": "64 + 32 + 4 + 2 = 102."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Audio tanpa kompresi direkam dengan 8.000 sampel per detik, 8 bit, mono, selama 60 detik. Ukurannya adalah...",
+"o": [
+"60.000 byte",
+"480.000 byte",
+"720.000 byte",
+"960.000 byte",
+"3.840.000 byte"
+],
+"a": 1,
+"e": "8.000 × 1 byte × 1 kanal × 60 detik = 480.000 byte."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Berkas 1.200 MB dikirim melalui jaringan 60 Mbps tanpa overhead (1 byte = 8 bit). Waktu pengirimannya adalah...",
+"o": [
+"20 detik",
+"80 detik",
+"160 detik",
+"200 detik",
+"320 detik"
+],
+"a": 2,
+"e": "1.200 × 8 = 9.600 Mb. 9.600 ÷ 60 = 160 detik."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Pengunjung memakai Wi-Fi di ruang rapat. Perangkat yang paling sesuai adalah...",
+"o": [
+"Load balancer",
+"Switch",
+"Reverse proxy",
+"Access point",
+"Modem"
+],
+"a": 3,
+"e": "Access point: menyediakan jaringan nirkabel. Bedakan dengan Modem: mengubah sinyal dari saluran penyedia."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "HTTP dan SMTP dipakai oleh aplikasi. Lapisan model OSI yang paling terkait adalah...",
+"o": [
+"Network",
+"Application",
+"Presentation",
+"Transport",
+"Data Link"
+],
+"a": 1,
+"e": "Application: layanan jaringan bagi aplikasi pengguna. Bedakan dengan Data Link: frame dan alamat MAC di jaringan lokal."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Menyimpan suhu sensor setiap detik. Jenis basis data atau penyimpanan yang paling sesuai adalah...",
+"o": [
+"Basis data deret waktu",
+"Basis data vektor",
+"Gudang data",
+"Basis data graf",
+"Penyimpanan objek"
+],
+"a": 0,
+"e": "Basis data deret waktu: data berstempel waktu dalam jumlah besar. Bedakan dengan Penyimpanan objek: berkas besar tidak terstruktur."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Fungsi memanggil dirinya dengan masukan yang lebih kecil. Algoritma atau teknik yang dimaksud adalah...",
+"o": [
+"Dynamic programming",
+"Bubble sort",
+"Rekursi",
+"Merge sort",
+"Greedy"
+],
+"a": 2,
+"e": "Rekursi: fungsi memanggil dirinya sendiri. Bedakan dengan Greedy: memilih pilihan terbaik pada setiap langkah."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Menemukan barang yang sering dibeli bersamaan. Teknik penambangan data yang paling sesuai adalah...",
+"o": [
+"Klasifikasi",
+"Aturan asosiasi",
+"Regresi",
+"Deteksi anomali",
+"Clustering"
+],
+"a": 1,
+"e": "Aturan asosiasi: menemukan hal yang sering muncul bersama. Bedakan dengan Clustering: mengelompokkan data tanpa label."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Dua pemrogram bekerja bersama pada satu kode dan pengujian ditulis dahulu. Model pengembangan yang paling sesuai adalah...",
+"o": [
+"V-Model",
+"Waterfall",
+"DevOps",
+"Prototyping",
+"Extreme Programming"
+],
+"a": 4,
+"e": "Extreme Programming: praktik teknis seperti pair programming dan TDD. Bedakan dengan Prototyping: membuat contoh awal untuk memperjelas kebutuhan."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Median dari data 18, 24, 15, 33, 27, 12 adalah...",
+"o": [
+"18",
+"21",
+"21,5",
+"24",
+"31,5"
+],
+"a": 1,
+"e": "Data terurut: 12, 15, 18, 24, 27, 33. Median = (18 + 24) ÷ 2 = 21."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Jumlah data naik dari 640 menjadi 800 baris. Persentase kenaikannya adalah...",
+"o": [
+"20%",
+"25%",
+"31,25%",
+"80%",
+"125%"
+],
+"a": 1,
+"e": "(800 − 640) ÷ 640 × 100% = 25%."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "NIP dan NIK sama-sama unik dan dapat dipilih sebagai kunci utama. Istilah basis data yang dimaksud adalah...",
+"o": [
+"Indeks",
+"Rollback",
+"Replikasi",
+"Kunci kandidat",
+"Sharding"
+],
+"a": 3,
+"e": "Kunci kandidat: kolom yang memenuhi syarat menjadi kunci utama. Bedakan dengan Rollback: pembatalan perubahan transaksi."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Gambar 1.200 × 1.000 piksel dengan kedalaman warna 16 bit disimpan tanpa kompresi. Ukurannya adalah...",
+"o": [
+"1.200.000 byte",
+"2.160.000 byte",
+"2.400.000 byte",
+"4.800.000 byte",
+"19.200.000 byte"
+],
+"a": 2,
+"e": "1.200 × 1.000 × 16 ÷ 8 = 2.400.000 byte."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Identitas responden dihapus sehingga tidak dapat dikenali kembali. Teknik persiapan data yang paling sesuai adalah...",
+"o": [
+"Encoding",
+"Deduplikasi",
+"Penanganan pencilan",
+"Normalisasi skala",
+"Anonimisasi"
+],
+"a": 4,
+"e": "Anonimisasi: menghilangkan identitas secara permanen. Bedakan dengan Encoding: mengubah kategori menjadi angka."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Menampilkan NIP yang ada pada query pertama, tetapi tidak ada pada query kedua. Jenis JOIN atau operasi himpunan yang tepat adalah...",
+"o": [
+"CROSS JOIN",
+"INTERSECT",
+"INNER JOIN",
+"RIGHT JOIN",
+"EXCEPT"
+],
+"a": 4,
+"e": "EXCEPT: baris hasil pertama yang tidak ada pada hasil kedua. Bedakan dengan RIGHT JOIN: semua baris tabel kanan dan pasangannya jika ada."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Semua komputer terhubung ke satu switch pusat. Jenis jaringan atau topologi yang dimaksud adalah...",
+"o": [
+"PAN",
+"Topologi mesh",
+"Topologi bus",
+"LAN",
+"Topologi star"
+],
+"a": 4,
+"e": "Topologi star: semua perangkat terhubung ke satu pusat. Bedakan dengan LAN: jaringan dalam satu gedung atau area kecil."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Larik tetap bekerja walaupun dua diska mana pun rusak. Tingkat RAID atau metode cadangan yang sesuai adalah...",
+"o": [
+"Backup inkremental",
+"RAID 0",
+"RAID 6",
+"RAID 1",
+"Backup diferensial"
+],
+"a": 2,
+"e": "RAID 6: memakai dua paritas tersebar. Bedakan dengan Backup diferensial: menyalin perubahan sejak backup penuh terakhir."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Sketsa sederhana menunjukkan letak menu dan formulir tanpa warna. Jenis kebutuhan atau artefak yang sesuai adalah...",
+"o": [
+"Kebutuhan fungsional",
+"Kasus uji",
+"Kriteria penerimaan",
+"Purwarupa interaktif",
+"Wireframe"
+],
+"a": 4,
+"e": "Wireframe: kerangka tata letak halaman. Bedakan dengan Kasus uji: langkah, masukan, dan hasil yang diharapkan."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Sistem menyarankan pembagian petugas yang meminimalkan antrean. Jenis analisis data yang dilakukan adalah...",
+"o": [
+"Kualitatif",
+"Deskriptif",
+"Preskriptif",
+"Prediktif",
+"Diagnostik"
+],
+"a": 2,
+"e": "Preskriptif: menyarankan tindakan terbaik. Bedakan dengan Prediktif: memperkirakan apa yang mungkin terjadi."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Banyaknya host yang dapat digunakan pada jaringan IPv4 dengan prefiks /25 adalah...",
+"o": [
+"62",
+"126",
+"127",
+"128",
+"254"
+],
+"a": 1,
+"e": "Bit host = 32 − 25 = 7. Jumlah host = 2 pangkat 7 dikurangi 2 (alamat jaringan dan broadcast) = 126."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Sebaran usia 1.000 pegawai dalam beberapa rentang. Visualisasi yang paling sesuai adalah...",
+"o": [
+"Histogram",
+"Peta koropleth",
+"Diagram garis",
+"Diagram lingkaran",
+"Boxplot"
+],
+"a": 0,
+"e": "Histogram: sebaran satu variabel numerik. Bedakan dengan Boxplot: median, kuartil, dan pencilan."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Mengubah tipe data kolom telepon menjadi teks. Perintah SQL yang tepat adalah...",
+"o": [
+"CREATE",
+"ALTER",
+"DELETE",
+"SELECT",
+"INSERT"
+],
+"a": 1,
+"e": "ALTER: mengubah struktur objek. Bedakan dengan INSERT: menambahkan baris baru."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Komputer memakai alamat 192.168.26.140/26. Alamat broadcast dari subnetnya adalah...",
+"o": [
+"192.168.26.128",
+"192.168.26.190",
+"192.168.26.191",
+"192.168.26.192",
+"192.168.26.255"
+],
+"a": 2,
+"e": "Ukuran blok /26 adalah 64, sehingga subnetnya mencakup .128 sampai .191. Alamat terakhir adalah alamat broadcast."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Mengambil pegawai yang lahir setelah tahun 1995. Klausa SQL yang tepat adalah...",
+"o": [
+"DISTINCT",
+"HAVING",
+"GROUP BY",
+"WHERE",
+"LIMIT"
+],
+"a": 3,
+"e": "WHERE: menyaring baris sebelum pengelompokan. Bedakan dengan GROUP BY: mengelompokkan baris bernilai sama."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Server sedang dalam pemeliharaan dan sementara tidak dapat melayani. Kode status HTTP yang paling sesuai adalah...",
+"o": [
+"200",
+"301",
+"400",
+"401",
+"503"
+],
+"a": 4,
+"e": "503: layanan sementara tidak tersedia. Bedakan dengan 400: permintaan tidak valid."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Jumlah server bertambah sendiri ketika lalu lintas naik. Konsep operasi infrastruktur yang dimaksud adalah...",
+"o": [
+"Live migration",
+"Autoscaling",
+"High availability",
+"Patching",
+"Observability"
+],
+"a": 1,
+"e": "Autoscaling: menambah atau mengurangi kapasitas otomatis. Bedakan dengan Observability: memahami sistem dari log, metrik, dan jejak."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Tabel A berisi 11 baris dan tabel B berisi 30 baris. Jumlah baris hasil A CROSS JOIN B adalah...",
+"o": [
+"11 baris",
+"30 baris",
+"41 baris",
+"319 baris",
+"330 baris"
+],
+"a": 4,
+"e": "CROSS JOIN memasangkan setiap baris A dengan setiap baris B: 11 × 30 = 330 baris."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Sistem diuji dengan 2.000 pengguna bersamaan sesuai perkiraan jam sibuk. Jenis pengujian yang paling sesuai adalah...",
+"o": [
+"Load testing",
+"Security testing",
+"Unit testing",
+"Acceptance testing",
+"Integration testing"
+],
+"a": 0,
+"e": "Load testing: menguji sistem pada beban yang diperkirakan. Bedakan dengan Integration testing: menguji kerja sama antarkomponen."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Hasil uji model: TP 90, FP 15, TN 85, dan FN 10. Akurasinya adalah...",
+"o": [
+"12,5%",
+"42,5%",
+"45%",
+"82,5%",
+"87,5%"
+],
+"a": 4,
+"e": "Akurasi = (TP + TN) ÷ seluruh data = 175 ÷ 200 = 87,5%."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Naskah disusun dan lokasi rekaman disurvei. Tahap atau istilah produksi multimedia yang sesuai adalah...",
+"o": [
+"Produksi",
+"Pascaproduksi",
+"Praproduksi",
+"Rendering",
+"Storyboard"
+],
+"a": 2,
+"e": "Praproduksi: menyusun naskah, papan cerita, dan jadwal. Bedakan dengan Rendering: mengolah proyek menjadi berkas akhir."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Kode kecil hanya berjalan ketika berkas diunggah dan ditagih per eksekusi. Model layanan atau penerapan awan yang sesuai adalah...",
+"o": [
+"Community cloud",
+"IaaS",
+"FaaS",
+"Multi-cloud",
+"SaaS"
+],
+"a": 2,
+"e": "FaaS: menjalankan fungsi saat ada pemicu. Bedakan dengan IaaS: menyewa server, penyimpanan, dan jaringan virtual."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Lalu lintas suara diberi prioritas di atas unduhan. Istilah kinerja jaringan yang dimaksud adalah...",
+"o": [
+"Latensi",
+"Packet loss",
+"Bandwidth",
+"QoS",
+"Throughput"
+],
+"a": 3,
+"e": "QoS: pengaturan prioritas lalu lintas. Bedakan dengan Latensi: waktu tempuh data."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Fitur dikembangkan terpisah agar kode utama tetap stabil. Unsur pengelolaan kode yang dimaksud adalah...",
+"o": [
+"Push",
+"Commit",
+"Pull request",
+"Branch",
+"Merge"
+],
+"a": 3,
+"e": "Branch: jalur pengembangan terpisah. Bedakan dengan Pull request: permintaan peninjauan sebelum penggabungan."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Hasil uji model: benar positif 90, salah positif 10, dan salah negatif 30. Presisi model adalah...",
+"o": [
+"10%",
+"69,23%",
+"75%",
+"81%",
+"90%"
+],
+"a": 4,
+"e": "Presisi = TP ÷ (TP + FP) = 90 ÷ (90 + 10) = 90%."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Penyimpanan tetap tanpa piringan berputar. Komponen komputer yang dimaksud adalah...",
+"o": [
+"NIC",
+"SSD",
+"GPU",
+"Cache",
+"RAM"
+],
+"a": 1,
+"e": "SSD: menyimpan data tetap pada memori flash. Bedakan dengan Cache: memori kecil yang sangat cepat di dekat prosesor."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Melihat baris terbaru pada berkas log. Perintah Linux yang tepat adalah...",
+"o": [
+"tail",
+"kill",
+"ls",
+"top",
+"find"
+],
+"a": 0,
+"e": "tail: menampilkan bagian akhir berkas. Bedakan dengan ls: menampilkan isi direktori."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Unit teknis yang mengumpulkan data sesuai kewenangannya. Peran dalam penyelenggaraan data yang dimaksud adalah...",
+"o": [
+"Administrator basis data",
+"Data analyst",
+"Data engineer",
+"Wali data",
+"Produsen data"
+],
+"a": 4,
+"e": "Produsen data: unit yang menghasilkan data. Bedakan dengan Wali data: unit yang mengumpulkan, memeriksa, dan menyebarluaskan data."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Peta jalan antarkota dengan banyak kemungkinan rute. Struktur data yang paling sesuai adalah...",
+"o": [
+"Array",
+"Graf",
+"Hash table",
+"Tumpukan (stack)",
+"Antrean (queue)"
+],
+"a": 1,
+"e": "Graf: simpul yang saling terhubung bebas. Bedakan dengan Hash table: pencarian cepat berdasarkan kunci."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Server perlu menyamakan waktu dengan server NTP. Port bawaan yang tepat adalah...",
+"o": [
+"22",
+"53",
+"80",
+"123",
+"5432"
+],
+"a": 3,
+"e": "123: NTP. Bedakan dengan 5432: PostgreSQL."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Komputer memakai alamat 192.168.26.200/26. Alamat jaringan dari subnetnya adalah...",
+"o": [
+"192.168.26.128",
+"192.168.26.192",
+"192.168.26.193",
+"192.168.26.200",
+"192.168.26.255"
+],
+"a": 1,
+"e": "Ukuran blok /26 adalah 64, sehingga subnetnya mencakup .192 sampai .255. Alamat pertama adalah alamat jaringan."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Sebuah fungsi memiliki 4 titik keputusan sederhana. Kompleksitas siklomatis dan jumlah jalur independen yang perlu diuji adalah...",
+"o": [
+"3",
+"4",
+"5",
+"6",
+"8"
+],
+"a": 2,
+"e": "Kompleksitas siklomatis = jumlah titik keputusan + 1 = 4 + 1 = 5."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Pendapatan bulanan dalam rupiah. Skala pengukuran datanya adalah...",
+"o": [
+"Rasio",
+"Interval",
+"Ordinal",
+"Nominal",
+"Biner berurutan"
+],
+"a": 0,
+"e": "Rasio: jarak bermakna dan memiliki nol mutlak. Bedakan dengan Nominal: kategori tanpa urutan."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Video sosialisasi untuk berbagai perangkat. Format berkas yang paling sesuai adalah...",
+"o": [
+"MP4",
+"SVG",
+"GIF",
+"MP3",
+"JPEG"
+],
+"a": 0,
+"e": "MP4: wadah video dan audio untuk distribusi. Bedakan dengan MP3: audio dengan kompresi lossy."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "4 diska berkapasitas 3 TB disusun menjadi RAID 5. Kapasitas yang dapat dipakai adalah...",
+"o": [
+"6 TB",
+"9 TB",
+"12 TB",
+"15 TB",
+"18 TB"
+],
+"a": 1,
+"e": "RAID 5 memakai kapasitas setara satu diska untuk paritas: (4 − 1) × 3 = 9 TB."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Judul dibuat paling besar dan keterangan dibuat lebih kecil. Prinsip desain antarmuka yang diterapkan adalah...",
+"o": [
+"Pencegahan kesalahan",
+"Kontras",
+"Konsistensi",
+"Umpan balik",
+"Hierarki visual"
+],
+"a": 4,
+"e": "Hierarki visual: ukuran dan posisi menunjukkan tingkat kepentingan. Bedakan dengan Konsistensi: unsur yang sama tampil dan bekerja dengan cara sama."
+},
+{
+"s": "kh",
+"t": "Sistem Informasi dan Multimedia",
+"q": "Pseudocode: hitung = 0; untuk i = 1 sampai 5, untuk j = 1 sampai 6: hitung = hitung + 1. Nilai akhir hitung adalah...",
+"o": [
+"11",
+"20",
+"24",
+"30",
+"35"
+],
+"a": 3,
+"e": "Perulangan dalam berjalan 6 kali untuk setiap nilai i, jadi 5 × 6 = 30."
+},
+{
+"s": "kh",
+"t": "Pengelolaan Data",
+"q": "Pegawai dapat memiliki beberapa nomor telepon. Tipe relasi atau unsur ERD yang sesuai adalah...",
+"o": [
+"Satu ke banyak",
+"Banyak ke banyak",
+"Satu ke satu",
+"Atribut multinilai",
+"Entitas lemah"
+],
+"a": 3,
+"e": "Atribut multinilai: dapat memiliki lebih dari satu nilai. Bedakan dengan Satu ke satu: satu baris hanya berpasangan dengan satu baris."
+},
+{
+"s": "kh",
+"t": "Infrastruktur TI",
+"q": "Surel dibaca dari beberapa perangkat dan tetap tersinkron di server. Protokol yang paling sesuai adalah...",
+"o": [
+"NTP",
+"LDAP",
+"IMAP",
+"SNMP",
+"DHCP"
+],
+"a": 2,
+"e": "IMAP: membaca surel yang tetap tersimpan di server. Bedakan dengan DHCP: memberi alamat IP secara otomatis."
+}
+]
